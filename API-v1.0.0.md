@@ -28,13 +28,13 @@ GET /api/baifa/report?date='2023-07-18'
 | payload  | BaifaDto | |
 
 #### BaifaDto
-```
+```=typescript
 export class BaifaDto {
   id: string;
   date: string;
   begin: number;
   end: number;
-  userHoldAmounts: {
+  userHoldAmounts: { // Info: get total user hold amount 
     totalUserHoldAmount: number;
     userHoldAmounts: {
       currency: string;
@@ -43,7 +43,7 @@ export class BaifaDto {
       amountInUSDT: number;
     }[];
   };
-  deposits: {
+  deposits: { // Info: total deposits amount
     totalDepositsAmount: number;
     deposits: {
       currency: string;
@@ -52,7 +52,7 @@ export class BaifaDto {
       depositInUSDT: number;
     }[];
   };
-  withdraws: {
+  withdraws: {// Info: total withdraws amount
     totalWithdrawsAmount: number;
     withdraws: {
       currency: string;
@@ -61,7 +61,7 @@ export class BaifaDto {
       withdrawInUSDT: number;
     }[];
   };
-  spreadFees: {
+  spreadFees: { // Info: 平台賺到的點差(stop_fee_base: 0.0001)總額
     totalSpreadFee: number;
     spreadFees: {
       unitAsset: string;
@@ -70,7 +70,7 @@ export class BaifaDto {
       spreadFeeInUSDT: number;
     }[];
   };
-  stopFees: {
+  stopFees: { // Info: 平台賺到的保證止損手續費總額 
     totalStopFee: number;
     stopFees: {
       unitAsset: string;
@@ -79,7 +79,7 @@ export class BaifaDto {
       stopFeeInUSDT: number;
     }[];
   };
-  closeFees: {
+  closeFees: { // Info: 平台賺到的平倉手續費總額
     totalCloseFee: number;
     closeFees: {
       unitAsset: string;
@@ -88,7 +88,7 @@ export class BaifaDto {
       closeFeeInUSDT: number;
     }[];
   };
-  buyCryptosByFiat: {
+  buyCryptosByFiat: { // Info: 平台用法幣買的加密貨幣總額 
     totalBuyCryptoByFiat: number;
     buyCryptosByFiat: {
       currency: string;
@@ -97,7 +97,7 @@ export class BaifaDto {
       amountInUSDT: number;
     }[];
   };
-  buyCryptosByCrypto: {
+  buyCryptosByCrypto: { // Info: 平台用加密貨幣買的加密貨幣總額
     totalBuyCryptoByCrypto: number;
     buyCryptosByCrypto: {
       currency: string;
@@ -106,7 +106,7 @@ export class BaifaDto {
       amountInUSDT: number;
     }[];
   };
-  sellCryptos: {
+  sellCryptos: { // Info: 平台賣掉的加密貨幣總額
     totalSellCrypto: number;
     sellCryptos: {
       currency: string;
@@ -115,7 +115,7 @@ export class BaifaDto {
       amountInUSDT: number;
     }[];
   };
-  suspiciousTransactions: {
+  suspiciousTransactions: { // Info: 須通報的錢包跟他交易的對象、交易類型、交易時間、Txhash 跟 Txhash 連結、交易狀態、通報原因 
     userAddress: string;
     transactionAddress: string;
     txhash: string;
@@ -125,7 +125,7 @@ export class BaifaDto {
     status: string;
     reason: string;
   }[];
-  marginsInOtherSystem: {
+  marginsInOtherSystem: { // Info: 保證金在別的交易所的總額 
     totalMarginInOtherSystem: number;
     marginsInOtherSystem: {
       marginAsset: string;
@@ -134,7 +134,7 @@ export class BaifaDto {
       marginAmountInUSDT: number;
     }[];
   };
-  marginsInOurSystem: {
+  marginsInOurSystem: { // Info: 保證金在我們交易所的總額
     totalMarginInOurSystem: number;
     marginsInOurSystem: {
       marginAsset: string;
@@ -143,7 +143,7 @@ export class BaifaDto {
       marginAmountInUSDT: number;
     }[];
   };
-  cfdTradeAmounts: {
+  cfdTradeAmounts: {  // Info: 上次結算到這次結算期間，每筆CFD交易發生的當下，交易的總額（加密貨幣的數量x交易發生當下的匯率上次結算到這次結算期間，每筆CFD交易發生的當下，交易的總額（加密貨幣的數量x交易發生當下的匯率） 
     totalCFDTradeAmount: number;
     cfdTradeAmounts: {
       targetAsset: string;
@@ -152,7 +152,7 @@ export class BaifaDto {
       tradeAmountInUSDT: number;
     }[];
   };
-  createdAt: number;
+  createdAt: number; // Info: 報表創建的時間
 }
 ```
 
