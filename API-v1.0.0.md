@@ -125,6 +125,33 @@ export class BaifaDto {
     status: string;
     reason: string;
   }[];
+  marginsInOtherSystem: {
+    totalMarginInOtherSystem: number;
+    marginsInOtherSystem: {
+      marginAsset: string;
+      marginAmount: number;
+      rate: number;
+      marginAmountInUSDT: number;
+    }[];
+  };
+  marginsInOurSystem: {
+    totalMarginInOurSystem: number;
+    marginsInOurSystem: {
+      marginAsset: string;
+      marginAmount: number;
+      rate: number;
+      marginAmountInUSDT: number;
+    }[];
+  };
+  cfdTradeAmounts: {
+    totalCFDTradeAmount: number;
+    cfdTradeAmounts: {
+      targetAsset: string;
+      tradeAmount: number;
+      rate: number;
+      tradeAmountInUSDT: number;
+    }[];
+  };
   createdAt: number;
 }
 ```
