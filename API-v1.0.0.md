@@ -3,7 +3,7 @@
 ## Request
 ### Request url
 ```typescript
-GET /api/baifa/report
+GET /reports/daily
 ```
 ### Parameters
 | name      | type    | description | required | default |
@@ -14,7 +14,7 @@ GET /api/baifa/report
 ### Request Example
 list User Histories
 ```typescript
-GET /api/baifa/report?date='2023-07-18'
+GET /reports/daily?date='2023-07-18'
 ```
 ## Response
 ### Response Parameters
@@ -25,134 +25,91 @@ GET /api/baifa/report?date='2023-07-18'
 | success  | boolean   | request 成功或失敗 |
 | code     | string    | response code |
 | message  | string    | description of response data |
-| payload  | BaifaDto | |
+| payload  | ReportDto | |
 
-#### BaifaDto
+#### ReportDto
 ```=typescript
-export class BaifaDto {
+export class ReportDto {
   id: string;
   date: string;
   begin: number;
   end: number;
-  userHoldAmounts: { // Info: get total user hold amount 
-    totalUserHoldAmount: number;
-    userHoldAmounts: {
-      currency: string;
+  balanceSheet: {
+    vaultAmounts: AmountWithRateDto;
+    ourHoldAmounts: AmountWithRateDto;
+    userHoldAmounts: AmountWithRateDto;
+    userMargins: AmountWithRateDto;
+    accountsReceivable: number;
+    accountsPayable: number;
+  };
+  cashFlow: {
+    profits: {
+      totalProfit: number;
+      spreadFees: AmountWithRateDto;
+      stopFees: AmountWithRateDto;
+      closeFees: AmountWithRateDto;
+    };
+    buyCryptos: AmountWithRateDto;
+    sellCryptos: AmountWithRateDto;
+    deposits: AmountWithRateDto;
+    withdraws: AmountWithRateDto;
+  };
+  comprehensiveIncome: {
+    gasFee: AmountWithRateDto;
+    feeToOtherExchanges: AmountWithRateDto;
+    interest: AmountWithRateDto;
+  };
+  suspiciousAccounts: SuspiciousAccountDto;
+  vaultAddresses: VaultAddressDto;
+  exchangeRate: ExchangeRateDto;
+  exchangeRates: {
+    [dateInSecond: string]: ExchangeRateDto;
+  };
+  createdAt: number;
+  updatedAt: number;
+}
+export class AmountWithRateDto {
+  totalAmount: number;
+  inCurrencies: {
+    [currency: string]: {
       amount: number;
-      rate: number;
-      amountInUSDT: number;
-    }[];
+      amountInUSD: number;
+      costRate?: number; // Info: 成本匯率 （20230728 - tzuhan）
+      cost?: number; // Info: 成本價 （20230728 - tzuhan）
+      currentRate: number; // Info: 出財報當下的匯率 （20230728 - tzuhan）
+      value?: number; // Info: 交易價值(amount * 每筆交易發生當下的匯率) （20230728 - tzuhan）
+    };
   };
-  deposits: { // Info: total deposits amount
-    totalDepositsAmount: number;
-    deposits: {
-      currency: string;
-      deposit: number;
-      rate: number;
-      depositInUSDT: number;
-    }[];
+}
+
+export class VaultAddressDto {
+  [contract: string]: {
+    contract: string;
+    begin: number;
+    end?: number;
   };
-  withdraws: {// Info: total withdraws amount
-    totalWithdrawsAmount: number;
-    withdraws: {
-      currency: string;
-      withdraw: number;
-      rate: number;
-      withdrawInUSDT: number;
-    }[];
+}
+export type SuspiciousOwnBehavior =
+  | 'Large_Withdrawals'
+  | 'Large_Deposits'
+  | 'Multiple_Withdrawals'
+  | 'Multiple_Deposits';
+
+export type SuspiciousThirdPartyRalationBehavior =
+  | 'Multiple_Transfers'
+  | 'Frequently_Large_Transfers'
+  | 'High-Risk_IP'
+  | 'Connections_with_Coin_Mixers'
+  | 'Involvement_with_the_Dark Web'
+  | 'Transactions_with_Blacklisted_Entities'
+  | 'Involvement_with_Gambling_Websites';
+
+export class SuspiciousAccountDto {
+  [address: string]: {
+    address: string;
+    ownBehavior: SuspiciousOwnBehavior[];
+    thirdPartyRalationBehavior: SuspiciousThirdPartyRalationBehavior[];
   };
-  spreadFees: { // Info: 平台賺到的點差(stop_fee_base: 0.0001)總額
-    totalSpreadFee: number;
-    spreadFees: {
-      unitAsset: string;
-      spreadFee: number;
-      rate: number;
-      spreadFeeInUSDT: number;
-    }[];
-  };
-  stopFees: { // Info: 平台賺到的保證止損手續費總額 
-    totalStopFee: number;
-    stopFees: {
-      unitAsset: string;
-      stopFee: number;
-      rate: number;
-      stopFeeInUSDT: number;
-    }[];
-  };
-  closeFees: { // Info: 平台賺到的平倉手續費總額
-    totalCloseFee: number;
-    closeFees: {
-      unitAsset: string;
-      closeFee: number;
-      rate: number;
-      closeFeeInUSDT: number;
-    }[];
-  };
-  buyCryptosByFiat: { // Info: 平台用法幣買的加密貨幣總額 
-    totalBuyCryptoByFiat: number;
-    buyCryptosByFiat: {
-      currency: string;
-      rate: number;
-      amount: number;
-      amountInUSDT: number;
-    }[];
-  };
-  buyCryptosByCrypto: { // Info: 平台用加密貨幣買的加密貨幣總額
-    totalBuyCryptoByCrypto: number;
-    buyCryptosByCrypto: {
-      currency: string;
-      rate: number;
-      amount: number;
-      amountInUSDT: number;
-    }[];
-  };
-  sellCryptos: { // Info: 平台賣掉的加密貨幣總額
-    totalSellCrypto: number;
-    sellCryptos: {
-      currency: string;
-      rate: number;
-      amount: number;
-      amountInUSDT: number;
-    }[];
-  };
-  suspiciousTransactions: { // Info: 須通報的錢包跟他交易的對象、交易類型、交易時間、Txhash 跟 Txhash 連結、交易狀態、通報原因 
-    userAddress: string;
-    transactionAddress: string;
-    txhash: string;
-    txhashLink: string;
-    type: string;
-    time: string;
-    status: string;
-    reason: string;
-  }[];
-  marginsInOtherSystem: { // Info: 保證金在別的交易所的總額 
-    totalMarginInOtherSystem: number;
-    marginsInOtherSystem: {
-      marginAsset: string;
-      marginAmount: number;
-      rate: number;
-      marginAmountInUSDT: number;
-    }[];
-  };
-  marginsInOurSystem: { // Info: 保證金在我們交易所的總額
-    totalMarginInOurSystem: number;
-    marginsInOurSystem: {
-      marginAsset: string;
-      marginAmount: number;
-      rate: number;
-      marginAmountInUSDT: number;
-    }[];
-  };
-  cfdTradeAmounts: {  // Info: 上次結算到這次結算期間，每筆CFD交易發生的當下，交易的總額（加密貨幣的數量x交易發生當下的匯率上次結算到這次結算期間，每筆CFD交易發生的當下，交易的總額（加密貨幣的數量x交易發生當下的匯率） 
-    totalCFDTradeAmount: number;
-    cfdTradeAmounts: {
-      targetAsset: string;
-      tradeAmount: number;
-      rate: number;
-      tradeAmountInUSDT: number;
-    }[];
-  };
-  createdAt: number; // Info: 報表創建的時間
 }
 ```
 
@@ -160,110 +117,190 @@ export class BaifaDto {
 - 成功的回傳
 ```json
 {
-    "powerby": "TideBit-DeFi api 1.0.0",
     "success": true,
-    "code":  "00000000",
-    "message": "list Histories",
-    "payload": {
-        "id": "daily_report_1689609600_1689695999",
-        "date": "Tue Jul 18 2023 00:00:00 GMT+0800 (China Standard Time)",
-        "begin": 1689609600,
-        "end": 1689695999,
-        "userHoldAmounts": {
-            "totalUserHoldAmount": 21420.342830216006,
-            "userHoldAmounts": [
-                {
-                    "currency": "ETH",
-                    "amount": 0,
-                    "rate": 1907.08,
-                    "amountInUSDT": 0
+    "code": "ERROR_MESSAGE.SUCCESS",
+    "data": {
+        "id": "daily_report_1690416000_1690502399",
+        "date": "2023-07-27T00:00:00.000Z",
+        "begin": 1687824000,
+        "end": 1690502399,
+        "balanceSheet": {
+            "vaultAmounts": {
+                "totalAmount": 0,
+                "inCurrencies": {
+                    "ETH": {
+                        "amount": 0,
+                        "amountInUSD": 0,
+                        "currentRate": 0
+                    },
+                    "BTC": {
+                        "amount": 0,
+                        "amountInUSD": 0,
+                        "currentRate": 0
+                    },
+                    "USDT": {
+                        "amount": 0,
+                        "amountInUSD": 0,
+                        "currentRate": 1
+                    }
+                }
+            },
+            "ourHoldAmounts": {
+                "totalAmount": 0,
+                "inCurrencies": {
+                    "ETH": {
+                        "amount": 0,
+                        "amountInUSD": 0,
+                        "costRate": 1,
+                        "currentRate": 0
+                    },
+                    "BTC": {
+                        "amount": 0,
+                        "amountInUSD": 0,
+                        "costRate": 1,
+                        "currentRate": 0
+                    },
+                    "USDT": {
+                        "amount": 0,
+                        "amountInUSD": 0,
+                        "costRate": 1,
+                        "currentRate": 1
+                    }
+                }
+            },
+            "userHoldAmounts": {
+                "totalAmount": 7903.7494792442,
+                "inCurrencies": {
+                    "BTC": {
+                        "amount": 0,
+                        "amountInUSD": 0,
+                        "currentRate": 0
+                    },
+                    "USDT": {
+                        "amount": 7903.7494792442,
+                        "amountInUSD": 7903.7494792442,
+                        "currentRate": 1
+                    },
+                    "ETH": {
+                        "amount": 0,
+                        "amountInUSD": 0,
+                        "currentRate": 0
+                    }
+                }
+            },
+            "userMargins": {
+                "totalAmount": 0,
+                "inCurrencies": {}
+            },
+            "accountsReceivable": 0,
+            "accountsPayable": 0
+        },
+        "cashFlow": {
+            "profits": {
+                "totalProfit": 0.00000203576216000023,
+                "spreadFees": {
+                    "totalAmount": 0.00000203576216000023,
+                    "inCurrencies": {
+                        "USDT": {
+                            "amount": 0.00000203576216000023,
+                            "amountInUSD": 0.00000203576216000023,
+                            "value": 0.00000203576216000023,
+                            "currentRate": 1
+                        }
+                    }
                 },
-                {
-                    "currency": "USDT",
-                    "amount": 21420.342830216006,
-                    "rate": 1,
-                    "amountInUSDT": 21420.342830216006
+                "stopFees": {
+                    "totalAmount": 0,
+                    "inCurrencies": {}
                 },
-                {
-                    "currency": "BTC",
-                    "amount": 0,
-                    "rate": 30153.6,
-                    "amountInUSDT": 0
+                "closeFees": {
+                    "totalAmount": 0,
+                    "inCurrencies": {
+                        "USDT": {
+                            "amount": 0,
+                            "amountInUSD": 0,
+                            "value": 0,
+                            "currentRate": 1
+                        }
+                    }
                 }
-            ]
-        },
-        "deposits": {
-            "totalDepositsAmount": 500,
-            "deposits": [
-                {
-                    "currency": "USDT",
-                    "deposit": 500,
-                    "rate": 1,
-                    "depositInUSDT": 500
+            },
+            "buyCryptos": {
+                "totalAmount": 0,
+                "inCurrencies": {}
+            },
+            "sellCryptos": {
+                "totalAmount": 0,
+                "inCurrencies": {}
+            },
+            "deposits": {
+                "totalAmount": 6800,
+                "inCurrencies": {
+                    "USDT": {
+                        "amount": 6800,
+                        "amountInUSD": 6800,
+                        "currentRate": 1
+                    }
                 }
-            ]
+            },
+            "withdraws": {
+                "totalAmount": 0,
+                "inCurrencies": {}
+            }
         },
-        "withdraws": {
-            "totalWithdrawsAmount": 0,
-            "withdraws": []
+        "comprehensiveIncome": {
+            "gasFee": {
+                "totalAmount": 0,
+                "inCurrencies": {}
+            },
+            "feeToOtherExchanges": {
+                "totalAmount": 0,
+                "inCurrencies": {}
+            },
+            "interest": {
+                "totalAmount": 0,
+                "inCurrencies": {}
+            }
         },
-        "spreadFees": {
-            "totalSpreadFee": -0.02568,
-            "spreadFees": [
-                {
-                    "unitAsset": "USDT",
-                    "spreadFee": -0.02568,
-                    "rate": 1,
-                    "spreadFeeInUSDT": -0.02568
-                }
-            ]
+        "suspiciousAccounts": {},
+        "vaultAddresses": {},
+        "exchangeRate": {
+            "ETH": {
+                "currency": "ETH",
+                "buyPrice": 0,
+                "sellPrice": 0,
+                "inUSD": 0,
+                "timestamp": 1690554168
+            },
+            "BTC": {
+                "currency": "BTC",
+                "buyPrice": 0,
+                "sellPrice": 0,
+                "inUSD": 0,
+                "timestamp": 1690554168
+            },
+            "USDT": {
+                "currency": "USDT",
+                "buyPrice": 1,
+                "sellPrice": 1,
+                "inUSD": 1,
+                "timestamp": 1690554168
+            }
         },
-        "stopFees": {
-            "totalStopFee": 0,
-            "stopFees": []
-        },
-        "closeFees": {
-            "totalCloseFee": 0,
-            "closeFees": [
-                {
-                    "unitAsset": "USDT",
-                    "closeFee": 0,
-                    "rate": 1,
-                    "closeFeeInUSDT": 0
-                }
-            ]
-        },
-        "buyCryptosByFiat": {
-            "totalBuyCryptoByFiat": 0,
-            "buyCryptosByFiat": []
-        },
-        "buyCryptosByCrypto": {
-            "totalBuyCryptoByCrypto": 0,
-            "buyCryptosByCrypto": [
-                {
-                    "currency": "BTC",
-                    "rate": 30153.6,
-                    "amount": 0,
-                    "amountInUSDT": 0
-                }
-            ]
-        },
-        "sellCryptos": {
-            "totalSellCrypto": 0,
-            "sellCryptos": []
-        },
-        "suspiciousTransactions": [],
-        "createdAt": 1689834879
+        "exchangeRates": {},
+        "createdAt": 1690554170,
+        "updatedAt": 1690554170
     },
+    "code": "00000000",
+    "reason": "ERROR_MESSAGE.SUCCESS"
 }
 ```
 - 失敗的回傳
 ```json
 {
-    "powerby": "TideBit-DeFi api 1.0.0",
     "success": false,
     "code":  "01000000",
-    "message": "internal server error",
-    "payload": null
+    "reason": "internal server error",
+    "data": null
 }
 ```
