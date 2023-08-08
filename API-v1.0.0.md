@@ -10,13 +10,13 @@ GET /reports/daily
 ### Parameters
 | name      | type    | description | required | default |
 | --------  | ------- | ----------- | -------- | ------- |
-| date | string  | 可以指定某一日的資料，ex: '2023-07-18' | false | null |
+| date | string  | 可以指定某一日的資料，ex: '2023-08-07' | false | null |
 
 
 ### Request Example
 list User Histories
 ```typescript
-GET /reports/daily?date='2023-07-18'
+GET /reports/daily?date='2023-08-07'
 ```
 ## Response
 ### Response Parameters
