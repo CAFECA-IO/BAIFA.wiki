@@ -116,6 +116,18 @@
 }
 ```
 
+### `/comprehensive-income` API
+
+**Request:**
+- **Method:** GET
+- **URL:** `/comprehensive-income`
+- **Parameters:** 
+  - `date`: 可以指定某一日的資料，例如: '2023-08-07'
+
+**Response:**
+```json
+```
+
 ### `/exchange-rates` API
 
 **Request:**
