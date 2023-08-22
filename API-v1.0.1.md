@@ -1,4 +1,4 @@
-### 1. `/balance-sheet` API
+### `/balance-sheet` API
 
 **Request:**
 - **Method:** GET
@@ -13,6 +13,7 @@
   "code": "00000000",
   "reason": "ERROR_MESSAGE.SUCCESS",
   "data": {
+    "id": "balance_sheet-1677446400_1677532799",  // 2023-08-21的0點至23點59分59秒的Unix時間戳
     "date": "2023-08-21",
     "assets": {
       "totalAmountInUSD": 1000000,
@@ -86,7 +87,7 @@
 
 ```
 
-### 2. `/cash-flow` API
+### `/cash-flow` API
 
 **Request:**
 - **Method:** GET
@@ -115,41 +116,62 @@
 }
 ```
 
-### 3. `/exchange-rates` API
+### `/exchange-rates` API
 
 **Request:**
 - **Method:** GET
 - **URL:** `/exchange-rates`
 - **Parameters:** 
-  - `date`: 可以指定某一日的資料，例如: '2023-08-07'
+  - `startDate`: 開始日期，例如: '2023-08-01'
+  - `endDate`: 結束日期，例如: '2023-08-31'
 
 **Response:**
 ```json
 {
-  "exchangeRates": {
-    "ETH": {
-      "currency": "ETH",
-      "buyPrice": 1829.4,
-      "sellPrice": 1829.4,
-      "inUSD": 1829.4,
-      "timestamp": 1691463709
-    },
-    "BTC": {
-      "currency": "BTC",
-      "buyPrice": 29179.3,
-      "sellPrice": 29179.3,
-      "inUSD": 29179.3,
-      "timestamp": 1691463709
-    },
-    "USDT": {
-      "currency": "USDT",
-      "buyPrice": 1,
-      "sellPrice": 1,
-      "inUSD": 1,
-      "timestamp": 1691463709
-    },
-    // ... 其他匯率資訊
+  "success": true,
+  "code": "00000000",
+  "reason": "ERROR_MESSAGE.SUCCESS",
+  "data": {
+    "ETH": [
+      {
+        "date": "2023-08-01 00:00",
+        "timestamp": 1691366400,
+        "buyPrice": 1829.4,
+        "sellPrice": 1829.4,
+        "fairValue": 1829.4
+      },
+      // ... 其他每小時的 ETH 匯率資訊
+    ],
+    "BTC": [
+      {
+        "date": "2023-08-01 01:00",
+        "timestamp": 1691370000,
+        "buyPrice": 29179.3,
+        "sellPrice": 29179.3,
+        "fairValue": 29179.3
+      },
+      // ... 其他每小時的 BTC 匯率資訊
+    ],
+    "USDT": [
+      {
+        "date": "2023-08-01 02:00",
+        "timestamp": 1691373600,
+        "buyPrice": 1,
+        "sellPrice": 1,
+        "fairValue": 1
+      },
+      // ... 其他每小時的 USDT 匯率資訊
+    ],
+    "USDC": [
+      {
+        "date": "2023-08-01 03:00",
+        "timestamp": 1691377200,
+        "buyPrice": 1,
+        "sellPrice": 1,
+        "fairValue": 1
+      },
+      // ... 其他每小時的 USDC 匯率資訊
+    ]
   }
 }
 ```
-
