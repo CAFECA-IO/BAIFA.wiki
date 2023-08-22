@@ -16,7 +16,7 @@
     "id": "balance_sheet-1677446400_1677532799",  // 2023-08-21的0點至23點59分59秒的Unix時間戳
     "date": "2023-08-21",
     "assets": {
-      "totalAmountInUSD": 1000000,
+      "totalAmountFairValue": 1000000,
       "items": [
         {
           "type": "accountsReceivable",
@@ -40,7 +40,7 @@
       ]
     },
     "liabilities": {
-      "totalAmountInUSD": 400000,
+      "totalAmountFairValue": 400000,
       "items": [
         {
           "type": "accountsPayable",
@@ -49,7 +49,7 @@
           "fairValue": 150000
         },
         {
-          "type": "userHold",
+          "type": "userDeposit",
           "currency": "ETH",
           "amount": 50,
           "fairValue": 150000
@@ -58,7 +58,7 @@
       ]
     },
     "equity": {
-      "totalAmountInUSD": 600000,
+      "totalAmountFairValue": 600000,
       "items": {
         "retainedEarnings": [
           {
@@ -101,7 +101,7 @@
   "title": "加密貨幣交易所現金流量表 (Cryptocurrency Exchange Cash Flow Statement)",
   "operatingActivities": {
     "customerDeposits": {
-      "totalDepositAmountInUSD": 10500000,
+      "totalDepositAmountFairValue": 10500000,
       "details": [
         {
           "amount": 5000000,
