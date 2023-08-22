@@ -60,7 +60,7 @@
     "equity": {
       "totalAmountFairValue": 600000,
       "items": {
-        "retainedEarnings": [ // 溢價
+        "retainedEarnings": [
           {
             "currency": "USDT",
             "amount": 350000,
