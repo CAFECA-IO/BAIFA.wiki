@@ -19,8 +19,8 @@
       "items": [
         {
           "type": "accountsReceivable",
-          "currency": "USD",
-          "amount": 200000,
+          "currency": "ETH",
+          "amount": 150,
           "fairValue": 200000
         },
         {
@@ -61,7 +61,7 @@
       "items": {
         "retainedEarnings": [
           {
-            "currency": "USD",
+            "currency": "USDT",
             "amount": 350000,
             "fairValue": 350000
           },
@@ -73,8 +73,8 @@
         ],
         "capital": [
           {
-            "currency": "USD",
-            "amount": 200000,
+            "currency": "ETH",
+            "amount": 150,
             "fairValue": 200000
           }
         ],
