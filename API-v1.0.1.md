@@ -17,45 +17,50 @@
     "date": "2023-08-21",
     "assets": {
       "totalAmountFairValue": 1000000,
-      "items": [
-        {
-          "type": "accountsReceivable",
-          "currency": "ETH",
-          "amount": 150,
-          "fairValue": 200000
-        },
-        {
-          "type": "cryptocurrency",
-          "currency": "BTC",
-          "amount": 10,
-          "fairValue": 450000
-        },
-        {
-          "type": "cashAndCashEquivalent",
-          "currency": "USD",
-          "amount": 300000,
-          "fairValue": 300000
-        },
+      "items": {
+        "accountsReceivable": [
+          {
+              "currency": "ETH",
+              "amount": 150,
+              "fairValue": 200000
+          },
+        ],
+        "cryptocurrency": [
+          {
+              "currency": "BTC",
+              "amount": 10,
+              "fairValue": 450000
+          },
+        ],
+        "cashAndCashEquivalent": [
+          {
+              "currency": "USD",
+              "amount": 300000,
+              "fairValue": 300000
+          },
+        ],
         // ... 其他資產資訊
-      ]
+      }
     },
     "liabilities": {
       "totalAmountFairValue": 400000,
-      "items": [
-        {
-          "type": "accountsPayable",
-          "currency": "USD",
-          "amount": 150000,
-          "fairValue": 150000
-        },
-        {
-          "type": "userDeposit",
-          "currency": "ETH",
-          "amount": 50,
-          "fairValue": 150000
-        },
+      "items": {
+        "accountsPayable": [
+          {
+              "currency": "USD",
+              "amount": 150000,
+              "fairValue": 150000
+          },
+        ],
+        "userDeposit": [
+          {
+              "currency": "ETH",
+              "amount": 50,
+              "fairValue": 150000
+          },
+        ],
         // ... 其他負債資訊
-      ]
+      },
     },
     "equity": {
       "totalAmountFairValue": 600000,
