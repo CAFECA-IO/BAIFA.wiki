@@ -9,85 +9,106 @@
 **Response:**
 ```json
 {
-  "success": true,
-  "code": "00000000",
-  "reason": "ERROR_MESSAGE.SUCCESS",
-  "data": {
-    "id": "balance_sheet-1677446400_1677532799",  // 2023-08-21的0點至23點59分59秒的Unix時間戳
-    "date": "2023-08-21",
-    "assets": {
-      "totalAmountFairValue": 1000000,
-      "items": {
-        "accountsReceivable": [
-          {
-              "currency": "ETH",
-              "amount": 150,
-              "fairValue": 200000
-          },
-        ],
-        "cryptocurrency": [
-          {
-              "currency": "BTC",
-              "amount": 10,
-              "fairValue": 450000
-          },
-        ],
-        "cashAndCashEquivalent": [
-          {
-              "currency": "USD",
-              "amount": 300000,
-              "fairValue": 300000
-          },
-        ],
-        // ... 其他資產資訊
-      }
-    },
-    "liabilities": {
-      "totalAmountFairValue": 400000,
-      "items": {
-        "accountsPayable": [
-          {
-              "currency": "USD",
-              "amount": 150000,
-              "fairValue": 150000
-          },
-        ],
-        "userDeposit": [
-          {
-              "currency": "ETH",
-              "amount": 50,
-              "fairValue": 150000
-          },
-        ],
-        // ... 其他負債資訊
-      },
-    },
-    "equity": {
-      "totalAmountFairValue": 600000,
-      "items": {
-        "retainedEarnings": [
-          {
-            "currency": "USDT",
-            "amount": 350000,
-            "fairValue": 350000
-          },
-          {
-            "currency": "BTC",
-            "amount": 5,
-            "fairValue": 225000
-          }
-        ],
-        "capital": [
-          {
-            "currency": "ETH",
-            "amount": 150,
-            "fairValue": 200000
-          }
-        ],
-        // ... 其他股東權益項目
-      }
+    "success": true,
+    "code": "00000000",
+    "reason": "ERROR_MESSAGE.SUCCESS",
+    "data": {
+        "id": "balance_sheet-1692835200_1692921599",
+        "date": "2023-08-23T16:00:00.000Z",
+        "assets": {
+            "totalAmountFairValue": 0,
+            "totalAmountCostValue": 0,
+            "items": {
+                "accountsReceivable": {
+                    "totalAmountFairValue": 0,
+                    "totalAmountCostValue": 0,
+                    "items": {
+                        "ETH": {
+                            "amount": 0,
+                            "costValue": 0,
+                            "fairValue": 0,
+                        },
+                    },
+                },
+                "cryptocurrency": {
+                    "totalAmountFairValue": 0,
+                    "totalAmountCostValue": 0,
+                    "items": {
+                        "USDT": {
+                            "amount": 0,
+                            "costValue": 0,
+                            "fairValue": 0,
+                        },
+                        "ETH": {
+                            "amount": 0,
+                            "costValue": 0,
+                            "fairValue": 0,
+                        },
+                    },
+                },
+                "cashAndCashEquivalent": {
+                    "totalAmountFairValue": 0,
+                    "totalAmountCostValue": 0,
+                    "items": {}
+                }
+            }
+        },
+        "liabilities": {
+            "totalAmountFairValue": 22403.335594212665,
+            "totalAmountCostValue": 22403.335594212665,
+            "items": {
+                "accountsPayable": {
+                    "totalAmountFairValue": 0,
+                    "totalAmountCostValue": 0,
+                    "items": {}
+                },
+                "userDeposit": {
+                    "totalAmountFairValue": 22403.335594212665,
+                    "totalAmountCostValue": 22403.335594212665,
+                    "items": {
+                        "USDT": {
+                            "amount": 22403.335594212665,
+                            "costValue": 22403.335594212665,
+                            "fairValue": 22403.335594212665
+                        }
+                    }
+                }
+            }
+        },
+        "equity": {
+            "totalAmountFairValue": 4645.833627777336,
+            "totalAmountCostValue": 22403.335594212665,
+            "items": {
+                "retainedEarnings": {
+                    "totalAmountFairValue": 4645.833627777336,
+                    "totalAmountCostValue": 22403.335594212665,
+                    "items": {
+                        "USDT": {
+                            "amount": 22403.335594212665,
+                            "costValue": 22403.335594212665,
+                            "fairValue": 4645.833627777336
+                        }
+                    }
+                },
+                "capital": {
+                    "totalAmountFairValue": 0,
+                    "totalAmountCostValue": 0,
+                    "items": {
+                        "BTC": {
+                            "amount": 1,
+                            "costValue": 26432.9,
+                            "fairValue": 26051.5,
+                        },
+                        "ETH": {
+                            "amount": 100,
+                            "costValue": 178720,
+                            "fairValue": 165340,
+                        },
+                    },
+                }
+            }
+        }
     }
-  }
 }
 
 ```
