@@ -76,23 +76,23 @@
             }
         },
         "equity": {
-            "totalAmountFairValue": 4645.833627777336,
-            "totalAmountCostValue": 22403.335594212665,
+            "totalAmountFairValue": 213794.8355942127,
+            "totalAmountCostValue": 227556.2355942127,
             "items": {
                 "retainedEarnings": {
-                    "totalAmountFairValue": 4645.833627777336,
+                    "totalAmountFairValue": 22403.335594212665,
                     "totalAmountCostValue": 22403.335594212665,
                     "items": {
                         "USDT": {
                             "amount": 22403.335594212665,
                             "costValue": 22403.335594212665,
-                            "fairValue": 4645.833627777336
+                            "fairValue": 22403.335594212665
                         }
                     }
                 },
                 "capital": {
-                    "totalAmountFairValue": 0,
-                    "totalAmountCostValue": 0,
+                    "totalAmountFairValue": 191391.5,
+                    "totalAmountCostValue": 205152.9,
                     "items": {
                         "BTC": {
                             "amount": 1,
