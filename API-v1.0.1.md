@@ -4,7 +4,7 @@
 - **Method:** GET
 - **URL:** `/balance-sheet`
 - **Parameters:** 
-  - `date`: 可以指定某一日的資料，例如: '2023-08-07'
+  - `date`: 可以指定某一日的資料，例如: '2023-08-23'
 
 **Response:**
 ```json
@@ -76,17 +76,17 @@
             }
         },
         "equity": {
-            "totalAmountFairValue": 213794.8355942127,
-            "totalAmountCostValue": 227556.2355942127,
+            "totalAmountFairValue": 196037.3336277773,
+            "totalAmountCostValue": 209798.7336277773,
             "items": {
                 "retainedEarnings": {
-                    "totalAmountFairValue": 22403.335594212665,
-                    "totalAmountCostValue": 22403.335594212665,
+                    "totalAmountFairValue": 4645.833627777336,
+                    "totalAmountCostValue": 4645.833627777336,
                     "items": {
                         "USDT": {
-                            "amount": 22403.335594212665,
-                            "costValue": 22403.335594212665,
-                            "fairValue": 22403.335594212665
+                            "amount": 4645.833627777336,
+                            "costValue": 4645.833627777336,
+                            "fairValue": 4645.833627777336
                         }
                     }
                 },
