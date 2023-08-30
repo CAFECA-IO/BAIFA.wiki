@@ -124,171 +124,117 @@
 **Response:**
 ```json
 {
-    "success": true,
-    "code": "00000000",
-    "reason": "ERROR_MESSAGE.SUCCESS",
-    "data": {
-  "id": "123456789",
-  "date": "2023-08-25T00:00:00.000Z",
-  "operatingActivities": {
-    "fiatDepositedByCustomers": {
-      "totalAmountFairValue": 5000000,
-      "totalAmountCostValue": 5000000,
-      "items": {
-        "USD": {
-          "amount": 5000000,
-          "fairValue": 5000000,
-          "costValue": 5000000
+  "success": true,
+  "code": "00000000",
+  "reason": "ERROR_MESSAGE.SUCCESS",
+  "data": {
+    "id": "cash_flow-1234567890",
+    "date": "2023-08-25T00:00:00.000Z",
+    "operatingActivities": {
+      "cashDepositedByCustomers": {
+        "totalAmountFairValue": 1000000,
+        "items": {
+          "USD": {
+            "amount": 1000000,
+            "fairValue": 1000000
+          }
         }
-      }
+      },
+      "cashWithdrawnByCustomers": {
+        "totalAmountFairValue": 800000,
+        "items": {
+          "USD": {
+            "amount": 800000,
+            "fairValue": 800000
+          }
+        }
+      },
+      "purchaseOfCryptocurrencies": {
+        "totalAmountFairValue": 500000,
+        "items": {
+          "BTC": {
+            "amount": 10,
+            "fairValue": 50000,
+            "costValue": 45000
+          }
+        }
+      },
+      ...
+      "cashReceivedFromCustomersForTransactionFee": {
+        "totalAmountFairValue": 50000,
+        "items": {
+          "USD": {
+            "amount": 50000,
+            "fairValue": 50000
+          }
+        }
+      },
+      ...
     },
-    "cryptoDepositedByCustomers": {
-      "totalAmountFairValue": 5500000,
-      "totalAmountCostValue": 5500000,
-      "items": {
-        "BTC": {
-          "amount": 10,
-          "fairValue": 450000,
-          "costValue": 450000
+    "supplementalScheduleOfNonCashOperatingActivities": {
+      "cryptocurrenciesDepositedByCustomers": {
+        "totalAmountFairValue": 10,
+        "items": {
+          "BTC": {
+            "amount": 10,
+            "fairValue": 50000,
+            "costValue": 48000
+          }
+        }
+      },
+      "cryptocurrenciesWithdrawnByCustomers": {
+        "totalAmountFairValue": 8,
+        "items": {
+          "BTC": {
+            "amount": 8,
+            "fairValue": 40000,
+            "costValue": 38000
+          }
+        }
+      },
+      ...
+      "cryptocurrenciesReceivedFromCustomersForTransactionFee": {
+        "totalAmountFairValue": 0.5,
+        "items": {
+          "BTC": {
+            "amount": 0.5,
+            "fairValue": 2500,
+            "costValue": 2400
+          }
+        }
+      },
+      ...
+    },
+    "otherSupplementaryItems": {
+      "relatedToCash": {
+        "effectOfExchangeRatesOnCash": {
+          "totalAmountFairValue": 500,
+          "items": {
+            "USD": {
+              "amount": 500,
+              "fairValue": 500
+            }
+          }
         },
-        "ETH": {
-          "amount": 500,
-          "fairValue": 1500000,
-          "costValue": 1500000
+        ...
+      },
+      "relatedToNonCash": {
+        "valuationAdjustmentForCryptocurrencies": {
+          "totalAmountFairValue": 5,
+          "items": {
+            "BTC": {
+              "amount": 5,
+              "fairValue": 250,
+              "costValue": 230
+            }
+          }
         },
-        "USDT": {
-          "amount": 1000000,
-          "fairValue": 1000000,
-          "costValue": 1000000
-        }
-      }
-    },
-    "fiatWithdrawnByCustomers": {
-      "totalAmountFairValue": 4000000,
-      "totalAmountCostValue": 4000000,
-      "items": {
-        "USD": {
-          "amount": 4000000,
-          "fairValue": 4000000,
-          "costValue": 4000000
-        }
-      }
-    },
-    "cryptoWithdrawnByCustomers": {
-      "totalAmountFairValue": 4000000,
-      "totalAmountCostValue": 4000000,
-      "items": {
-        "BTC": {
-          "amount": 8,
-          "fairValue": 360000,
-          "costValue": 360000
-        },
-        "ETH": {
-          "amount": 400,
-          "fairValue": 1200000,
-          "costValue": 1200000
-        },
-        "USDT": {
-          "amount": 800000,
-          "fairValue": 800000,
-          "costValue": 800000
-        }
-      }
-    },
-    "transactionFeeIncome": {
-      "totalAmountFairValue": 1500000,
-      "totalAmountCostValue": 1500000,
-      "items": {
-        "ETH": {
-          "amount": 500,
-          "fairValue": 1500000,
-          "costValue": 1500000
-        }
-      }
-    },
-    "tradingIncome": {
-      "totalAmountFairValue": 300000,
-      "totalAmountCostValue": 300000,
-      "items": {
-        "USD": {
-          "amount": 300000,
-          "fairValue": 300000,
-          "costValue": 300000
-        }
-      }
-    },
-    "tradingExpenses": {
-      "totalAmountFairValue": 300000,
-      "totalAmountCostValue": 300000,
-      "items": {
-        "ETH": {
-          "amount": 100,
-          "fairValue": 300000,
-          "costValue": 300000
-        }
-      }
-    },
-    "interestExpense": {
-      "totalAmountFairValue": 450000,
-      "totalAmountCostValue": 450000,
-      "items": {
-        "BTC": {
-          "amount": 50,
-          "fairValue": 450000,
-          "costValue": 450000
-        }
+        ...
       }
     }
-  },
-  "investingActivities": {},
-  "financingActivities": {
-    "capitalIncrease": {
-      "totalAmountFairValue": 5000000,
-      "totalAmountCostValue": 5000000,
-      "items": {
-        "USD": {
-          "amount": 5000000,
-          "fairValue": 5000000,
-          "costValue": 5000000
-        }
-      }
-    },
-    "debtRepayment": {
-      "totalAmountFairValue": 135000,
-      "totalAmountCostValue": 135000,
-      "items": {
-        "BTC": {
-          "amount": 3,
-          "fairValue": 135000,
-          "costValue": 135000
-        }
-      }
-    },
-    "dividendPayments": {
-      "totalAmountFairValue": 1500000,
-      "totalAmountCostValue": 1500000,
-      "items": {
-        "ETH": {
-          "amount": 500,
-          "fairValue": 1500000,
-          "costValue": 1500000
-        }
-      }
-    },
-    "proceedsFromIssuanceOfCommonStock": {
-      "totalAmountFairValue": 0,
-      "totalAmountCostValue": 0,
-      "items": {}
-    },
-    "treasuryStock": {
-      "totalAmountFairValue": 0,
-      "totalAmountCostValue": 0,
-      "items": {}
-    }
-  },
-  "nonCashOperatingActivities": {}
+  }
 }
-}
+
 ```
 
 ### `/comprehensive-income` API
