@@ -124,21 +124,170 @@
 **Response:**
 ```json
 {
-  "title": "加密貨幣交易所現金流量表 (Cryptocurrency Exchange Cash Flow Statement)",
+    "success": true,
+    "code": "00000000",
+    "reason": "ERROR_MESSAGE.SUCCESS",
+    "data": {
+  "id": "123456789",
+  "date": "2023-08-25T00:00:00.000Z",
   "operatingActivities": {
-    "customerDeposits": {
-      "totalDepositAmountFairValue": 10500000,
-      "details": [
-        {
+    "fiatDepositedByCustomers": {
+      "totalAmountFairValue": 5000000,
+      "totalAmountCostValue": 5000000,
+      "items": {
+        "USD": {
           "amount": 5000000,
-          "currency": "USD",
-          "fairValue": 5000000
-        },
-        // ... 其他操作活動資訊
-      ]
+          "fairValue": 5000000,
+          "costValue": 5000000
+        }
+      }
     },
-    // ... 其他現金流量表資訊
-  }
+    "cryptoDepositedByCustomers": {
+      "totalAmountFairValue": 5500000,
+      "totalAmountCostValue": 5500000,
+      "items": {
+        "BTC": {
+          "amount": 10,
+          "fairValue": 450000,
+          "costValue": 450000
+        },
+        "ETH": {
+          "amount": 500,
+          "fairValue": 1500000,
+          "costValue": 1500000
+        },
+        "USDT": {
+          "amount": 1000000,
+          "fairValue": 1000000,
+          "costValue": 1000000
+        }
+      }
+    },
+    "fiatWithdrawnByCustomers": {
+      "totalAmountFairValue": 4000000,
+      "totalAmountCostValue": 4000000,
+      "items": {
+        "USD": {
+          "amount": 4000000,
+          "fairValue": 4000000,
+          "costValue": 4000000
+        }
+      }
+    },
+    "cryptoWithdrawnByCustomers": {
+      "totalAmountFairValue": 4000000,
+      "totalAmountCostValue": 4000000,
+      "items": {
+        "BTC": {
+          "amount": 8,
+          "fairValue": 360000,
+          "costValue": 360000
+        },
+        "ETH": {
+          "amount": 400,
+          "fairValue": 1200000,
+          "costValue": 1200000
+        },
+        "USDT": {
+          "amount": 800000,
+          "fairValue": 800000,
+          "costValue": 800000
+        }
+      }
+    },
+    "transactionFeeIncome": {
+      "totalAmountFairValue": 1500000,
+      "totalAmountCostValue": 1500000,
+      "items": {
+        "ETH": {
+          "amount": 500,
+          "fairValue": 1500000,
+          "costValue": 1500000
+        }
+      }
+    },
+    "tradingIncome": {
+      "totalAmountFairValue": 300000,
+      "totalAmountCostValue": 300000,
+      "items": {
+        "USD": {
+          "amount": 300000,
+          "fairValue": 300000,
+          "costValue": 300000
+        }
+      }
+    },
+    "tradingExpenses": {
+      "totalAmountFairValue": 300000,
+      "totalAmountCostValue": 300000,
+      "items": {
+        "ETH": {
+          "amount": 100,
+          "fairValue": 300000,
+          "costValue": 300000
+        }
+      }
+    },
+    "interestExpense": {
+      "totalAmountFairValue": 450000,
+      "totalAmountCostValue": 450000,
+      "items": {
+        "BTC": {
+          "amount": 50,
+          "fairValue": 450000,
+          "costValue": 450000
+        }
+      }
+    }
+  },
+  "investingActivities": {},
+  "financingActivities": {
+    "capitalIncrease": {
+      "totalAmountFairValue": 5000000,
+      "totalAmountCostValue": 5000000,
+      "items": {
+        "USD": {
+          "amount": 5000000,
+          "fairValue": 5000000,
+          "costValue": 5000000
+        }
+      }
+    },
+    "debtRepayment": {
+      "totalAmountFairValue": 135000,
+      "totalAmountCostValue": 135000,
+      "items": {
+        "BTC": {
+          "amount": 3,
+          "fairValue": 135000,
+          "costValue": 135000
+        }
+      }
+    },
+    "dividendPayments": {
+      "totalAmountFairValue": 1500000,
+      "totalAmountCostValue": 1500000,
+      "items": {
+        "ETH": {
+          "amount": 500,
+          "fairValue": 1500000,
+          "costValue": 1500000
+        }
+      }
+    },
+    "proceedsFromIssuanceOfCommonStock": {
+      "totalAmountFairValue": 0,
+      "totalAmountCostValue": 0,
+      "items": {}
+    },
+    "treasuryStock": {
+      "totalAmountFairValue": 0,
+      "totalAmountCostValue": 0,
+      "items": {}
+    }
+  },
+  "nonCashOperatingActivities": {}
+}
 }
 ```
 
