@@ -159,8 +159,62 @@
           }
         }
       },
-      ...
-      "cashReceivedFromCustomersForTransactionFee": {
+      "disposalOfCryptocurrencies": {
+        "totalAmountFairValue": 450000,
+        "items": {
+          "BTC": {
+            "amount": 9,
+            "fairValue": 50000,
+            "costValue": 45000
+          }
+        }
+      },
+      "cashPaidToSuppliersForExpenses": {
+        "totalAmountFairValue": 100000,
+        "items": {
+          "USD": {
+            "amount": 100000,
+            "fairValue": 100000
+          }
+        }
+      },
+      "cashReceivedFromCustomersAsTransactionFee": {
+        "totalAmountFairValue": 5000,
+        "items": {
+          "USD": {
+            "amount": 5000,
+            "fairValue": 5000
+          }
+        }
+      },
+      "cashReceivedFromCustomersForLiquidationInCFDTrading": {
+        "totalAmountFairValue": 200000,
+        "items": {
+          "USD": {
+            "amount": 200000,
+            "fairValue": 200000
+          }
+        }
+      },
+      "cashPaidToCustomersAsRebatesForTransactionFees": {
+        "totalAmountFairValue": 1000,
+        "items": {
+          "USD": {
+            "amount": 1000,
+            "fairValue": 1000
+          }
+        }
+      },
+      "cashPaidToCustomersForCFDTradingProfits": {
+        "totalAmountFairValue": 150000,
+        "items": {
+          "USD": {
+            "amount": 150000,
+            "fairValue": 150000
+          }
+        }
+      },
+      "insuranceFundForPerpetualContracts": {
         "totalAmountFairValue": 50000,
         "items": {
           "USD": {
@@ -169,7 +223,83 @@
           }
         }
       },
-      ...
+      "cashPaidToCustomersForFundingRatesInPerpetualContract": {
+        "totalAmountFairValue": 10000,
+        "items": {
+          "USD": {
+            "amount": 10000,
+            "fairValue": 10000
+          }
+        }
+      },
+      "cashPaidToCustomersForPerpetualContractProfits": {
+        "totalAmountFairValue": 120000,
+        "items": {
+          "USD": {
+            "amount": 120000,
+            "fairValue": 120000
+          }
+        }
+      },
+      "cashReceivedFromCustomersForLiquidationInPerpetualContract": {
+        "totalAmountFairValue": 130000,
+        "items": {
+          "USD": {
+            "amount": 130000,
+            "fairValue": 130000
+          }
+        }
+      }
+    },
+    "investingActivities": {
+      "details": "略"
+    },
+    "financingActivities": {
+      "proceedsFromIssuanceOfCommonStock": {
+        "totalAmountFairValue": 500000,
+        "items": {
+          "USD": {
+            "amount": 500000,
+            "fairValue": 500000
+          }
+        }
+      },
+      "longTermDebt": {
+        "totalAmountFairValue": 300000,
+        "items": {
+          "USD": {
+            "amount": 300000,
+            "fairValue": 300000
+          }
+        }
+      },
+      "shortTermBorrowings": {
+        "totalAmountFairValue": 100000,
+        "items": {
+          "USD": {
+            "amount": 100000,
+            "fairValue": 100000
+          }
+        }
+      },
+      "paymentsOfDividends": {
+        "totalAmountFairValue": 50000,
+        "items": {
+          "USD": {
+            "amount": 50000,
+            "fairValue": 50000
+          }
+        }
+      },
+      "treasuryStock": {
+        "totalAmountFairValue": 200000,
+        "items": {
+          "USD": {
+            "amount": 200000,
+            "fairValue": 200000
+          }
+        }
+      }
     },
     "supplementalScheduleOfNonCashOperatingActivities": {
       "cryptocurrenciesDepositedByCustomers": {
@@ -192,8 +322,47 @@
           }
         }
       },
-      ...
-      "cryptocurrenciesReceivedFromCustomersForTransactionFee": {
+      "cryptocurrencyInflows": {
+        "totalAmountFairValue": 5,
+        "items": {
+          "BTC": {
+            "amount": 5,
+            "fairValue": 25000,
+            "costValue": 24000
+          }
+        }
+      },
+      "cryptocurrencyOutflows": {
+        "totalAmountFairValue": 3,
+        "items": {
+          "BTC": {
+            "amount": 3,
+            "fairValue": 15000,
+            "costValue": 14500
+          }
+        }
+      },
+      "purchaseOfCryptocurrenciesWithNonCashConsideration": {
+        "totalAmountFairValue": 2,
+        "items": {
+          "BTC": {
+            "amount": 2,
+            "fairValue": 10000,
+            "costValue": 9800
+          }
+        }
+      },
+      "disposalOfCryptocurrenciesForNonCashConsideration": {
+        "totalAmountFairValue": 1,
+        "items": {
+          "BTC": {
+            "amount": 1,
+            "fairValue": 5000,
+            "costValue": 4900
+          }
+        }
+      },
+      "cryptocurrenciesReceivedFromCustomersAsTransactionFees": {
         "totalAmountFairValue": 0.5,
         "items": {
           "BTC": {
@@ -203,7 +372,96 @@
           }
         }
       },
-      ...
+      "cryptocurrenciesReceivedFromCustomersForLiquidationInCFDTrading": {
+        "totalAmountFairValue": 0.3,
+        "items": {
+          "BTC": {
+            "amount": 0.3,
+            "fairValue": 1500,
+            "costValue": 1450
+          }
+        }
+      },
+      "cryptocurrenciesPaidToCustomersAsRebatesForTransactionFees": {
+        "totalAmountFairValue": 0.1,
+        "items": {
+          "BTC": {
+            "amount": 0.1,
+            "fairValue": 500,
+            "costValue": 480
+          }
+        }
+      },
+      "cryptocurrenciesPaidToSuppliersForExpenses": {
+        "totalAmountFairValue": 0.2,
+        "items": {
+          "BTC": {
+            "amount": 0.2,
+            "fairValue": 1000,
+            "costValue": 960
+          }
+        }
+      },
+      "cryptocurrenciesPaidToCustomersForCFDTradingProfits": {
+        "totalAmountFairValue": 0.4,
+        "items": {
+          "BTC": {
+            "amount": 0.4,
+            "fairValue": 2000,
+            "costValue": 1920
+          }
+        }
+      },
+      "insuranceFundForPerpetualContractsWithNonCashConsideration": {
+        "totalAmountFairValue": 0.6,
+        "items": {
+          "BTC": {
+            "amount": 0.6,
+            "fairValue": 3000,
+            "costValue": 2880
+          }
+        }
+      },
+      "cryptocurrenciesReceivedFromCustomersForLiquidationInPerpetualContract": {
+        "totalAmountFairValue": 0.7,
+        "items": {
+          "BTC": {
+            "amount": 0.7,
+            "fairValue": 3500,
+            "costValue": 3360
+          }
+        }
+      },
+      "cryptocurrenciesPaidToCustomersForPerpetualContractProfits": {
+        "totalAmountFairValue": 0.8,
+        "items": {
+          "BTC": {
+            "amount": 0.8,
+            "fairValue": 4000,
+            "costValue": 3840
+          }
+        }
+      },
+      "cryptocurrenciesPaidToCustomersForFundingRatesInPerpetualContract": {
+        "totalAmountFairValue": 0.9,
+        "items": {
+          "BTC": {
+            "amount": 0.9,
+            "fairValue": 4500,
+            "costValue": 4320
+          }
+        }
+      },
+      "cryptocurrenciesPaidToCustomersForProfitsInPerpetualContract": {
+        "totalAmountFairValue": 1.0,
+        "items": {
+          "BTC": {
+            "amount": 1.0,
+            "fairValue": 5000,
+            "costValue": 4800
+          }
+        }
+      }
     },
     "otherSupplementaryItems": {
       "relatedToCash": {
@@ -216,7 +474,33 @@
             }
           }
         },
-        ...
+        "cashCashEquivalentsAndRestrictedCashBeginningOfPeriod": {
+          "totalAmountFairValue": 1000000,
+          "items": {
+            "USD": {
+              "amount": 1000000,
+              "fairValue": 1000000
+            }
+          }
+        },
+        "cashCashEquivalentsAndRestrictedCashEndOfPeriod": {
+          "totalAmountFairValue": 1100000,
+          "items": {
+            "USD": {
+              "amount": 1100000,
+              "fairValue": 1100000
+            }
+          }
+        },
+        "netIncreaseDecreaseInCashCashEquivalentsAndRestrictedCash": {
+          "totalAmountFairValue": 100000,
+          "items": {
+            "USD": {
+              "amount": 100000,
+              "fairValue": 100000
+            }
+          }
+        }
       },
       "relatedToNonCash": {
         "valuationAdjustmentForCryptocurrencies": {
@@ -229,12 +513,40 @@
             }
           }
         },
-        ...
+        "cryptocurrenciesBeginningOfPeriod": {
+          "totalAmountFairValue": 50,
+          "items": {
+            "BTC": {
+              "amount": 50,
+              "fairValue": 2500,
+              "costValue": 2400
+            }
+          }
+        },
+        "cryptocurrenciesEndOfPeriod": {
+          "totalAmountFairValue": 55,
+          "items": {
+            "BTC": {
+              "amount": 55,
+              "fairValue": 2750,
+              "costValue": 2640
+            }
+          }
+        },
+        "netIncreaseDecreaseInCryptocurrencies": {
+          "totalAmountFairValue": 5,
+          "items": {
+            "BTC": {
+              "amount": 5,
+              "fairValue": 250,
+              "costValue": 240
+            }
+          }
+        }
       }
     }
   }
 }
-
 ```
 
 ### `/comprehensive-income` API
