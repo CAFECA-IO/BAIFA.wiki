@@ -559,6 +559,214 @@
 
 **Response:**
 ```json
+{
+    "success": true,
+    "code": "00000000",
+    "reason": "ERROR_MESSAGE.SUCCESS",
+    "data": {
+        "id": "comprehensive_icome-1693785600_1693871999",
+        "startDate": "2023-08-04T16:00:00.000Z",
+        "endDate": "2023-09-03T16:00:00.000Z",
+        "income": {
+            "weightedAverageCost": 5170.671840689536,
+            "details": {
+                "transactionFee": {
+                    "totalAmountFairValue": 0,
+                    "weightedAverageCost": 0,
+                    "breakdown": {
+                        "USDT": {
+                            "currencyType": "CRYPTOCURRENCY",
+                            "name": "USDT",
+                            "amount": 0,
+                            "weightedAverageCost": 0,
+                            "fairValue": 0
+                        }
+                    }
+                },
+                "spreadFee": {
+                    "totalAmountFairValue": 5084.259880689536,
+                    "weightedAverageCost": 5084.259880689536,
+                    "breakdown": {
+                        "USDT": {
+                            "currencyType": "CRYPTOCURRENCY",
+                            "name": "USDT",
+                            "amount": 5084.259880689536,
+                            "weightedAverageCost": 5084.259880689536,
+                            "fairValue": 5084.259880689536
+                        }
+                    }
+                },
+                "guaranteedStopFee": {
+                    "totalAmountFairValue": 86.41196,
+                    "weightedAverageCost": 86.41196000000001,
+                    "breakdown": {
+                        "USDT": {
+                            "currencyType": "CRYPTOCURRENCY",
+                            "name": "USDT",
+                            "amount": 86.41196000000001,
+                            "weightedAverageCost": 86.41196000000001,
+                            "fairValue": 86.41196
+                        }
+                    }
+                },
+                "liquidationFee": {
+                    "totalAmountFairValue": 0,
+                    "weightedAverageCost": 0,
+                    "breakdown": {
+                        "USDT": {
+                            "currencyType": "CRYPTOCURRENCY",
+                            "name": "USDT",
+                            "amount": 0,
+                            "weightedAverageCost": 0,
+                            "fairValue": 0
+                        }
+                    }
+                },
+                "withdrawalFee": {
+                    "totalAmountFairValue": 0,
+                    "weightedAverageCost": 0,
+                    "breakdown": {
+                        "USDT": {
+                            "currencyType": "CRYPTOCURRENCY",
+                            "name": "USDT",
+                            "amount": 0,
+                            "weightedAverageCost": 0,
+                            "fairValue": 0
+                        }
+                    }
+                },
+                "depositFee": {
+                    "totalAmountFairValue": 0,
+                    "weightedAverageCost": 0,
+                    "breakdown": {
+                        "USDT": {
+                            "currencyType": "CRYPTOCURRENCY",
+                            "name": "USDT",
+                            "amount": 0,
+                            "weightedAverageCost": 0,
+                            "fairValue": 0
+                        }
+                    }
+                },
+                "otherIncome": {
+                    "totalAmountFairValue": 0,
+                    "weightedAverageCost": 0,
+                    "breakdown": {
+                        "ETH": {
+                            "currencyType": "CRYPTOCURRENCY",
+                            "name": "ETH",
+                            "amount": 0,
+                            "weightedAverageCost": 0,
+                            "fairValue": 0
+                        },
+                        "BTC": {
+                            "currencyType": "CRYPTOCURRENCY",
+                            "name": "BTC",
+                            "amount": 0,
+                            "weightedAverageCost": 0,
+                            "fairValue": 0
+                        },
+                        "USDT": {
+                            "currencyType": "CRYPTOCURRENCY",
+                            "name": "USDT",
+                            "amount": 0,
+                            "weightedAverageCost": 0,
+                            "fairValue": 0
+                        }
+                    }
+                }
+            }
+        },
+        "costs": {
+            "weightedAverageCost": 0,
+            "details": {
+                "technicalProviderFee": 0,
+                "marketDataProviderFee": 0,
+                "newCoinListingCost": 0
+            }
+        },
+        "operatingExpenses": {
+            "weightedAverageCost": 0,
+            "details": {
+                "salaries": 0,
+                "rent": 0,
+                "marketing": 0,
+                "commissionRebates": {
+                    "totalAmountFairValue": 0,
+                    "weightedAverageCost": 0,
+                    "breakdown": {
+                        "ETH": {
+                            "currencyType": "CRYPTOCURRENCY",
+                            "name": "ETH",
+                            "amount": 0,
+                            "weightedAverageCost": 0,
+                            "fairValue": 0
+                        },
+                        "BTC": {
+                            "currencyType": "CRYPTOCURRENCY",
+                            "name": "BTC",
+                            "amount": 0,
+                            "weightedAverageCost": 0,
+                            "fairValue": 0
+                        },
+                        "USDT": {
+                            "currencyType": "CRYPTOCURRENCY",
+                            "name": "USDT",
+                            "amount": 0,
+                            "weightedAverageCost": 0,
+                            "fairValue": 0
+                        }
+                    }
+                }
+            }
+        },
+        "financialCosts": {
+            "weightedAverageCost": 0,
+            "details": {
+                "interestExpense": 0,
+                "cryptocurrencyForexLosses": 0,
+                "fiatToCryptocurrencyConversionLosses": 0,
+                "cryptocurrencyToFiatConversionLosses": 0,
+                "fiatToFiatConversionLosses": 0
+            }
+        },
+        "otherGainsLosses": {
+            "weightedAverageCost": 0,
+            "details": {
+                "investmentGains": 0,
+                "forexGains": 0,
+                "cryptocurrencyGains": {
+                    "totalAmountFairValue": 0,
+                    "weightedAverageCost": 0,
+                    "breakdown": {
+                        "ETH": {
+                            "currencyType": "CRYPTOCURRENCY",
+                            "name": "ETH",
+                            "amount": 0,
+                            "weightedAverageCost": 0,
+                            "fairValue": 0
+                        },
+                        "BTC": {
+                            "currencyType": "CRYPTOCURRENCY",
+                            "name": "BTC",
+                            "amount": 0,
+                            "weightedAverageCost": 0,
+                            "fairValue": 0
+                        },
+                        "USDT": {
+                            "currencyType": "CRYPTOCURRENCY",
+                            "name": "USDT",
+                            "amount": 0,
+                            "weightedAverageCost": 0,
+                            "fairValue": 0
+                        }
+                    }
+                }
+            }
+        },
+        "netProfit": 5170.671840689536
+    }
+}
 ```
 
 ### `/exchange-rates` API
