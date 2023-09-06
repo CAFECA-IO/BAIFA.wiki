@@ -648,33 +648,6 @@
                         }
                     }
                 },
-                "otherIncome": {
-                    "totalAmountFairValue": 0,
-                    "weightedAverageCost": 0,
-                    "breakdown": {
-                        "ETH": {
-                            "currencyType": "CRYPTOCURRENCY",
-                            "name": "ETH",
-                            "amount": 0,
-                            "weightedAverageCost": 0,
-                            "fairValue": 0
-                        },
-                        "BTC": {
-                            "currencyType": "CRYPTOCURRENCY",
-                            "name": "BTC",
-                            "amount": 0,
-                            "weightedAverageCost": 0,
-                            "fairValue": 0
-                        },
-                        "USDT": {
-                            "currencyType": "CRYPTOCURRENCY",
-                            "name": "USDT",
-                            "amount": 0,
-                            "weightedAverageCost": 0,
-                            "fairValue": 0
-                        }
-                    }
-                }
             }
         },
         "costs": {
