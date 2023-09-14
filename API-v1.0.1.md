@@ -13,104 +13,111 @@
     "code": "00000000",
     "reason": "ERROR_MESSAGE.SUCCESS",
     "data": {
-        "id": "balance_sheet-1692835200_1692921599",
-        "date": "2023-08-23T16:00:00.000Z",
+        "id": "balance_sheet-1694563200_1694649599",
+        "date": "2023-09-12T16:00:00.000Z",
         "assets": {
             "totalAmountFairValue": 0,
-            "totalAmountCostValue": 0,
-            "items": {
+            "weightedAverageCost": 0,
+            "details": {
                 "accountsReceivable": {
                     "totalAmountFairValue": 0,
-                    "totalAmountCostValue": 0,
-                    "items": {
-                        "ETH": {
-                            "amount": 0,
-                            "costValue": 0,
-                            "fairValue": 0,
-                        },
-                    },
+                    "weightedAverageCost": 0,
+                    "breakdown": {}
                 },
                 "cryptocurrency": {
                     "totalAmountFairValue": 0,
-                    "totalAmountCostValue": 0,
-                    "items": {
-                        "USDT": {
-                            "amount": 0,
-                            "costValue": 0,
-                            "fairValue": 0,
-                        },
-                        "ETH": {
-                            "amount": 0,
-                            "costValue": 0,
-                            "fairValue": 0,
-                        },
-                    },
+                    "weightedAverageCost": 0,
+                    "breakdown": {}
                 },
                 "cashAndCashEquivalent": {
                     "totalAmountFairValue": 0,
-                    "totalAmountCostValue": 0,
-                    "items": {}
+                    "weightedAverageCost": 0,
+                    "breakdown": {}
+                }
+            }
+        },
+        "nonAssets": {
+            "totalAmountFairValue": 0,
+            "weightedAverageCost": 0,
+            "details": {
+                "accountsReceivable": {
+                    "totalAmountFairValue": 0,
+                    "weightedAverageCost": 0,
+                    "breakdown": {}
+                },
+                "cashAndCashEquivalent": {
+                    "totalAmountFairValue": 0,
+                    "weightedAverageCost": 0,
+                    "breakdown": {}
                 }
             }
         },
         "liabilities": {
-            "totalAmountFairValue": 22403.335594212665,
-            "totalAmountCostValue": 22403.335594212665,
-            "items": {
+            "totalAmountFairValue": -1580.072662926,
+            "weightedAverageCost": -1580.072662926,
+            "details": {
                 "accountsPayable": {
                     "totalAmountFairValue": 0,
-                    "totalAmountCostValue": 0,
-                    "items": {}
+                    "weightedAverageCost": 0,
+                    "breakdown": {}
                 },
                 "userDeposit": {
-                    "totalAmountFairValue": 22403.335594212665,
-                    "totalAmountCostValue": 22403.335594212665,
-                    "items": {
+                    "totalAmountFairValue": -1580.072662926,
+                    "weightedAverageCost": -1580.072662926,
+                    "breakdown": {
                         "USDT": {
-                            "amount": 22403.335594212665,
-                            "costValue": 22403.335594212665,
-                            "fairValue": 22403.335594212665
+                            "name": "USDT",
+                            "amount": "12782.68243707400001",
+                            "fairValue": "12782.68243707400001"
+                        },
+                        "ETH": {
+                            "name": "ETH",
+                            "amount": "-5.62",
+                            "fairValue": "-9109.2051"
+                        },
+                        "BTC": {
+                            "name": "BTC",
+                            "amount": "-0.2",
+                            "fairValue": "-5253.55"
                         }
                     }
                 }
             }
         },
         "equity": {
-            "totalAmountFairValue": 196037.3336277773,
-            "totalAmountCostValue": 209798.7336277773,
-            "items": {
+            "totalAmountFairValue": 239.0413,
+            "weightedAverageCost": 239.0413,
+            "details": {
                 "retainedEarnings": {
-                    "totalAmountFairValue": 4645.833627777336,
-                    "totalAmountCostValue": 4645.833627777336,
-                    "items": {
+                    "totalAmountFairValue": 239.0413,
+                    "weightedAverageCost": 239.0413,
+                    "breakdown": {
                         "USDT": {
-                            "amount": 4645.833627777336,
-                            "costValue": 4645.833627777336,
-                            "fairValue": 4645.833627777336
+                            "name": "USDT",
+                            "amount": "239.0413",
+                            "fairValue": "239.0413"
+                        },
+                        "ETH": {
+                            "name": "ETH",
+                            "amount": "0",
+                            "fairValue": "0"
+                        },
+                        "BTC": {
+                            "name": "BTC",
+                            "amount": "0",
+                            "fairValue": "0"
                         }
                     }
                 },
                 "capital": {
-                    "totalAmountFairValue": 191391.5,
-                    "totalAmountCostValue": 205152.9,
-                    "items": {
-                        "BTC": {
-                            "amount": 1,
-                            "costValue": 26432.9,
-                            "fairValue": 26051.5,
-                        },
-                        "ETH": {
-                            "amount": 100,
-                            "costValue": 178720,
-                            "fairValue": 165340,
-                        },
-                    },
+                    "totalAmountFairValue": 0,
+                    "weightedAverageCost": 0,
+                    "breakdown": {}
                 }
             }
         }
     }
 }
-
 ```
 
 ### `/cash-flow` API
