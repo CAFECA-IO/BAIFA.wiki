@@ -151,20 +151,6 @@
                             "amount": 0,
                             "weightedAverageCost": 0,
                             "fairValue": 0
-                        },
-                        "TWD": {
-                            "currencyType": "FIAT",
-                            "name": "TWD",
-                            "amount": 0,
-                            "weightedAverageCost": 0,
-                            "fairValue": 0
-                        },
-                        "HKD": {
-                            "currencyType": "FIAT",
-                            "name": "HKD",
-                            "amount": 0,
-                            "weightedAverageCost": 0,
-                            "fairValue": 0
                         }
                     }
                 },
@@ -175,20 +161,6 @@
                         "USD": {
                             "currencyType": "FIAT",
                             "name": "USD",
-                            "amount": 0,
-                            "weightedAverageCost": 0,
-                            "fairValue": 0
-                        },
-                        "TWD": {
-                            "currencyType": "FIAT",
-                            "name": "TWD",
-                            "amount": 0,
-                            "weightedAverageCost": 0,
-                            "fairValue": 0
-                        },
-                        "HKD": {
-                            "currencyType": "FIAT",
-                            "name": "HKD",
                             "amount": 0,
                             "weightedAverageCost": 0,
                             "fairValue": 0
@@ -214,7 +186,39 @@
                             },
                             "to": {
                                 "currencyType": "CRYPTOCURRENCY",
+                                "name": "ETH",
+                                "amount": 0,
+                                "weightedAverageCost": 0,
+                                "fairValue": 0
+                            }
+                        },
+                        {
+                            "from": {
+                                "currencyType": "FIAT",
+                                "name": "USD",
+                                "amount": 0,
+                                "weightedAverageCost": 0,
+                                "fairValue": 0
+                            },
+                            "to": {
+                                "currencyType": "CRYPTOCURRENCY",
                                 "name": "BTC",
+                                "amount": 0,
+                                "weightedAverageCost": 0,
+                                "fairValue": 0
+                            }
+                        },
+                        {
+                            "from": {
+                                "currencyType": "FIAT",
+                                "name": "USD",
+                                "amount": 0,
+                                "weightedAverageCost": 0,
+                                "fairValue": 0
+                            },
+                            "to": {
+                                "currencyType": "CRYPTOCURRENCY",
+                                "name": "USDT",
                                 "amount": 0,
                                 "weightedAverageCost": 0,
                                 "fairValue": 0
@@ -230,7 +234,56 @@
                     "type": "CRYPTO_TO_FIAT",
                     "weightedAverageCost": 0,
                     "totalAmountFairValue": 0,
-                    "details": []
+                    "details": [
+                        {
+                            "from": {
+                                "currencyType": "CRYPTOCURRENCY",
+                                "name": "ETH",
+                                "amount": 0,
+                                "weightedAverageCost": 0,
+                                "fairValue": 0
+                            },
+                            "to": {
+                                "currencyType": "FIAT",
+                                "name": "USD",
+                                "amount": 0,
+                                "weightedAverageCost": 0,
+                                "fairValue": 0
+                            }
+                        },
+                        {
+                            "from": {
+                                "currencyType": "CRYPTOCURRENCY",
+                                "name": "BTC",
+                                "amount": 0,
+                                "weightedAverageCost": 0,
+                                "fairValue": 0
+                            },
+                            "to": {
+                                "currencyType": "FIAT",
+                                "name": "USD",
+                                "amount": 0,
+                                "weightedAverageCost": 0,
+                                "fairValue": 0
+                            }
+                        },
+                        {
+                            "from": {
+                                "currencyType": "CRYPTOCURRENCY",
+                                "name": "USDT",
+                                "amount": 0,
+                                "weightedAverageCost": 0,
+                                "fairValue": 0
+                            },
+                            "to": {
+                                "currencyType": "FIAT",
+                                "name": "USD",
+                                "amount": 0,
+                                "weightedAverageCost": 0,
+                                "fairValue": 0
+                            }
+                        }
+                    ]
                 },
                 "cashPaidToSuppliersForExpenses": {
                     "totalAmountFairValue": 0,
@@ -239,20 +292,6 @@
                         "USD": {
                             "currencyType": "FIAT",
                             "name": "USD",
-                            "amount": 0,
-                            "weightedAverageCost": 0,
-                            "fairValue": 0
-                        },
-                        "TWD": {
-                            "currencyType": "FIAT",
-                            "name": "TWD",
-                            "amount": 0,
-                            "weightedAverageCost": 0,
-                            "fairValue": 0
-                        },
-                        "HKD": {
-                            "currencyType": "FIAT",
-                            "name": "HKD",
                             "amount": 0,
                             "weightedAverageCost": 0,
                             "fairValue": 0
@@ -269,20 +308,6 @@
                             "amount": 0,
                             "weightedAverageCost": 0,
                             "fairValue": 0
-                        },
-                        "TWD": {
-                            "currencyType": "FIAT",
-                            "name": "TWD",
-                            "amount": 0,
-                            "weightedAverageCost": 0,
-                            "fairValue": 0
-                        },
-                        "HKD": {
-                            "currencyType": "FIAT",
-                            "name": "HKD",
-                            "amount": 0,
-                            "weightedAverageCost": 0,
-                            "fairValue": 0
                         }
                     }
                 },
@@ -293,20 +318,6 @@
                         "USD": {
                             "currencyType": "FIAT",
                             "name": "USD",
-                            "amount": 0,
-                            "weightedAverageCost": 0,
-                            "fairValue": 0
-                        },
-                        "TWD": {
-                            "currencyType": "FIAT",
-                            "name": "TWD",
-                            "amount": 0,
-                            "weightedAverageCost": 0,
-                            "fairValue": 0
-                        },
-                        "HKD": {
-                            "currencyType": "FIAT",
-                            "name": "HKD",
                             "amount": 0,
                             "weightedAverageCost": 0,
                             "fairValue": 0
@@ -323,20 +334,6 @@
                             "amount": 0,
                             "weightedAverageCost": 0,
                             "fairValue": 0
-                        },
-                        "TWD": {
-                            "currencyType": "FIAT",
-                            "name": "TWD",
-                            "amount": 0,
-                            "weightedAverageCost": 0,
-                            "fairValue": 0
-                        },
-                        "HKD": {
-                            "currencyType": "FIAT",
-                            "name": "HKD",
-                            "amount": 0,
-                            "weightedAverageCost": 0,
-                            "fairValue": 0
                         }
                     }
                 },
@@ -347,20 +344,6 @@
                         "USD": {
                             "currencyType": "FIAT",
                             "name": "USD",
-                            "amount": 0,
-                            "weightedAverageCost": 0,
-                            "fairValue": 0
-                        },
-                        "TWD": {
-                            "currencyType": "FIAT",
-                            "name": "TWD",
-                            "amount": 0,
-                            "weightedAverageCost": 0,
-                            "fairValue": 0
-                        },
-                        "HKD": {
-                            "currencyType": "FIAT",
-                            "name": "HKD",
                             "amount": 0,
                             "weightedAverageCost": 0,
                             "fairValue": 0
@@ -377,20 +360,6 @@
                             "amount": 0,
                             "weightedAverageCost": 0,
                             "fairValue": 0
-                        },
-                        "TWD": {
-                            "currencyType": "FIAT",
-                            "name": "TWD",
-                            "amount": 0,
-                            "weightedAverageCost": 0,
-                            "fairValue": 0
-                        },
-                        "HKD": {
-                            "currencyType": "FIAT",
-                            "name": "HKD",
-                            "amount": 0,
-                            "weightedAverageCost": 0,
-                            "fairValue": 0
                         }
                     }
                 },
@@ -401,20 +370,6 @@
                         "USD": {
                             "currencyType": "FIAT",
                             "name": "USD",
-                            "amount": 0,
-                            "weightedAverageCost": 0,
-                            "fairValue": 0
-                        },
-                        "TWD": {
-                            "currencyType": "FIAT",
-                            "name": "TWD",
-                            "amount": 0,
-                            "weightedAverageCost": 0,
-                            "fairValue": 0
-                        },
-                        "HKD": {
-                            "currencyType": "FIAT",
-                            "name": "HKD",
                             "amount": 0,
                             "weightedAverageCost": 0,
                             "fairValue": 0
@@ -431,20 +386,6 @@
                             "amount": 0,
                             "weightedAverageCost": 0,
                             "fairValue": 0
-                        },
-                        "TWD": {
-                            "currencyType": "FIAT",
-                            "name": "TWD",
-                            "amount": 0,
-                            "weightedAverageCost": 0,
-                            "fairValue": 0
-                        },
-                        "HKD": {
-                            "currencyType": "FIAT",
-                            "name": "HKD",
-                            "amount": 0,
-                            "weightedAverageCost": 0,
-                            "fairValue": 0
                         }
                     }
                 },
@@ -455,20 +396,6 @@
                         "USD": {
                             "currencyType": "FIAT",
                             "name": "USD",
-                            "amount": 0,
-                            "weightedAverageCost": 0,
-                            "fairValue": 0
-                        },
-                        "TWD": {
-                            "currencyType": "FIAT",
-                            "name": "TWD",
-                            "amount": 0,
-                            "weightedAverageCost": 0,
-                            "fairValue": 0
-                        },
-                        "HKD": {
-                            "currencyType": "FIAT",
-                            "name": "HKD",
                             "amount": 0,
                             "weightedAverageCost": 0,
                             "fairValue": 0
@@ -494,20 +421,6 @@
                             "amount": 0,
                             "weightedAverageCost": 0,
                             "fairValue": 0
-                        },
-                        "TWD": {
-                            "currencyType": "FIAT",
-                            "name": "TWD",
-                            "amount": 0,
-                            "weightedAverageCost": 0,
-                            "fairValue": 0
-                        },
-                        "HKD": {
-                            "currencyType": "FIAT",
-                            "name": "HKD",
-                            "amount": 0,
-                            "weightedAverageCost": 0,
-                            "fairValue": 0
                         }
                     }
                 },
@@ -518,20 +431,6 @@
                         "USD": {
                             "currencyType": "FIAT",
                             "name": "USD",
-                            "amount": 0,
-                            "weightedAverageCost": 0,
-                            "fairValue": 0
-                        },
-                        "TWD": {
-                            "currencyType": "FIAT",
-                            "name": "TWD",
-                            "amount": 0,
-                            "weightedAverageCost": 0,
-                            "fairValue": 0
-                        },
-                        "HKD": {
-                            "currencyType": "FIAT",
-                            "name": "HKD",
                             "amount": 0,
                             "weightedAverageCost": 0,
                             "fairValue": 0
@@ -548,20 +447,6 @@
                             "amount": 0,
                             "weightedAverageCost": 0,
                             "fairValue": 0
-                        },
-                        "TWD": {
-                            "currencyType": "FIAT",
-                            "name": "TWD",
-                            "amount": 0,
-                            "weightedAverageCost": 0,
-                            "fairValue": 0
-                        },
-                        "HKD": {
-                            "currencyType": "FIAT",
-                            "name": "HKD",
-                            "amount": 0,
-                            "weightedAverageCost": 0,
-                            "fairValue": 0
                         }
                     }
                 },
@@ -572,20 +457,6 @@
                         "USD": {
                             "currencyType": "FIAT",
                             "name": "USD",
-                            "amount": 0,
-                            "weightedAverageCost": 0,
-                            "fairValue": 0
-                        },
-                        "TWD": {
-                            "currencyType": "FIAT",
-                            "name": "TWD",
-                            "amount": 0,
-                            "weightedAverageCost": 0,
-                            "fairValue": 0
-                        },
-                        "HKD": {
-                            "currencyType": "FIAT",
-                            "name": "HKD",
                             "amount": 0,
                             "weightedAverageCost": 0,
                             "fairValue": 0
@@ -602,20 +473,6 @@
                             "amount": 0,
                             "weightedAverageCost": 0,
                             "fairValue": 0
-                        },
-                        "TWD": {
-                            "currencyType": "FIAT",
-                            "name": "TWD",
-                            "amount": 0,
-                            "weightedAverageCost": 0,
-                            "fairValue": 0
-                        },
-                        "HKD": {
-                            "currencyType": "FIAT",
-                            "name": "HKD",
-                            "amount": 0,
-                            "weightedAverageCost": 0,
-                            "fairValue": 0
                         }
                     }
                 }
@@ -628,6 +485,13 @@
                     "totalAmountFairValue": 900,
                     "weightedAverageCost": 900,
                     "breakdown": {
+                        "BTC": {
+                            "currencyType": "CRYPTOCURRENCY",
+                            "name": "BTC",
+                            "amount": 0,
+                            "weightedAverageCost": 0,
+                            "fairValue": 0
+                        },
                         "ETH": {
                             "currencyType": "CRYPTOCURRENCY",
                             "name": "ETH",
@@ -641,13 +505,6 @@
                             "amount": 900,
                             "weightedAverageCost": 900,
                             "fairValue": 900
-                        },
-                        "BTC": {
-                            "currencyType": "CRYPTOCURRENCY",
-                            "name": "BTC",
-                            "amount": 0,
-                            "weightedAverageCost": 0,
-                            "fairValue": 0
                         }
                     }
                 },
@@ -655,6 +512,13 @@
                     "totalAmountFairValue": 0,
                     "weightedAverageCost": 0,
                     "breakdown": {
+                        "BTC": {
+                            "currencyType": "CRYPTOCURRENCY",
+                            "name": "BTC",
+                            "amount": 0,
+                            "weightedAverageCost": 0,
+                            "fairValue": 0
+                        },
                         "ETH": {
                             "currencyType": "CRYPTOCURRENCY",
                             "name": "ETH",
@@ -665,13 +529,6 @@
                         "USDT": {
                             "currencyType": "CRYPTOCURRENCY",
                             "name": "USDT",
-                            "amount": 0,
-                            "weightedAverageCost": 0,
-                            "fairValue": 0
-                        },
-                        "BTC": {
-                            "currencyType": "CRYPTOCURRENCY",
-                            "name": "BTC",
                             "amount": 0,
                             "weightedAverageCost": 0,
                             "fairValue": 0
@@ -740,7 +597,40 @@
                     "type": "STABLECOIN_TO_CRYPTO",
                     "weightedAverageCost": 0,
                     "totalAmountFairValue": 0,
-                    "details": []
+                    "details": [
+                        {
+                            "from": {
+                                "currencyType": "CRYPTOCURRENCY",
+                                "name": "USDT",
+                                "amount": 0,
+                                "weightedAverageCost": 0,
+                                "fairValue": 0
+                            },
+                            "to": {
+                                "currencyType": "CRYPTOCURRENCY",
+                                "name": "ETH",
+                                "amount": 0,
+                                "weightedAverageCost": 0,
+                                "fairValue": 0
+                            }
+                        },
+                        {
+                            "from": {
+                                "currencyType": "CRYPTOCURRENCY",
+                                "name": "USDT",
+                                "amount": 0,
+                                "weightedAverageCost": 0,
+                                "fairValue": 0
+                            },
+                            "to": {
+                                "currencyType": "CRYPTOCURRENCY",
+                                "name": "BTC",
+                                "amount": 0,
+                                "weightedAverageCost": 0,
+                                "fairValue": 0
+                            }
+                        }
+                    ]
                 },
                 "disposalOfCryptocurrenciesForNonCashConsideration": {
                     "dateRange": {
@@ -750,12 +640,52 @@
                     "type": "CRYPTO_TO_STABLECOIN",
                     "weightedAverageCost": 0,
                     "totalAmountFairValue": 0,
-                    "details": []
+                    "details": [
+                        {
+                            "from": {
+                                "currencyType": "CRYPTOCURRENCY",
+                                "name": "ETH",
+                                "amount": 0,
+                                "weightedAverageCost": 0,
+                                "fairValue": 0
+                            },
+                            "to": {
+                                "currencyType": "CRYPTOCURRENCY",
+                                "name": "USDT",
+                                "amount": 0,
+                                "weightedAverageCost": 0,
+                                "fairValue": 0
+                            }
+                        },
+                        {
+                            "from": {
+                                "currencyType": "CRYPTOCURRENCY",
+                                "name": "BTC",
+                                "amount": 0,
+                                "weightedAverageCost": 0,
+                                "fairValue": 0
+                            },
+                            "to": {
+                                "currencyType": "CRYPTOCURRENCY",
+                                "name": "USDT",
+                                "amount": 0,
+                                "weightedAverageCost": 0,
+                                "fairValue": 0
+                            }
+                        }
+                    ]
                 },
                 "cryptocurrenciesReceivedFromCustomersAsTransactionFees": {
                     "totalAmountFairValue": 581.4717578,
                     "weightedAverageCost": 581.4717578,
                     "breakdown": {
+                        "BTC": {
+                            "currencyType": "CRYPTOCURRENCY",
+                            "name": "BTC",
+                            "amount": 0,
+                            "weightedAverageCost": 0,
+                            "fairValue": 0
+                        },
                         "ETH": {
                             "currencyType": "CRYPTOCURRENCY",
                             "name": "ETH",
@@ -769,13 +699,6 @@
                             "amount": 581.4717578,
                             "weightedAverageCost": 581.4717578,
                             "fairValue": 581.4717578
-                        },
-                        "BTC": {
-                            "currencyType": "CRYPTOCURRENCY",
-                            "name": "BTC",
-                            "amount": 0,
-                            "weightedAverageCost": 0,
-                            "fairValue": 0
                         }
                     }
                 },
@@ -864,6 +787,13 @@
                     "totalAmountFairValue": -364.71,
                     "weightedAverageCost": -364.71,
                     "breakdown": {
+                        "BTC": {
+                            "currencyType": "CRYPTOCURRENCY",
+                            "name": "BTC",
+                            "amount": 0,
+                            "weightedAverageCost": 0,
+                            "fairValue": 0
+                        },
                         "ETH": {
                             "currencyType": "CRYPTOCURRENCY",
                             "name": "ETH",
@@ -877,13 +807,6 @@
                             "amount": -364.71,
                             "weightedAverageCost": -364.71,
                             "fairValue": -364.71
-                        },
-                        "BTC": {
-                            "currencyType": "CRYPTOCURRENCY",
-                            "name": "BTC",
-                            "amount": 0,
-                            "weightedAverageCost": 0,
-                            "fairValue": 0
                         }
                     }
                 },
@@ -1038,20 +961,6 @@
                                 "amount": 0,
                                 "weightedAverageCost": 0,
                                 "fairValue": 0
-                            },
-                            "TWD": {
-                                "currencyType": "FIAT",
-                                "name": "TWD",
-                                "amount": 0,
-                                "weightedAverageCost": 0,
-                                "fairValue": 0
-                            },
-                            "HKD": {
-                                "currencyType": "FIAT",
-                                "name": "HKD",
-                                "amount": 0,
-                                "weightedAverageCost": 0,
-                                "fairValue": 0
                             }
                         }
                     },
@@ -1062,20 +971,6 @@
                             "USD": {
                                 "currencyType": "FIAT",
                                 "name": "USD",
-                                "amount": 0,
-                                "weightedAverageCost": 0,
-                                "fairValue": 0
-                            },
-                            "TWD": {
-                                "currencyType": "FIAT",
-                                "name": "TWD",
-                                "amount": 0,
-                                "weightedAverageCost": 0,
-                                "fairValue": 0
-                            },
-                            "HKD": {
-                                "currencyType": "FIAT",
-                                "name": "HKD",
                                 "amount": 0,
                                 "weightedAverageCost": 0,
                                 "fairValue": 0
@@ -1092,20 +987,6 @@
                                 "amount": 0,
                                 "weightedAverageCost": 0,
                                 "fairValue": 0
-                            },
-                            "TWD": {
-                                "currencyType": "FIAT",
-                                "name": "TWD",
-                                "amount": 0,
-                                "weightedAverageCost": 0,
-                                "fairValue": 0
-                            },
-                            "HKD": {
-                                "currencyType": "FIAT",
-                                "name": "HKD",
-                                "amount": 0,
-                                "weightedAverageCost": 0,
-                                "fairValue": 0
                             }
                         }
                     },
@@ -1116,20 +997,6 @@
                             "USD": {
                                 "currencyType": "FIAT",
                                 "name": "USD",
-                                "amount": 0,
-                                "weightedAverageCost": 0,
-                                "fairValue": 0
-                            },
-                            "TWD": {
-                                "currencyType": "FIAT",
-                                "name": "TWD",
-                                "amount": 0,
-                                "weightedAverageCost": 0,
-                                "fairValue": 0
-                            },
-                            "HKD": {
-                                "currencyType": "FIAT",
-                                "name": "HKD",
                                 "amount": 0,
                                 "weightedAverageCost": 0,
                                 "fairValue": 0
