@@ -131,428 +131,1125 @@
 **Response:**
 ```json
 {
-  "success": true,
-  "code": "00000000",
-  "reason": "ERROR_MESSAGE.SUCCESS",
-  "data": {
-    "id": "cash_flow-1234567890",
-    "date": "2023-08-25T00:00:00.000Z",
-    "operatingActivities": {
-      "cashDepositedByCustomers": {
-        "totalAmountFairValue": 1000000,
-        "items": {
-          "USD": {
-            "amount": 1000000,
-            "fairValue": 1000000
-          }
-        }
-      },
-      "cashWithdrawnByCustomers": {
-        "totalAmountFairValue": 800000,
-        "items": {
-          "USD": {
-            "amount": 800000,
-            "fairValue": 800000
-          }
-        }
-      },
-      "purchaseOfCryptocurrencies": {
-        "totalAmountFairValue": 500000,
-        "items": {
-          "BTC": {
-            "amount": 10,
-            "fairValue": 50000,
-            "costValue": 45000
-          }
-        }
-      },
-      "disposalOfCryptocurrencies": {
-        "totalAmountFairValue": 450000,
-        "items": {
-          "BTC": {
-            "amount": 9,
-            "fairValue": 50000,
-            "costValue": 45000
-          }
-        }
-      },
-      "cashPaidToSuppliersForExpenses": {
-        "totalAmountFairValue": 100000,
-        "items": {
-          "USD": {
-            "amount": 100000,
-            "fairValue": 100000
-          }
-        }
-      },
-      "cashReceivedFromCustomersAsTransactionFee": {
-        "totalAmountFairValue": 5000,
-        "items": {
-          "USD": {
-            "amount": 5000,
-            "fairValue": 5000
-          }
-        }
-      },
-      "cashReceivedFromCustomersForLiquidationInCFDTrading": {
-        "totalAmountFairValue": 200000,
-        "items": {
-          "USD": {
-            "amount": 200000,
-            "fairValue": 200000
-          }
-        }
-      },
-      "cashPaidToCustomersAsRebatesForTransactionFees": {
-        "totalAmountFairValue": 1000,
-        "items": {
-          "USD": {
-            "amount": 1000,
-            "fairValue": 1000
-          }
-        }
-      },
-      "cashPaidToCustomersForCFDTradingProfits": {
-        "totalAmountFairValue": 150000,
-        "items": {
-          "USD": {
-            "amount": 150000,
-            "fairValue": 150000
-          }
-        }
-      },
-      "insuranceFundForPerpetualContracts": {
-        "totalAmountFairValue": 50000,
-        "items": {
-          "USD": {
-            "amount": 50000,
-            "fairValue": 50000
-          }
-        }
-      },
-      "cashPaidToCustomersForFundingRatesInPerpetualContract": {
-        "totalAmountFairValue": 10000,
-        "items": {
-          "USD": {
-            "amount": 10000,
-            "fairValue": 10000
-          }
-        }
-      },
-      "cashPaidToCustomersForPerpetualContractProfits": {
-        "totalAmountFairValue": 120000,
-        "items": {
-          "USD": {
-            "amount": 120000,
-            "fairValue": 120000
-          }
-        }
-      },
-      "cashReceivedFromCustomersForLiquidationInPerpetualContract": {
-        "totalAmountFairValue": 130000,
-        "items": {
-          "USD": {
-            "amount": 130000,
-            "fairValue": 130000
-          }
-        }
-      }
-    },
-    "investingActivities": {
-      "details": "略"
-    },
-    "financingActivities": {
-      "proceedsFromIssuanceOfCommonStock": {
-        "totalAmountFairValue": 500000,
-        "items": {
-          "USD": {
-            "amount": 500000,
-            "fairValue": 500000
-          }
-        }
-      },
-      "longTermDebt": {
-        "totalAmountFairValue": 300000,
-        "items": {
-          "USD": {
-            "amount": 300000,
-            "fairValue": 300000
-          }
-        }
-      },
-      "shortTermBorrowings": {
-        "totalAmountFairValue": 100000,
-        "items": {
-          "USD": {
-            "amount": 100000,
-            "fairValue": 100000
-          }
-        }
-      },
-      "paymentsOfDividends": {
-        "totalAmountFairValue": 50000,
-        "items": {
-          "USD": {
-            "amount": 50000,
-            "fairValue": 50000
-          }
-        }
-      },
-      "treasuryStock": {
-        "totalAmountFairValue": 200000,
-        "items": {
-          "USD": {
-            "amount": 200000,
-            "fairValue": 200000
-          }
-        }
-      }
-    },
-    "supplementalScheduleOfNonCashOperatingActivities": {
-      "cryptocurrenciesDepositedByCustomers": {
-        "totalAmountFairValue": 10,
-        "items": {
-          "BTC": {
-            "amount": 10,
-            "fairValue": 50000,
-            "costValue": 48000
-          }
-        }
-      },
-      "cryptocurrenciesWithdrawnByCustomers": {
-        "totalAmountFairValue": 8,
-        "items": {
-          "BTC": {
-            "amount": 8,
-            "fairValue": 40000,
-            "costValue": 38000
-          }
-        }
-      },
-      "cryptocurrencyInflows": {
-        "totalAmountFairValue": 5,
-        "items": {
-          "BTC": {
-            "amount": 5,
-            "fairValue": 25000,
-            "costValue": 24000
-          }
-        }
-      },
-      "cryptocurrencyOutflows": {
-        "totalAmountFairValue": 3,
-        "items": {
-          "BTC": {
-            "amount": 3,
-            "fairValue": 15000,
-            "costValue": 14500
-          }
-        }
-      },
-      "purchaseOfCryptocurrenciesWithNonCashConsideration": {
-        "totalAmountFairValue": 2,
-        "items": {
-          "BTC": {
-            "amount": 2,
-            "fairValue": 10000,
-            "costValue": 9800
-          }
-        }
-      },
-      "disposalOfCryptocurrenciesForNonCashConsideration": {
-        "totalAmountFairValue": 1,
-        "items": {
-          "BTC": {
-            "amount": 1,
-            "fairValue": 5000,
-            "costValue": 4900
-          }
-        }
-      },
-      "cryptocurrenciesReceivedFromCustomersAsTransactionFees": {
-        "totalAmountFairValue": 0.5,
-        "items": {
-          "BTC": {
-            "amount": 0.5,
-            "fairValue": 2500,
-            "costValue": 2400
-          }
-        }
-      },
-      "cryptocurrenciesReceivedFromCustomersForLiquidationInCFDTrading": {
-        "totalAmountFairValue": 0.3,
-        "items": {
-          "BTC": {
-            "amount": 0.3,
-            "fairValue": 1500,
-            "costValue": 1450
-          }
-        }
-      },
-      "cryptocurrenciesPaidToCustomersAsRebatesForTransactionFees": {
-        "totalAmountFairValue": 0.1,
-        "items": {
-          "BTC": {
-            "amount": 0.1,
-            "fairValue": 500,
-            "costValue": 480
-          }
-        }
-      },
-      "cryptocurrenciesPaidToSuppliersForExpenses": {
-        "totalAmountFairValue": 0.2,
-        "items": {
-          "BTC": {
-            "amount": 0.2,
-            "fairValue": 1000,
-            "costValue": 960
-          }
-        }
-      },
-      "cryptocurrenciesPaidToCustomersForCFDTradingProfits": {
-        "totalAmountFairValue": 0.4,
-        "items": {
-          "BTC": {
-            "amount": 0.4,
-            "fairValue": 2000,
-            "costValue": 1920
-          }
-        }
-      },
-      "insuranceFundForPerpetualContractsWithNonCashConsideration": {
-        "totalAmountFairValue": 0.6,
-        "items": {
-          "BTC": {
-            "amount": 0.6,
-            "fairValue": 3000,
-            "costValue": 2880
-          }
-        }
-      },
-      "cryptocurrenciesReceivedFromCustomersForLiquidationInPerpetualContract": {
-        "totalAmountFairValue": 0.7,
-        "items": {
-          "BTC": {
-            "amount": 0.7,
-            "fairValue": 3500,
-            "costValue": 3360
-          }
-        }
-      },
-      "cryptocurrenciesPaidToCustomersForPerpetualContractProfits": {
-        "totalAmountFairValue": 0.8,
-        "items": {
-          "BTC": {
-            "amount": 0.8,
-            "fairValue": 4000,
-            "costValue": 3840
-          }
-        }
-      },
-      "cryptocurrenciesPaidToCustomersForFundingRatesInPerpetualContract": {
-        "totalAmountFairValue": 0.9,
-        "items": {
-          "BTC": {
-            "amount": 0.9,
-            "fairValue": 4500,
-            "costValue": 4320
-          }
-        }
-      },
-      "cryptocurrenciesPaidToCustomersForProfitsInPerpetualContract": {
-        "totalAmountFairValue": 1.0,
-        "items": {
-          "BTC": {
-            "amount": 1.0,
-            "fairValue": 5000,
-            "costValue": 4800
-          }
-        }
-      }
-    },
-    "otherSupplementaryItems": {
-      "relatedToCash": {
-        "effectOfExchangeRatesOnCash": {
-          "totalAmountFairValue": 500,
-          "items": {
-            "USD": {
-              "amount": 500,
-              "fairValue": 500
+    "success": true,
+    "code": "00000000",
+    "reason": "ERROR_MESSAGE.SUCCESS",
+    "data": {
+        "id": "cash_flow-1695081600_1695167999",
+        "startDate": "2023-08-19T16:00:00.000Z",
+        "endDate": "2023-09-18T16:00:00.000Z",
+        "operatingActivities": {
+            "weightedAverageCost": 0,
+            "details": {
+                "cashDepositedByCustomers": {
+                    "totalAmountFairValue": 0,
+                    "weightedAverageCost": 0,
+                    "breakdown": {
+                        "USD": {
+                            "currencyType": "FIAT",
+                            "name": "USD",
+                            "amount": 0,
+                            "weightedAverageCost": 0,
+                            "fairValue": 0
+                        },
+                        "TWD": {
+                            "currencyType": "FIAT",
+                            "name": "TWD",
+                            "amount": 0,
+                            "weightedAverageCost": 0,
+                            "fairValue": 0
+                        },
+                        "HKD": {
+                            "currencyType": "FIAT",
+                            "name": "HKD",
+                            "amount": 0,
+                            "weightedAverageCost": 0,
+                            "fairValue": 0
+                        }
+                    }
+                },
+                "cashWithdrawnByCustomers": {
+                    "totalAmountFairValue": 0,
+                    "weightedAverageCost": 0,
+                    "breakdown": {
+                        "USD": {
+                            "currencyType": "FIAT",
+                            "name": "USD",
+                            "amount": 0,
+                            "weightedAverageCost": 0,
+                            "fairValue": 0
+                        },
+                        "TWD": {
+                            "currencyType": "FIAT",
+                            "name": "TWD",
+                            "amount": 0,
+                            "weightedAverageCost": 0,
+                            "fairValue": 0
+                        },
+                        "HKD": {
+                            "currencyType": "FIAT",
+                            "name": "HKD",
+                            "amount": 0,
+                            "weightedAverageCost": 0,
+                            "fairValue": 0
+                        }
+                    }
+                },
+                "purchaseOfCryptocurrencies": {
+                    "dateRange": {
+                        "start": "2023-08-19T16:00:00.000Z",
+                        "end": "2023-09-18T16:00:00.000Z"
+                    },
+                    "type": "FIAT_TO_CRYPTO",
+                    "weightedAverageCost": 0,
+                    "totalAmountFairValue": 0,
+                    "details": [
+                        {
+                            "from": {
+                                "currencyType": "FIAT",
+                                "name": "USD",
+                                "amount": 0,
+                                "weightedAverageCost": 0,
+                                "fairValue": 0
+                            },
+                            "to": {
+                                "currencyType": "CRYPTOCURRENCY",
+                                "name": "BTC",
+                                "amount": 0,
+                                "weightedAverageCost": 0,
+                                "fairValue": 0
+                            }
+                        }
+                    ]
+                },
+                "disposalOfCryptocurrencies": {
+                    "dateRange": {
+                        "start": "2023-08-19T16:00:00.000Z",
+                        "end": "2023-09-18T16:00:00.000Z"
+                    },
+                    "type": "CRYPTO_TO_FIAT",
+                    "weightedAverageCost": 0,
+                    "totalAmountFairValue": 0,
+                    "details": []
+                },
+                "cashPaidToSuppliersForExpenses": {
+                    "totalAmountFairValue": 0,
+                    "weightedAverageCost": 0,
+                    "breakdown": {
+                        "USD": {
+                            "currencyType": "FIAT",
+                            "name": "USD",
+                            "amount": 0,
+                            "weightedAverageCost": 0,
+                            "fairValue": 0
+                        },
+                        "TWD": {
+                            "currencyType": "FIAT",
+                            "name": "TWD",
+                            "amount": 0,
+                            "weightedAverageCost": 0,
+                            "fairValue": 0
+                        },
+                        "HKD": {
+                            "currencyType": "FIAT",
+                            "name": "HKD",
+                            "amount": 0,
+                            "weightedAverageCost": 0,
+                            "fairValue": 0
+                        }
+                    }
+                },
+                "cashReceivedFromCustomersAsTransactionFee": {
+                    "totalAmountFairValue": 0,
+                    "weightedAverageCost": 0,
+                    "breakdown": {
+                        "USD": {
+                            "currencyType": "FIAT",
+                            "name": "USD",
+                            "amount": 0,
+                            "weightedAverageCost": 0,
+                            "fairValue": 0
+                        },
+                        "TWD": {
+                            "currencyType": "FIAT",
+                            "name": "TWD",
+                            "amount": 0,
+                            "weightedAverageCost": 0,
+                            "fairValue": 0
+                        },
+                        "HKD": {
+                            "currencyType": "FIAT",
+                            "name": "HKD",
+                            "amount": 0,
+                            "weightedAverageCost": 0,
+                            "fairValue": 0
+                        }
+                    }
+                },
+                "cashReceivedFromCustomersForLiquidationInCFDTrading": {
+                    "totalAmountFairValue": 0,
+                    "weightedAverageCost": 0,
+                    "breakdown": {
+                        "USD": {
+                            "currencyType": "FIAT",
+                            "name": "USD",
+                            "amount": 0,
+                            "weightedAverageCost": 0,
+                            "fairValue": 0
+                        },
+                        "TWD": {
+                            "currencyType": "FIAT",
+                            "name": "TWD",
+                            "amount": 0,
+                            "weightedAverageCost": 0,
+                            "fairValue": 0
+                        },
+                        "HKD": {
+                            "currencyType": "FIAT",
+                            "name": "HKD",
+                            "amount": 0,
+                            "weightedAverageCost": 0,
+                            "fairValue": 0
+                        }
+                    }
+                },
+                "cashPaidToCustomersAsRebatesForTransactionFees": {
+                    "totalAmountFairValue": 0,
+                    "weightedAverageCost": 0,
+                    "breakdown": {
+                        "USD": {
+                            "currencyType": "FIAT",
+                            "name": "USD",
+                            "amount": 0,
+                            "weightedAverageCost": 0,
+                            "fairValue": 0
+                        },
+                        "TWD": {
+                            "currencyType": "FIAT",
+                            "name": "TWD",
+                            "amount": 0,
+                            "weightedAverageCost": 0,
+                            "fairValue": 0
+                        },
+                        "HKD": {
+                            "currencyType": "FIAT",
+                            "name": "HKD",
+                            "amount": 0,
+                            "weightedAverageCost": 0,
+                            "fairValue": 0
+                        }
+                    }
+                },
+                "cashPaidToCustomersForCFDTradingProfits": {
+                    "totalAmountFairValue": 0,
+                    "weightedAverageCost": 0,
+                    "breakdown": {
+                        "USD": {
+                            "currencyType": "FIAT",
+                            "name": "USD",
+                            "amount": 0,
+                            "weightedAverageCost": 0,
+                            "fairValue": 0
+                        },
+                        "TWD": {
+                            "currencyType": "FIAT",
+                            "name": "TWD",
+                            "amount": 0,
+                            "weightedAverageCost": 0,
+                            "fairValue": 0
+                        },
+                        "HKD": {
+                            "currencyType": "FIAT",
+                            "name": "HKD",
+                            "amount": 0,
+                            "weightedAverageCost": 0,
+                            "fairValue": 0
+                        }
+                    }
+                },
+                "insuranceFundForPerpetualContracts": {
+                    "totalAmountFairValue": 0,
+                    "weightedAverageCost": 0,
+                    "breakdown": {
+                        "USD": {
+                            "currencyType": "FIAT",
+                            "name": "USD",
+                            "amount": 0,
+                            "weightedAverageCost": 0,
+                            "fairValue": 0
+                        },
+                        "TWD": {
+                            "currencyType": "FIAT",
+                            "name": "TWD",
+                            "amount": 0,
+                            "weightedAverageCost": 0,
+                            "fairValue": 0
+                        },
+                        "HKD": {
+                            "currencyType": "FIAT",
+                            "name": "HKD",
+                            "amount": 0,
+                            "weightedAverageCost": 0,
+                            "fairValue": 0
+                        }
+                    }
+                },
+                "cashPaidToCustomersForFundingRatesInPerpetualContract": {
+                    "totalAmountFairValue": 0,
+                    "weightedAverageCost": 0,
+                    "breakdown": {
+                        "USD": {
+                            "currencyType": "FIAT",
+                            "name": "USD",
+                            "amount": 0,
+                            "weightedAverageCost": 0,
+                            "fairValue": 0
+                        },
+                        "TWD": {
+                            "currencyType": "FIAT",
+                            "name": "TWD",
+                            "amount": 0,
+                            "weightedAverageCost": 0,
+                            "fairValue": 0
+                        },
+                        "HKD": {
+                            "currencyType": "FIAT",
+                            "name": "HKD",
+                            "amount": 0,
+                            "weightedAverageCost": 0,
+                            "fairValue": 0
+                        }
+                    }
+                },
+                "cashPaidToCustomersForPerpetualContractProfits": {
+                    "totalAmountFairValue": 0,
+                    "weightedAverageCost": 0,
+                    "breakdown": {
+                        "USD": {
+                            "currencyType": "FIAT",
+                            "name": "USD",
+                            "amount": 0,
+                            "weightedAverageCost": 0,
+                            "fairValue": 0
+                        },
+                        "TWD": {
+                            "currencyType": "FIAT",
+                            "name": "TWD",
+                            "amount": 0,
+                            "weightedAverageCost": 0,
+                            "fairValue": 0
+                        },
+                        "HKD": {
+                            "currencyType": "FIAT",
+                            "name": "HKD",
+                            "amount": 0,
+                            "weightedAverageCost": 0,
+                            "fairValue": 0
+                        }
+                    }
+                },
+                "cashReceivedFromCustomersForLiquidationInPerpetualContract": {
+                    "totalAmountFairValue": 0,
+                    "weightedAverageCost": 0,
+                    "breakdown": {
+                        "USD": {
+                            "currencyType": "FIAT",
+                            "name": "USD",
+                            "amount": 0,
+                            "weightedAverageCost": 0,
+                            "fairValue": 0
+                        },
+                        "TWD": {
+                            "currencyType": "FIAT",
+                            "name": "TWD",
+                            "amount": 0,
+                            "weightedAverageCost": 0,
+                            "fairValue": 0
+                        },
+                        "HKD": {
+                            "currencyType": "FIAT",
+                            "name": "HKD",
+                            "amount": 0,
+                            "weightedAverageCost": 0,
+                            "fairValue": 0
+                        }
+                    }
+                }
             }
-          }
         },
-        "cashCashEquivalentsAndRestrictedCashBeginningOfPeriod": {
-          "totalAmountFairValue": 1000000,
-          "items": {
-            "USD": {
-              "amount": 1000000,
-              "fairValue": 1000000
-            }
-          }
+        "investingActivities": {
+            "weightedAverageCost": 0,
+            "details": {}
         },
-        "cashCashEquivalentsAndRestrictedCashEndOfPeriod": {
-          "totalAmountFairValue": 1100000,
-          "items": {
-            "USD": {
-              "amount": 1100000,
-              "fairValue": 1100000
+        "financingActivities": {
+            "weightedAverageCost": 0,
+            "details": {
+                "proceedsFromIssuanceOfCommonStock": {
+                    "totalAmountFairValue": 0,
+                    "weightedAverageCost": 0,
+                    "breakdown": {
+                        "USD": {
+                            "currencyType": "FIAT",
+                            "name": "USD",
+                            "amount": 0,
+                            "weightedAverageCost": 0,
+                            "fairValue": 0
+                        },
+                        "TWD": {
+                            "currencyType": "FIAT",
+                            "name": "TWD",
+                            "amount": 0,
+                            "weightedAverageCost": 0,
+                            "fairValue": 0
+                        },
+                        "HKD": {
+                            "currencyType": "FIAT",
+                            "name": "HKD",
+                            "amount": 0,
+                            "weightedAverageCost": 0,
+                            "fairValue": 0
+                        }
+                    }
+                },
+                "longTermDebt": {
+                    "totalAmountFairValue": 0,
+                    "weightedAverageCost": 0,
+                    "breakdown": {
+                        "USD": {
+                            "currencyType": "FIAT",
+                            "name": "USD",
+                            "amount": 0,
+                            "weightedAverageCost": 0,
+                            "fairValue": 0
+                        },
+                        "TWD": {
+                            "currencyType": "FIAT",
+                            "name": "TWD",
+                            "amount": 0,
+                            "weightedAverageCost": 0,
+                            "fairValue": 0
+                        },
+                        "HKD": {
+                            "currencyType": "FIAT",
+                            "name": "HKD",
+                            "amount": 0,
+                            "weightedAverageCost": 0,
+                            "fairValue": 0
+                        }
+                    }
+                },
+                "shortTermBorrowings": {
+                    "totalAmountFairValue": 0,
+                    "weightedAverageCost": 0,
+                    "breakdown": {
+                        "USD": {
+                            "currencyType": "FIAT",
+                            "name": "USD",
+                            "amount": 0,
+                            "weightedAverageCost": 0,
+                            "fairValue": 0
+                        },
+                        "TWD": {
+                            "currencyType": "FIAT",
+                            "name": "TWD",
+                            "amount": 0,
+                            "weightedAverageCost": 0,
+                            "fairValue": 0
+                        },
+                        "HKD": {
+                            "currencyType": "FIAT",
+                            "name": "HKD",
+                            "amount": 0,
+                            "weightedAverageCost": 0,
+                            "fairValue": 0
+                        }
+                    }
+                },
+                "paymentsOfDividends": {
+                    "totalAmountFairValue": 0,
+                    "weightedAverageCost": 0,
+                    "breakdown": {
+                        "USD": {
+                            "currencyType": "FIAT",
+                            "name": "USD",
+                            "amount": 0,
+                            "weightedAverageCost": 0,
+                            "fairValue": 0
+                        },
+                        "TWD": {
+                            "currencyType": "FIAT",
+                            "name": "TWD",
+                            "amount": 0,
+                            "weightedAverageCost": 0,
+                            "fairValue": 0
+                        },
+                        "HKD": {
+                            "currencyType": "FIAT",
+                            "name": "HKD",
+                            "amount": 0,
+                            "weightedAverageCost": 0,
+                            "fairValue": 0
+                        }
+                    }
+                },
+                "treasuryStock": {
+                    "totalAmountFairValue": 0,
+                    "weightedAverageCost": 0,
+                    "breakdown": {
+                        "USD": {
+                            "currencyType": "FIAT",
+                            "name": "USD",
+                            "amount": 0,
+                            "weightedAverageCost": 0,
+                            "fairValue": 0
+                        },
+                        "TWD": {
+                            "currencyType": "FIAT",
+                            "name": "TWD",
+                            "amount": 0,
+                            "weightedAverageCost": 0,
+                            "fairValue": 0
+                        },
+                        "HKD": {
+                            "currencyType": "FIAT",
+                            "name": "HKD",
+                            "amount": 0,
+                            "weightedAverageCost": 0,
+                            "fairValue": 0
+                        }
+                    }
+                }
             }
-          }
         },
-        "netIncreaseDecreaseInCashCashEquivalentsAndRestrictedCash": {
-          "totalAmountFairValue": 100000,
-          "items": {
-            "USD": {
-              "amount": 100000,
-              "fairValue": 100000
+        "supplementalScheduleOfNonCashOperatingActivities": {
+            "weightedAverageCost": 1116.7617578,
+            "details": {
+                "cryptocurrenciesDepositedByCustomers": {
+                    "totalAmountFairValue": 900,
+                    "weightedAverageCost": 900,
+                    "breakdown": {
+                        "ETH": {
+                            "currencyType": "CRYPTOCURRENCY",
+                            "name": "ETH",
+                            "amount": 0,
+                            "weightedAverageCost": 0,
+                            "fairValue": 0
+                        },
+                        "USDT": {
+                            "currencyType": "CRYPTOCURRENCY",
+                            "name": "USDT",
+                            "amount": 900,
+                            "weightedAverageCost": 900,
+                            "fairValue": 900
+                        },
+                        "BTC": {
+                            "currencyType": "CRYPTOCURRENCY",
+                            "name": "BTC",
+                            "amount": 0,
+                            "weightedAverageCost": 0,
+                            "fairValue": 0
+                        }
+                    }
+                },
+                "cryptocurrenciesWithdrawnByCustomers": {
+                    "totalAmountFairValue": 0,
+                    "weightedAverageCost": 0,
+                    "breakdown": {
+                        "ETH": {
+                            "currencyType": "CRYPTOCURRENCY",
+                            "name": "ETH",
+                            "amount": 0,
+                            "weightedAverageCost": 0,
+                            "fairValue": 0
+                        },
+                        "USDT": {
+                            "currencyType": "CRYPTOCURRENCY",
+                            "name": "USDT",
+                            "amount": 0,
+                            "weightedAverageCost": 0,
+                            "fairValue": 0
+                        },
+                        "BTC": {
+                            "currencyType": "CRYPTOCURRENCY",
+                            "name": "BTC",
+                            "amount": 0,
+                            "weightedAverageCost": 0,
+                            "fairValue": 0
+                        }
+                    }
+                },
+                "cryptocurrencyInflows": {
+                    "totalAmountFairValue": 0,
+                    "weightedAverageCost": 0,
+                    "breakdown": {
+                        "ETH": {
+                            "currencyType": "CRYPTOCURRENCY",
+                            "name": "ETH",
+                            "amount": 0,
+                            "weightedAverageCost": 0,
+                            "fairValue": 0
+                        },
+                        "BTC": {
+                            "currencyType": "CRYPTOCURRENCY",
+                            "name": "BTC",
+                            "amount": 0,
+                            "weightedAverageCost": 0,
+                            "fairValue": 0
+                        },
+                        "USDT": {
+                            "currencyType": "CRYPTOCURRENCY",
+                            "name": "USDT",
+                            "amount": 0,
+                            "weightedAverageCost": 0,
+                            "fairValue": 0
+                        }
+                    }
+                },
+                "cryptocurrencyOutflows": {
+                    "totalAmountFairValue": 0,
+                    "weightedAverageCost": 0,
+                    "breakdown": {
+                        "ETH": {
+                            "currencyType": "CRYPTOCURRENCY",
+                            "name": "ETH",
+                            "amount": 0,
+                            "weightedAverageCost": 0,
+                            "fairValue": 0
+                        },
+                        "BTC": {
+                            "currencyType": "CRYPTOCURRENCY",
+                            "name": "BTC",
+                            "amount": 0,
+                            "weightedAverageCost": 0,
+                            "fairValue": 0
+                        },
+                        "USDT": {
+                            "currencyType": "CRYPTOCURRENCY",
+                            "name": "USDT",
+                            "amount": 0,
+                            "weightedAverageCost": 0,
+                            "fairValue": 0
+                        }
+                    }
+                },
+                "purchaseOfCryptocurrenciesWithNonCashConsideration": {
+                    "dateRange": {
+                        "start": "2023-08-19T16:00:00.000Z",
+                        "end": "2023-09-18T16:00:00.000Z"
+                    },
+                    "type": "STABLECOIN_TO_CRYPTO",
+                    "weightedAverageCost": 0,
+                    "totalAmountFairValue": 0,
+                    "details": []
+                },
+                "disposalOfCryptocurrenciesForNonCashConsideration": {
+                    "dateRange": {
+                        "start": "2023-08-19T16:00:00.000Z",
+                        "end": "2023-09-18T16:00:00.000Z"
+                    },
+                    "type": "CRYPTO_TO_STABLECOIN",
+                    "weightedAverageCost": 0,
+                    "totalAmountFairValue": 0,
+                    "details": []
+                },
+                "cryptocurrenciesReceivedFromCustomersAsTransactionFees": {
+                    "totalAmountFairValue": 581.4717578,
+                    "weightedAverageCost": 581.4717578,
+                    "breakdown": {
+                        "ETH": {
+                            "currencyType": "CRYPTOCURRENCY",
+                            "name": "ETH",
+                            "amount": 0,
+                            "weightedAverageCost": 0,
+                            "fairValue": 0
+                        },
+                        "USDT": {
+                            "currencyType": "CRYPTOCURRENCY",
+                            "name": "USDT",
+                            "amount": 581.4717578,
+                            "weightedAverageCost": 581.4717578,
+                            "fairValue": 581.4717578
+                        },
+                        "BTC": {
+                            "currencyType": "CRYPTOCURRENCY",
+                            "name": "BTC",
+                            "amount": 0,
+                            "weightedAverageCost": 0,
+                            "fairValue": 0
+                        }
+                    }
+                },
+                "cryptocurrenciesReceivedFromCustomersForLiquidationInCFDTrading": {
+                    "totalAmountFairValue": 0,
+                    "weightedAverageCost": 0,
+                    "breakdown": {
+                        "ETH": {
+                            "currencyType": "CRYPTOCURRENCY",
+                            "name": "ETH",
+                            "amount": 0,
+                            "weightedAverageCost": 0,
+                            "fairValue": 0
+                        },
+                        "BTC": {
+                            "currencyType": "CRYPTOCURRENCY",
+                            "name": "BTC",
+                            "amount": 0,
+                            "weightedAverageCost": 0,
+                            "fairValue": 0
+                        },
+                        "USDT": {
+                            "currencyType": "CRYPTOCURRENCY",
+                            "name": "USDT",
+                            "amount": 0,
+                            "weightedAverageCost": 0,
+                            "fairValue": 0
+                        }
+                    }
+                },
+                "cryptocurrenciesPaidToCustomersAsRebatesForTransactionFees": {
+                    "totalAmountFairValue": 0,
+                    "weightedAverageCost": 0,
+                    "breakdown": {
+                        "ETH": {
+                            "currencyType": "CRYPTOCURRENCY",
+                            "name": "ETH",
+                            "amount": 0,
+                            "weightedAverageCost": 0,
+                            "fairValue": 0
+                        },
+                        "BTC": {
+                            "currencyType": "CRYPTOCURRENCY",
+                            "name": "BTC",
+                            "amount": 0,
+                            "weightedAverageCost": 0,
+                            "fairValue": 0
+                        },
+                        "USDT": {
+                            "currencyType": "CRYPTOCURRENCY",
+                            "name": "USDT",
+                            "amount": 0,
+                            "weightedAverageCost": 0,
+                            "fairValue": 0
+                        }
+                    }
+                },
+                "cryptocurrenciesPaidToSuppliersForExpenses": {
+                    "totalAmountFairValue": 0,
+                    "weightedAverageCost": 0,
+                    "breakdown": {
+                        "ETH": {
+                            "currencyType": "CRYPTOCURRENCY",
+                            "name": "ETH",
+                            "amount": 0,
+                            "weightedAverageCost": 0,
+                            "fairValue": 0
+                        },
+                        "BTC": {
+                            "currencyType": "CRYPTOCURRENCY",
+                            "name": "BTC",
+                            "amount": 0,
+                            "weightedAverageCost": 0,
+                            "fairValue": 0
+                        },
+                        "USDT": {
+                            "currencyType": "CRYPTOCURRENCY",
+                            "name": "USDT",
+                            "amount": 0,
+                            "weightedAverageCost": 0,
+                            "fairValue": 0
+                        }
+                    }
+                },
+                "cryptocurrenciesPaidToCustomersForCFDTradingProfits": {
+                    "totalAmountFairValue": -364.71,
+                    "weightedAverageCost": -364.71,
+                    "breakdown": {
+                        "ETH": {
+                            "currencyType": "CRYPTOCURRENCY",
+                            "name": "ETH",
+                            "amount": 0,
+                            "weightedAverageCost": 0,
+                            "fairValue": 0
+                        },
+                        "USDT": {
+                            "currencyType": "CRYPTOCURRENCY",
+                            "name": "USDT",
+                            "amount": -364.71,
+                            "weightedAverageCost": -364.71,
+                            "fairValue": -364.71
+                        },
+                        "BTC": {
+                            "currencyType": "CRYPTOCURRENCY",
+                            "name": "BTC",
+                            "amount": 0,
+                            "weightedAverageCost": 0,
+                            "fairValue": 0
+                        }
+                    }
+                },
+                "insuranceFundForPerpetualContractsWithNonCashConsideration": {
+                    "totalAmountFairValue": 0,
+                    "weightedAverageCost": 0,
+                    "breakdown": {
+                        "ETH": {
+                            "currencyType": "CRYPTOCURRENCY",
+                            "name": "ETH",
+                            "amount": 0,
+                            "weightedAverageCost": 0,
+                            "fairValue": 0
+                        },
+                        "BTC": {
+                            "currencyType": "CRYPTOCURRENCY",
+                            "name": "BTC",
+                            "amount": 0,
+                            "weightedAverageCost": 0,
+                            "fairValue": 0
+                        },
+                        "USDT": {
+                            "currencyType": "CRYPTOCURRENCY",
+                            "name": "USDT",
+                            "amount": 0,
+                            "weightedAverageCost": 0,
+                            "fairValue": 0
+                        }
+                    }
+                },
+                "cryptocurrenciesReceivedFromCustomersForLiquidationInPerpetualContract": {
+                    "totalAmountFairValue": 0,
+                    "weightedAverageCost": 0,
+                    "breakdown": {
+                        "ETH": {
+                            "currencyType": "CRYPTOCURRENCY",
+                            "name": "ETH",
+                            "amount": 0,
+                            "weightedAverageCost": 0,
+                            "fairValue": 0
+                        },
+                        "BTC": {
+                            "currencyType": "CRYPTOCURRENCY",
+                            "name": "BTC",
+                            "amount": 0,
+                            "weightedAverageCost": 0,
+                            "fairValue": 0
+                        },
+                        "USDT": {
+                            "currencyType": "CRYPTOCURRENCY",
+                            "name": "USDT",
+                            "amount": 0,
+                            "weightedAverageCost": 0,
+                            "fairValue": 0
+                        }
+                    }
+                },
+                "cryptocurrenciesPaidToCustomersForPerpetualContractProfits": {
+                    "totalAmountFairValue": 0,
+                    "weightedAverageCost": 0,
+                    "breakdown": {
+                        "ETH": {
+                            "currencyType": "CRYPTOCURRENCY",
+                            "name": "ETH",
+                            "amount": 0,
+                            "weightedAverageCost": 0,
+                            "fairValue": 0
+                        },
+                        "BTC": {
+                            "currencyType": "CRYPTOCURRENCY",
+                            "name": "BTC",
+                            "amount": 0,
+                            "weightedAverageCost": 0,
+                            "fairValue": 0
+                        },
+                        "USDT": {
+                            "currencyType": "CRYPTOCURRENCY",
+                            "name": "USDT",
+                            "amount": 0,
+                            "weightedAverageCost": 0,
+                            "fairValue": 0
+                        }
+                    }
+                },
+                "cryptocurrenciesPaidToCustomersForFundingRatesInPerpetualContract": {
+                    "totalAmountFairValue": 0,
+                    "weightedAverageCost": 0,
+                    "breakdown": {
+                        "ETH": {
+                            "currencyType": "CRYPTOCURRENCY",
+                            "name": "ETH",
+                            "amount": 0,
+                            "weightedAverageCost": 0,
+                            "fairValue": 0
+                        },
+                        "BTC": {
+                            "currencyType": "CRYPTOCURRENCY",
+                            "name": "BTC",
+                            "amount": 0,
+                            "weightedAverageCost": 0,
+                            "fairValue": 0
+                        },
+                        "USDT": {
+                            "currencyType": "CRYPTOCURRENCY",
+                            "name": "USDT",
+                            "amount": 0,
+                            "weightedAverageCost": 0,
+                            "fairValue": 0
+                        }
+                    }
+                },
+                "cryptocurrenciesPaidToCustomersForProfitsInPerpetualContract": {
+                    "totalAmountFairValue": 0,
+                    "weightedAverageCost": 0,
+                    "breakdown": {
+                        "ETH": {
+                            "currencyType": "CRYPTOCURRENCY",
+                            "name": "ETH",
+                            "amount": 0,
+                            "weightedAverageCost": 0,
+                            "fairValue": 0
+                        },
+                        "BTC": {
+                            "currencyType": "CRYPTOCURRENCY",
+                            "name": "BTC",
+                            "amount": 0,
+                            "weightedAverageCost": 0,
+                            "fairValue": 0
+                        },
+                        "USDT": {
+                            "currencyType": "CRYPTOCURRENCY",
+                            "name": "USDT",
+                            "amount": 0,
+                            "weightedAverageCost": 0,
+                            "fairValue": 0
+                        }
+                    }
+                }
             }
-          }
+        },
+        "otherSupplementaryItems": {
+            "weightedAverageCost": 0,
+            "details": {
+                "relatedToCash": {
+                    "effectOfExchangeRatesOnCash": {
+                        "totalAmountFairValue": 0,
+                        "weightedAverageCost": 0,
+                        "breakdown": {
+                            "USD": {
+                                "currencyType": "FIAT",
+                                "name": "USD",
+                                "amount": 0,
+                                "weightedAverageCost": 0,
+                                "fairValue": 0
+                            },
+                            "TWD": {
+                                "currencyType": "FIAT",
+                                "name": "TWD",
+                                "amount": 0,
+                                "weightedAverageCost": 0,
+                                "fairValue": 0
+                            },
+                            "HKD": {
+                                "currencyType": "FIAT",
+                                "name": "HKD",
+                                "amount": 0,
+                                "weightedAverageCost": 0,
+                                "fairValue": 0
+                            }
+                        }
+                    },
+                    "cashCashEquivalentsAndRestrictedCashBeginningOfPeriod": {
+                        "totalAmountFairValue": 0,
+                        "weightedAverageCost": 0,
+                        "breakdown": {
+                            "USD": {
+                                "currencyType": "FIAT",
+                                "name": "USD",
+                                "amount": 0,
+                                "weightedAverageCost": 0,
+                                "fairValue": 0
+                            },
+                            "TWD": {
+                                "currencyType": "FIAT",
+                                "name": "TWD",
+                                "amount": 0,
+                                "weightedAverageCost": 0,
+                                "fairValue": 0
+                            },
+                            "HKD": {
+                                "currencyType": "FIAT",
+                                "name": "HKD",
+                                "amount": 0,
+                                "weightedAverageCost": 0,
+                                "fairValue": 0
+                            }
+                        }
+                    },
+                    "cashCashEquivalentsAndRestrictedCashEndOfPeriod": {
+                        "totalAmountFairValue": 0,
+                        "weightedAverageCost": 0,
+                        "breakdown": {
+                            "USD": {
+                                "currencyType": "FIAT",
+                                "name": "USD",
+                                "amount": 0,
+                                "weightedAverageCost": 0,
+                                "fairValue": 0
+                            },
+                            "TWD": {
+                                "currencyType": "FIAT",
+                                "name": "TWD",
+                                "amount": 0,
+                                "weightedAverageCost": 0,
+                                "fairValue": 0
+                            },
+                            "HKD": {
+                                "currencyType": "FIAT",
+                                "name": "HKD",
+                                "amount": 0,
+                                "weightedAverageCost": 0,
+                                "fairValue": 0
+                            }
+                        }
+                    },
+                    "netIncreaseDecreaseInCashCashEquivalentsAndRestrictedCash": {
+                        "totalAmountFairValue": 0,
+                        "weightedAverageCost": 0,
+                        "breakdown": {
+                            "USD": {
+                                "currencyType": "FIAT",
+                                "name": "USD",
+                                "amount": 0,
+                                "weightedAverageCost": 0,
+                                "fairValue": 0
+                            },
+                            "TWD": {
+                                "currencyType": "FIAT",
+                                "name": "TWD",
+                                "amount": 0,
+                                "weightedAverageCost": 0,
+                                "fairValue": 0
+                            },
+                            "HKD": {
+                                "currencyType": "FIAT",
+                                "name": "HKD",
+                                "amount": 0,
+                                "weightedAverageCost": 0,
+                                "fairValue": 0
+                            }
+                        }
+                    }
+                },
+                "relatedToNonCash": {
+                    "valuationAdjustmentForCryptocurrencies": {
+                        "totalAmountFairValue": 0,
+                        "weightedAverageCost": 0,
+                        "breakdown": {
+                            "ETH": {
+                                "currencyType": "CRYPTOCURRENCY",
+                                "name": "ETH",
+                                "amount": 0,
+                                "weightedAverageCost": 0,
+                                "fairValue": 0
+                            },
+                            "BTC": {
+                                "currencyType": "CRYPTOCURRENCY",
+                                "name": "BTC",
+                                "amount": 0,
+                                "weightedAverageCost": 0,
+                                "fairValue": 0
+                            },
+                            "USDT": {
+                                "currencyType": "CRYPTOCURRENCY",
+                                "name": "USDT",
+                                "amount": 0,
+                                "weightedAverageCost": 0,
+                                "fairValue": 0
+                            }
+                        }
+                    },
+                    "cryptocurrenciesBeginningOfPeriod": {
+                        "totalAmountFairValue": 0,
+                        "weightedAverageCost": 0,
+                        "breakdown": {
+                            "ETH": {
+                                "currencyType": "CRYPTOCURRENCY",
+                                "name": "ETH",
+                                "amount": 0,
+                                "weightedAverageCost": 0,
+                                "fairValue": 0
+                            },
+                            "BTC": {
+                                "currencyType": "CRYPTOCURRENCY",
+                                "name": "BTC",
+                                "amount": 0,
+                                "weightedAverageCost": 0,
+                                "fairValue": 0
+                            },
+                            "USDT": {
+                                "currencyType": "CRYPTOCURRENCY",
+                                "name": "USDT",
+                                "amount": 0,
+                                "weightedAverageCost": 0,
+                                "fairValue": 0
+                            }
+                        }
+                    },
+                    "cryptocurrenciesEndOfPeriod": {
+                        "totalAmountFairValue": 0,
+                        "weightedAverageCost": 0,
+                        "breakdown": {
+                            "ETH": {
+                                "currencyType": "CRYPTOCURRENCY",
+                                "name": "ETH",
+                                "amount": 0,
+                                "weightedAverageCost": 0,
+                                "fairValue": 0
+                            },
+                            "BTC": {
+                                "currencyType": "CRYPTOCURRENCY",
+                                "name": "BTC",
+                                "amount": 0,
+                                "weightedAverageCost": 0,
+                                "fairValue": 0
+                            },
+                            "USDT": {
+                                "currencyType": "CRYPTOCURRENCY",
+                                "name": "USDT",
+                                "amount": 0,
+                                "weightedAverageCost": 0,
+                                "fairValue": 0
+                            }
+                        }
+                    },
+                    "netIncreaseDecreaseInCryptocurrencies": {
+                        "totalAmountFairValue": 0,
+                        "weightedAverageCost": 0,
+                        "breakdown": {
+                            "ETH": {
+                                "currencyType": "CRYPTOCURRENCY",
+                                "name": "ETH",
+                                "amount": 0,
+                                "weightedAverageCost": 0,
+                                "fairValue": 0
+                            },
+                            "BTC": {
+                                "currencyType": "CRYPTOCURRENCY",
+                                "name": "BTC",
+                                "amount": 0,
+                                "weightedAverageCost": 0,
+                                "fairValue": 0
+                            },
+                            "USDT": {
+                                "currencyType": "CRYPTOCURRENCY",
+                                "name": "USDT",
+                                "amount": 0,
+                                "weightedAverageCost": 0,
+                                "fairValue": 0
+                            }
+                        }
+                    }
+                }
+            }
         }
-      },
-      "relatedToNonCash": {
-        "valuationAdjustmentForCryptocurrencies": {
-          "totalAmountFairValue": 5,
-          "items": {
-            "BTC": {
-              "amount": 5,
-              "fairValue": 250,
-              "costValue": 230
-            }
-          }
-        },
-        "cryptocurrenciesBeginningOfPeriod": {
-          "totalAmountFairValue": 50,
-          "items": {
-            "BTC": {
-              "amount": 50,
-              "fairValue": 2500,
-              "costValue": 2400
-            }
-          }
-        },
-        "cryptocurrenciesEndOfPeriod": {
-          "totalAmountFairValue": 55,
-          "items": {
-            "BTC": {
-              "amount": 55,
-              "fairValue": 2750,
-              "costValue": 2640
-            }
-          }
-        },
-        "netIncreaseDecreaseInCryptocurrencies": {
-          "totalAmountFairValue": 5,
-          "items": {
-            "BTC": {
-              "amount": 5,
-              "fairValue": 250,
-              "costValue": 240
-            }
-          }
-        }
-      }
     }
-  }
 }
 ```
 
