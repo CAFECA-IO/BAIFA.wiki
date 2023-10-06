@@ -13,26 +13,108 @@
     "code": "00000000",
     "reason": "ERROR_MESSAGE.SUCCESS",
     "data": {
-        "id": "balance_sheet-1694563200_1694649599",
-        "date": "2023-09-12T16:00:00.000Z",
+        "id": "balance_sheet-1696464000_1696550399",
+        "date": "2023-10-04T16:00:00.000Z",
+        "totalAssetsFairValue": 14079.255545262,
+        "totalLiabilitiesAndEquityFairValue": 16918.961042336,
         "assets": {
-            "totalAmountFairValue": 0,
-            "weightedAverageCost": 0,
+            "totalAmountFairValue": 14079.255545262,
+            "weightedAverageCost": 14069.646745262,
             "details": {
                 "accountsReceivable": {
-                    "totalAmountFairValue": 0,
-                    "weightedAverageCost": 0,
-                    "breakdown": {}
+                    "totalAmountFairValue": 14079.255545262,
+                    "weightedAverageCost": 14069.646745262,
+                    "breakdown": {
+                        "ETH": {
+                            "currencyType": "CRYPTOCURRENCY",
+                            "name": "ETH",
+                            "amount": 0,
+                            "weightedAverageCost": "580.2534",
+                            "fairValue": "583.4666"
+                        },
+                        "BTC": {
+                            "currencyType": "CRYPTOCURRENCY",
+                            "name": "BTC",
+                            "amount": 0,
+                            "weightedAverageCost": "2192.796",
+                            "fairValue": "2179.974"
+                        },
+                        "USDT": {
+                            "currencyType": "CRYPTOCURRENCY",
+                            "name": "USDT",
+                            "amount": 0,
+                            "weightedAverageCost": "11306.20614526199999",
+                            "fairValue": "11306.20614526199999"
+                        },
+                        "USD": {
+                            "currencyType": "FIAT",
+                            "name": "USD",
+                            "amount": 0,
+                            "weightedAverageCost": 0,
+                            "fairValue": 0
+                        }
+                    }
                 },
                 "cryptocurrency": {
                     "totalAmountFairValue": 0,
                     "weightedAverageCost": 0,
-                    "breakdown": {}
+                    "breakdown": {
+                        "ETH": {
+                            "currencyType": "CRYPTOCURRENCY",
+                            "name": "ETH",
+                            "amount": 0,
+                            "weightedAverageCost": 0,
+                            "fairValue": 0
+                        },
+                        "BTC": {
+                            "currencyType": "CRYPTOCURRENCY",
+                            "name": "BTC",
+                            "amount": 0,
+                            "weightedAverageCost": 0,
+                            "fairValue": 0
+                        },
+                        "USDT": {
+                            "currencyType": "CRYPTOCURRENCY",
+                            "name": "USDT",
+                            "amount": 0,
+                            "weightedAverageCost": 0,
+                            "fairValue": 0
+                        }
+                    }
                 },
                 "cashAndCashEquivalent": {
                     "totalAmountFairValue": 0,
                     "weightedAverageCost": 0,
-                    "breakdown": {}
+                    "breakdown": {
+                        "USD": {
+                            "currencyType": "FIAT",
+                            "name": "USD",
+                            "amount": 0,
+                            "weightedAverageCost": 0,
+                            "fairValue": 0
+                        },
+                        "ETH": {
+                            "currencyType": "CRYPTOCURRENCY",
+                            "name": "ETH",
+                            "amount": 0,
+                            "weightedAverageCost": 0,
+                            "fairValue": 0
+                        },
+                        "BTC": {
+                            "currencyType": "CRYPTOCURRENCY",
+                            "name": "BTC",
+                            "amount": 0,
+                            "weightedAverageCost": 0,
+                            "fairValue": 0
+                        },
+                        "USDT": {
+                            "currencyType": "CRYPTOCURRENCY",
+                            "name": "USDT",
+                            "amount": 0,
+                            "weightedAverageCost": 0,
+                            "fairValue": 0
+                        }
+                    }
                 }
             }
         },
@@ -53,66 +135,150 @@
             }
         },
         "liabilities": {
-            "totalAmountFairValue": -1580.072662926,
-            "weightedAverageCost": -1580.072662926,
+            "totalAmountFairValue": 16802.411971936,
+            "weightedAverageCost": 16762.929371936,
             "details": {
                 "accountsPayable": {
-                    "totalAmountFairValue": 0,
-                    "weightedAverageCost": 0,
-                    "breakdown": {}
-                },
-                "userDeposit": {
-                    "totalAmountFairValue": -1580.072662926,
-                    "weightedAverageCost": -1580.072662926,
+                    "totalAmountFairValue": 15023.136642336,
+                    "weightedAverageCost": 14983.654042336,
                     "breakdown": {
-                        "USDT": {
-                            "name": "USDT",
-                            "amount": "12782.68243707400001",
-                            "fairValue": "12782.68243707400001"
-                        },
                         "ETH": {
+                            "currencyType": "CRYPTOCURRENCY",
                             "name": "ETH",
-                            "amount": "-5.62",
-                            "fairValue": "-9109.2051"
+                            "amount": 0,
+                            "weightedAverageCost": "1579.5787",
+                            "fairValue": "1590.2021"
                         },
                         "BTC": {
+                            "currencyType": "CRYPTOCURRENCY",
                             "name": "BTC",
-                            "amount": "-0.2",
-                            "fairValue": "-5253.55"
+                            "amount": 0,
+                            "weightedAverageCost": "7400.6865",
+                            "fairValue": "7350.5805"
+                        },
+                        "USDT": {
+                            "currencyType": "CRYPTOCURRENCY",
+                            "name": "USDT",
+                            "amount": 0,
+                            "weightedAverageCost": "6042.871442336",
+                            "fairValue": "6042.871442336"
+                        },
+                        "USD": {
+                            "currencyType": "FIAT",
+                            "name": "USD",
+                            "amount": 0,
+                            "weightedAverageCost": 0,
+                            "fairValue": 0
+                        }
+                    }
+                },
+                "userDeposit": {
+                    "totalAmountFairValue": 1779.2753296,
+                    "weightedAverageCost": 1779.2753296,
+                    "breakdown": {
+                        "ETH": {
+                            "currencyType": "CRYPTOCURRENCY",
+                            "name": "ETH",
+                            "amount": 0,
+                            "weightedAverageCost": "0",
+                            "fairValue": "0"
+                        },
+                        "BTC": {
+                            "currencyType": "CRYPTOCURRENCY",
+                            "name": "BTC",
+                            "amount": 0,
+                            "weightedAverageCost": "0",
+                            "fairValue": "0"
+                        },
+                        "USDT": {
+                            "currencyType": "CRYPTOCURRENCY",
+                            "name": "USDT",
+                            "amount": 0,
+                            "weightedAverageCost": "1779.2753296",
+                            "fairValue": "1779.2753296"
+                        },
+                        "USD": {
+                            "currencyType": "FIAT",
+                            "name": "USD",
+                            "amount": 0,
+                            "weightedAverageCost": 0,
+                            "fairValue": 0
                         }
                     }
                 }
             }
         },
         "equity": {
-            "totalAmountFairValue": 239.0413,
-            "weightedAverageCost": 239.0413,
+            "totalAmountFairValue": 116.5490704,
+            "weightedAverageCost": 116.5490704,
             "details": {
                 "retainedEarnings": {
-                    "totalAmountFairValue": 239.0413,
-                    "weightedAverageCost": 239.0413,
+                    "totalAmountFairValue": 116.5490704,
+                    "weightedAverageCost": 116.5490704,
                     "breakdown": {
-                        "USDT": {
-                            "name": "USDT",
-                            "amount": "239.0413",
-                            "fairValue": "239.0413"
-                        },
                         "ETH": {
+                            "currencyType": "CRYPTOCURRENCY",
                             "name": "ETH",
-                            "amount": "0",
+                            "amount": 0,
+                            "weightedAverageCost": "0",
                             "fairValue": "0"
                         },
                         "BTC": {
+                            "currencyType": "CRYPTOCURRENCY",
                             "name": "BTC",
-                            "amount": "0",
+                            "amount": 0,
+                            "weightedAverageCost": "0",
                             "fairValue": "0"
+                        },
+                        "USDT": {
+                            "currencyType": "CRYPTOCURRENCY",
+                            "name": "USDT",
+                            "amount": 0,
+                            "weightedAverageCost": "116.5490704",
+                            "fairValue": "116.5490704"
+                        },
+                        "USD": {
+                            "currencyType": "FIAT",
+                            "name": "USD",
+                            "amount": 0,
+                            "weightedAverageCost": 0,
+                            "fairValue": 0
                         }
                     }
                 },
                 "capital": {
                     "totalAmountFairValue": 0,
                     "weightedAverageCost": 0,
-                    "breakdown": {}
+                    "breakdown": {
+                        "USD": {
+                            "currencyType": "FIAT",
+                            "name": "USD",
+                            "amount": 0,
+                            "weightedAverageCost": 0,
+                            "fairValue": 0
+                        },
+                        "ETH": {
+                            "currencyType": "CRYPTOCURRENCY",
+                            "name": "ETH",
+                            "amount": 0,
+                            "weightedAverageCost": 0,
+                            "fairValue": 0
+                        },
+                        "BTC": {
+                            "currencyType": "CRYPTOCURRENCY",
+                            "name": "BTC",
+                            "amount": 0,
+                            "weightedAverageCost": 0,
+                            "fairValue": 0
+                        },
+                        "USDT": {
+                            "currencyType": "CRYPTOCURRENCY",
+                            "name": "USDT",
+                            "amount": 0,
+                            "weightedAverageCost": 0,
+                            "fairValue": 0
+                        }
+                    }
                 }
             }
         }
@@ -135,9 +301,9 @@
     "code": "00000000",
     "reason": "ERROR_MESSAGE.SUCCESS",
     "data": {
-        "id": "cash_flow-1695081600_1695167999",
-        "startDate": "2023-08-19T16:00:00.000Z",
-        "endDate": "2023-09-18T16:00:00.000Z",
+        "id": "cash_flow-1696464000_1696550399",
+        "startDate": "2023-09-04T16:00:00.000Z",
+        "endDate": "2023-10-04T16:00:00.000Z",
         "operatingActivities": {
             "weightedAverageCost": 0,
             "details": {
@@ -169,8 +335,8 @@
                 },
                 "purchaseOfCryptocurrencies": {
                     "dateRange": {
-                        "start": "2023-08-19T16:00:00.000Z",
-                        "end": "2023-09-18T16:00:00.000Z"
+                        "start": "2023-09-04T16:00:00.000Z",
+                        "end": "2023-10-04T16:00:00.000Z"
                     },
                     "type": "FIAT_TO_CRYPTO",
                     "weightedAverageCost": 0,
@@ -228,8 +394,8 @@
                 },
                 "disposalOfCryptocurrencies": {
                     "dateRange": {
-                        "start": "2023-08-19T16:00:00.000Z",
-                        "end": "2023-09-18T16:00:00.000Z"
+                        "start": "2023-09-04T16:00:00.000Z",
+                        "end": "2023-10-04T16:00:00.000Z"
                     },
                     "type": "CRYPTO_TO_FIAT",
                     "weightedAverageCost": 0,
@@ -479,11 +645,11 @@
             }
         },
         "supplementalScheduleOfNonCashOperatingActivities": {
-            "weightedAverageCost": 1116.7617578,
+            "weightedAverageCost": 1223.5902704,
             "details": {
                 "cryptocurrenciesDepositedByCustomers": {
-                    "totalAmountFairValue": 900,
-                    "weightedAverageCost": 900,
+                    "totalAmountFairValue": 1100,
+                    "weightedAverageCost": 1100,
                     "breakdown": {
                         "BTC": {
                             "currencyType": "CRYPTOCURRENCY",
@@ -492,19 +658,19 @@
                             "weightedAverageCost": 0,
                             "fairValue": 0
                         },
+                        "USDT": {
+                            "currencyType": "CRYPTOCURRENCY",
+                            "name": "USDT",
+                            "amount": 1100,
+                            "weightedAverageCost": 1100,
+                            "fairValue": 1100
+                        },
                         "ETH": {
                             "currencyType": "CRYPTOCURRENCY",
                             "name": "ETH",
                             "amount": 0,
                             "weightedAverageCost": 0,
                             "fairValue": 0
-                        },
-                        "USDT": {
-                            "currencyType": "CRYPTOCURRENCY",
-                            "name": "USDT",
-                            "amount": 900,
-                            "weightedAverageCost": 900,
-                            "fairValue": 900
                         }
                     }
                 },
@@ -519,16 +685,16 @@
                             "weightedAverageCost": 0,
                             "fairValue": 0
                         },
-                        "ETH": {
+                        "USDT": {
                             "currencyType": "CRYPTOCURRENCY",
-                            "name": "ETH",
+                            "name": "USDT",
                             "amount": 0,
                             "weightedAverageCost": 0,
                             "fairValue": 0
                         },
-                        "USDT": {
+                        "ETH": {
                             "currencyType": "CRYPTOCURRENCY",
-                            "name": "USDT",
+                            "name": "ETH",
                             "amount": 0,
                             "weightedAverageCost": 0,
                             "fairValue": 0
@@ -591,8 +757,8 @@
                 },
                 "purchaseOfCryptocurrenciesWithNonCashConsideration": {
                     "dateRange": {
-                        "start": "2023-08-19T16:00:00.000Z",
-                        "end": "2023-09-18T16:00:00.000Z"
+                        "start": "2023-09-04T16:00:00.000Z",
+                        "end": "2023-10-04T16:00:00.000Z"
                     },
                     "type": "STABLECOIN_TO_CRYPTO",
                     "weightedAverageCost": 0,
@@ -634,8 +800,8 @@
                 },
                 "disposalOfCryptocurrenciesForNonCashConsideration": {
                     "dateRange": {
-                        "start": "2023-08-19T16:00:00.000Z",
-                        "end": "2023-09-18T16:00:00.000Z"
+                        "start": "2023-09-04T16:00:00.000Z",
+                        "end": "2023-10-04T16:00:00.000Z"
                     },
                     "type": "CRYPTO_TO_STABLECOIN",
                     "weightedAverageCost": 0,
@@ -676,8 +842,8 @@
                     ]
                 },
                 "cryptocurrenciesReceivedFromCustomersAsTransactionFees": {
-                    "totalAmountFairValue": 581.4717578,
-                    "weightedAverageCost": 581.4717578,
+                    "totalAmountFairValue": 97.7902704,
+                    "weightedAverageCost": 97.7902704,
                     "breakdown": {
                         "BTC": {
                             "currencyType": "CRYPTOCURRENCY",
@@ -686,19 +852,19 @@
                             "weightedAverageCost": 0,
                             "fairValue": 0
                         },
+                        "USDT": {
+                            "currencyType": "CRYPTOCURRENCY",
+                            "name": "USDT",
+                            "amount": 97.7902704,
+                            "weightedAverageCost": 97.7902704,
+                            "fairValue": 97.7902704
+                        },
                         "ETH": {
                             "currencyType": "CRYPTOCURRENCY",
                             "name": "ETH",
                             "amount": 0,
                             "weightedAverageCost": 0,
                             "fairValue": 0
-                        },
-                        "USDT": {
-                            "currencyType": "CRYPTOCURRENCY",
-                            "name": "USDT",
-                            "amount": 581.4717578,
-                            "weightedAverageCost": 581.4717578,
-                            "fairValue": 581.4717578
                         }
                     }
                 },
@@ -784,8 +950,8 @@
                     }
                 },
                 "cryptocurrenciesPaidToCustomersForCFDTradingProfits": {
-                    "totalAmountFairValue": -364.71,
-                    "weightedAverageCost": -364.71,
+                    "totalAmountFairValue": 25.8,
+                    "weightedAverageCost": 25.8,
                     "breakdown": {
                         "BTC": {
                             "currencyType": "CRYPTOCURRENCY",
@@ -794,19 +960,19 @@
                             "weightedAverageCost": 0,
                             "fairValue": 0
                         },
+                        "USDT": {
+                            "currencyType": "CRYPTOCURRENCY",
+                            "name": "USDT",
+                            "amount": 25.8,
+                            "weightedAverageCost": 25.8,
+                            "fairValue": 25.8
+                        },
                         "ETH": {
                             "currencyType": "CRYPTOCURRENCY",
                             "name": "ETH",
                             "amount": 0,
                             "weightedAverageCost": 0,
                             "fairValue": 0
-                        },
-                        "USDT": {
-                            "currencyType": "CRYPTOCURRENCY",
-                            "name": "USDT",
-                            "amount": -364.71,
-                            "weightedAverageCost": -364.71,
-                            "fairValue": -364.71
                         }
                     }
                 },
@@ -1135,19 +1301,40 @@
     "code": "00000000",
     "reason": "ERROR_MESSAGE.SUCCESS",
     "data": {
-        "id": "comprehensive_icome-1693785600_1693871999",
-        "startDate": "2023-08-04T16:00:00.000Z",
-        "endDate": "2023-09-03T16:00:00.000Z",
+        "id": "comprehensive_icome-1696464000_1696550399",
+        "startDate": "2023-09-04T16:00:00.000Z",
+        "endDate": "2023-10-04T16:00:00.000Z",
         "income": {
-            "weightedAverageCost": 5170.671840689536,
+            "weightedAverageCost": 97.7902704,
             "details": {
                 "transactionFee": {
                     "totalAmountFairValue": 0,
                     "weightedAverageCost": 0,
                     "breakdown": {
+                        "ETH": {
+                            "currencyType": "CRYPTOCURRENCY",
+                            "name": "ETH",
+                            "amount": 0,
+                            "weightedAverageCost": 0,
+                            "fairValue": 0
+                        },
+                        "BTC": {
+                            "currencyType": "CRYPTOCURRENCY",
+                            "name": "BTC",
+                            "amount": 0,
+                            "weightedAverageCost": 0,
+                            "fairValue": 0
+                        },
                         "USDT": {
                             "currencyType": "CRYPTOCURRENCY",
                             "name": "USDT",
+                            "amount": 0,
+                            "weightedAverageCost": 0,
+                            "fairValue": 0
+                        },
+                        "USD": {
+                            "currencyType": "FIAT",
+                            "name": "USD",
                             "amount": 0,
                             "weightedAverageCost": 0,
                             "fairValue": 0
@@ -1155,38 +1342,101 @@
                     }
                 },
                 "spreadFee": {
-                    "totalAmountFairValue": 5084.259880689536,
-                    "weightedAverageCost": 5084.259880689536,
+                    "totalAmountFairValue": 95.6156,
+                    "weightedAverageCost": 95.6156,
                     "breakdown": {
+                        "ETH": {
+                            "currencyType": "CRYPTOCURRENCY",
+                            "name": "ETH",
+                            "amount": 0,
+                            "weightedAverageCost": 0,
+                            "fairValue": 0
+                        },
+                        "BTC": {
+                            "currencyType": "CRYPTOCURRENCY",
+                            "name": "BTC",
+                            "amount": 0,
+                            "weightedAverageCost": 0,
+                            "fairValue": 0
+                        },
                         "USDT": {
                             "currencyType": "CRYPTOCURRENCY",
                             "name": "USDT",
-                            "amount": 5084.259880689536,
-                            "weightedAverageCost": 5084.259880689536,
-                            "fairValue": 5084.259880689536
+                            "amount": 95.6156,
+                            "weightedAverageCost": 95.6156,
+                            "fairValue": 95.6156
+                        },
+                        "USD": {
+                            "currencyType": "FIAT",
+                            "name": "USD",
+                            "amount": 0,
+                            "weightedAverageCost": 0,
+                            "fairValue": 0
                         }
                     }
                 },
                 "guaranteedStopFee": {
-                    "totalAmountFairValue": 86.41196,
-                    "weightedAverageCost": 86.41196000000001,
+                    "totalAmountFairValue": 0,
+                    "weightedAverageCost": 0,
                     "breakdown": {
+                        "ETH": {
+                            "currencyType": "CRYPTOCURRENCY",
+                            "name": "ETH",
+                            "amount": 0,
+                            "weightedAverageCost": 0,
+                            "fairValue": 0
+                        },
+                        "BTC": {
+                            "currencyType": "CRYPTOCURRENCY",
+                            "name": "BTC",
+                            "amount": 0,
+                            "weightedAverageCost": 0,
+                            "fairValue": 0
+                        },
                         "USDT": {
                             "currencyType": "CRYPTOCURRENCY",
                             "name": "USDT",
-                            "amount": 86.41196000000001,
-                            "weightedAverageCost": 86.41196000000001,
-                            "fairValue": 86.41196
+                            "amount": 0,
+                            "weightedAverageCost": 0,
+                            "fairValue": 0
+                        },
+                        "USD": {
+                            "currencyType": "FIAT",
+                            "name": "USD",
+                            "amount": 0,
+                            "weightedAverageCost": 0,
+                            "fairValue": 0
                         }
                     }
                 },
                 "liquidationFee": {
-                    "totalAmountFairValue": 0,
-                    "weightedAverageCost": 0,
+                    "totalAmountFairValue": 2.1746704,
+                    "weightedAverageCost": 2.1746704,
                     "breakdown": {
+                        "ETH": {
+                            "currencyType": "CRYPTOCURRENCY",
+                            "name": "ETH",
+                            "amount": 0,
+                            "weightedAverageCost": 0,
+                            "fairValue": 0
+                        },
+                        "BTC": {
+                            "currencyType": "CRYPTOCURRENCY",
+                            "name": "BTC",
+                            "amount": 0,
+                            "weightedAverageCost": 0,
+                            "fairValue": 0
+                        },
                         "USDT": {
                             "currencyType": "CRYPTOCURRENCY",
                             "name": "USDT",
+                            "amount": 2.1746704,
+                            "weightedAverageCost": 2.1746704,
+                            "fairValue": 2.1746704
+                        },
+                        "USD": {
+                            "currencyType": "FIAT",
+                            "name": "USD",
                             "amount": 0,
                             "weightedAverageCost": 0,
                             "fairValue": 0
@@ -1197,9 +1447,30 @@
                     "totalAmountFairValue": 0,
                     "weightedAverageCost": 0,
                     "breakdown": {
+                        "ETH": {
+                            "currencyType": "CRYPTOCURRENCY",
+                            "name": "ETH",
+                            "amount": 0,
+                            "weightedAverageCost": 0,
+                            "fairValue": 0
+                        },
+                        "BTC": {
+                            "currencyType": "CRYPTOCURRENCY",
+                            "name": "BTC",
+                            "amount": 0,
+                            "weightedAverageCost": 0,
+                            "fairValue": 0
+                        },
                         "USDT": {
                             "currencyType": "CRYPTOCURRENCY",
                             "name": "USDT",
+                            "amount": 0,
+                            "weightedAverageCost": 0,
+                            "fairValue": 0
+                        },
+                        "USD": {
+                            "currencyType": "FIAT",
+                            "name": "USD",
                             "amount": 0,
                             "weightedAverageCost": 0,
                             "fairValue": 0
@@ -1210,23 +1481,143 @@
                     "totalAmountFairValue": 0,
                     "weightedAverageCost": 0,
                     "breakdown": {
+                        "ETH": {
+                            "currencyType": "CRYPTOCURRENCY",
+                            "name": "ETH",
+                            "amount": 0,
+                            "weightedAverageCost": 0,
+                            "fairValue": 0
+                        },
+                        "BTC": {
+                            "currencyType": "CRYPTOCURRENCY",
+                            "name": "BTC",
+                            "amount": 0,
+                            "weightedAverageCost": 0,
+                            "fairValue": 0
+                        },
                         "USDT": {
                             "currencyType": "CRYPTOCURRENCY",
                             "name": "USDT",
                             "amount": 0,
                             "weightedAverageCost": 0,
                             "fairValue": 0
+                        },
+                        "USD": {
+                            "currencyType": "FIAT",
+                            "name": "USD",
+                            "amount": 0,
+                            "weightedAverageCost": 0,
+                            "fairValue": 0
                         }
                     }
-                },
+                }
             }
         },
         "costs": {
             "weightedAverageCost": 0,
             "details": {
-                "technicalProviderFee": 0,
-                "marketDataProviderFee": 0,
-                "newCoinListingCost": 0
+                "technicalProviderFee": {
+                    "totalAmountFairValue": 0,
+                    "weightedAverageCost": 0,
+                    "breakdown": {
+                        "ETH": {
+                            "currencyType": "CRYPTOCURRENCY",
+                            "name": "ETH",
+                            "amount": 0,
+                            "weightedAverageCost": 0,
+                            "fairValue": 0
+                        },
+                        "BTC": {
+                            "currencyType": "CRYPTOCURRENCY",
+                            "name": "BTC",
+                            "amount": 0,
+                            "weightedAverageCost": 0,
+                            "fairValue": 0
+                        },
+                        "USDT": {
+                            "currencyType": "CRYPTOCURRENCY",
+                            "name": "USDT",
+                            "amount": 0,
+                            "weightedAverageCost": 0,
+                            "fairValue": 0
+                        },
+                        "USD": {
+                            "currencyType": "FIAT",
+                            "name": "USD",
+                            "amount": 0,
+                            "weightedAverageCost": 0,
+                            "fairValue": 0
+                        }
+                    }
+                },
+                "marketDataProviderFee": {
+                    "totalAmountFairValue": 0,
+                    "weightedAverageCost": 0,
+                    "breakdown": {
+                        "ETH": {
+                            "currencyType": "CRYPTOCURRENCY",
+                            "name": "ETH",
+                            "amount": 0,
+                            "weightedAverageCost": 0,
+                            "fairValue": 0
+                        },
+                        "BTC": {
+                            "currencyType": "CRYPTOCURRENCY",
+                            "name": "BTC",
+                            "amount": 0,
+                            "weightedAverageCost": 0,
+                            "fairValue": 0
+                        },
+                        "USDT": {
+                            "currencyType": "CRYPTOCURRENCY",
+                            "name": "USDT",
+                            "amount": 0,
+                            "weightedAverageCost": 0,
+                            "fairValue": 0
+                        },
+                        "USD": {
+                            "currencyType": "FIAT",
+                            "name": "USD",
+                            "amount": 0,
+                            "weightedAverageCost": 0,
+                            "fairValue": 0
+                        }
+                    }
+                },
+                "newCoinListingCost": {
+                    "totalAmountFairValue": 0,
+                    "weightedAverageCost": 0,
+                    "breakdown": {
+                        "ETH": {
+                            "currencyType": "CRYPTOCURRENCY",
+                            "name": "ETH",
+                            "amount": 0,
+                            "weightedAverageCost": 0,
+                            "fairValue": 0
+                        },
+                        "BTC": {
+                            "currencyType": "CRYPTOCURRENCY",
+                            "name": "BTC",
+                            "amount": 0,
+                            "weightedAverageCost": 0,
+                            "fairValue": 0
+                        },
+                        "USDT": {
+                            "currencyType": "CRYPTOCURRENCY",
+                            "name": "USDT",
+                            "amount": 0,
+                            "weightedAverageCost": 0,
+                            "fairValue": 0
+                        },
+                        "USD": {
+                            "currencyType": "FIAT",
+                            "name": "USD",
+                            "amount": 0,
+                            "weightedAverageCost": 0,
+                            "fairValue": 0
+                        }
+                    }
+                }
             }
         },
         "operatingExpenses": {
@@ -1256,6 +1647,13 @@
                         "USDT": {
                             "currencyType": "CRYPTOCURRENCY",
                             "name": "USDT",
+                            "amount": 0,
+                            "weightedAverageCost": 0,
+                            "fairValue": 0
+                        },
+                        "USD": {
+                            "currencyType": "FIAT",
+                            "name": "USD",
                             "amount": 0,
                             "weightedAverageCost": 0,
                             "fairValue": 0
@@ -1303,12 +1701,19 @@
                             "amount": 0,
                             "weightedAverageCost": 0,
                             "fairValue": 0
+                        },
+                        "USD": {
+                            "currencyType": "FIAT",
+                            "name": "USD",
+                            "amount": 0,
+                            "weightedAverageCost": 0,
+                            "fairValue": 0
                         }
                     }
                 }
             }
         },
-        "netProfit": 5170.671840689536
+        "netProfit": 97.7902704
     }
 }
 ```
