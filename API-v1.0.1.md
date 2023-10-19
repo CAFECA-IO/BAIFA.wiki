@@ -2,7 +2,7 @@
 
 **Request:**
 - **Method:** GET
-- **URL:** `/balance-sheet`
+- **URL:** `/api/v1/balance-sheet`
 - **Parameters:** 
   - `date`: 可以指定某一日的資料，例如: '2023-08-23'
 
@@ -290,7 +290,7 @@
 
 **Request:**
 - **Method:** GET
-- **URL:** `/cash-flow`
+- **URL:** `/api/v1/cash-flow`
 - **Parameters:** 
   - `date`: 可以指定某一日的資料，例如: '2023-08-07'
 
@@ -1290,7 +1290,7 @@
 
 **Request:**
 - **Method:** GET
-- **URL:** `/comprehensive-income`
+- **URL:** `/api/v1/comprehensive-income`
 - **Parameters:** 
   - `date`: 可以指定某一日的資料，例如: '2023-08-07'
 
@@ -1722,7 +1722,7 @@
 
 **Request:**
 - **Method:** GET
-- **URL:** `/exchange-rates`
+- **URL:** `/api/v1/exchange-rates`
 - **Parameters:** 
   - `startDate`: 開始日期，例如: '2023-08-01'
   - `endDate`: 結束日期，例如: '2023-08-31'
