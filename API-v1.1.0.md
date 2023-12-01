@@ -2,7 +2,7 @@
 DOMAIN: https://baifa.io  
 BASE URI: /api/v1
 
-## Accounting Report
+## **Accounting Report**
 ### `/balance_sheet`
 ### `/cash-flow`
 ### `/comprehensive-income`
