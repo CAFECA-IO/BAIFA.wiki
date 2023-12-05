@@ -16,7 +16,7 @@ BASE URI: `/api/v1`
 List:
 
 - 001 - `GET /app`
-- 002 - `GET /app/suggestions/:searchInput`
+- 002 - `GET /app/suggestions?search_input=${searchInput}`
 - 003 - `GET /app/search?search_input=${searchInput}`
 - 004 - `GET /app/chains`
 - 005 - `GET /app/chains/:chainId`
@@ -59,11 +59,11 @@ Response Example:
 
 ### 002 - Search suggestions (關鍵字提示)
 
-HTTP Request: `GET /app/suggestions/:searchInput`
+HTTP Request: `GET /app/suggestions?search_input=${searchInput}`
 
-Parameters: none
+Parameters: `search_input`
 
-Request Example: `GET /app/suggestions/11`
+Request Example: `GET /app/search?search_input=11`
 
 Response Example:
 
