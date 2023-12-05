@@ -100,7 +100,7 @@ Response Example:
       "id": "148208",
       "chainId": "usdt",
       "createdTimestamp": 1682940241,
-      "addressHash": "0x278432201",
+      "address": "0x278432201",
       "flaggingCount": 10,
       "riskLevel": "MEDIUM_RISK"
     }
@@ -138,7 +138,7 @@ Response Example:
       "id": "142523",
       "chainId": "usdt",
       "createdTimestamp": 1684801889,
-      "addressHash": "0x270183713",
+      "address": "0x270183713",
       "publicTag": ["PUBLIC_TAG.HACKER"]
     }
   },
@@ -148,7 +148,7 @@ Response Example:
       "id": "1138290086",
       "chainId": "btc",
       "createdTimestamp": 1689244021,
-      "addressHash": "0x383488493",
+      "address": "0x383488493",
       "redFlagType": "RED_FLAG_DETAIL_PAGE.FLAG_TYPE_MULTIPLE_RECEIVES"
     }
   }
@@ -1024,7 +1024,7 @@ Response Example:
   "id": "1400520038",
   "chainId": "usdt",
   "addressId": "140052",
-  "addressHash": "0x1f9840a85d5af5bf1d1762f925bdaddc4201f984",
+  "address": "0x1f9840a85d5af5bf1d1762f925bdaddc4201f984",
   "redFlagType": "RED_FLAG_DETAIL_PAGE.FLAG_TYPE_MULTIPLE_WITHDRAW",
   "createdTimestamp": 1686579200,
   "interactedAddressIds": ["140197", "141253", "144282", "149371"],
