@@ -63,7 +63,7 @@ HTTP Request: `GET /app/suggestions?search_input=${searchInput}`
 
 Parameters: `search_input`
 
-Request Example: `GET /app/search?search_input=11`
+Request Example: `GET /app/suggestions?search_input=11`
 
 Response Example:
 
