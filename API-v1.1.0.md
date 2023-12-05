@@ -1,5 +1,5 @@
 DOMAIN: https://baifa.io  
-BASE URI: /api/v1
+BASE URI: `/api/v1`
 
 ## Accounting Report
 
@@ -13,9 +13,39 @@ BASE URI: /api/v1
 
 ### `/app`
 
-### 001 Homepage
+List:
+
+- 001 - `GET /app`
+- 002 - `GET /app/suggestions/:searchInput`
+- 003 - `GET /app/search?search_input=${searchInput}`
+- 004 - `GET /app/chains`
+- 005 - `GET /app/chains/:chainId`
+- 006 - `GET /app/chains/:chainId/blocks?start_date=${startTimestamp}&end_date=${endTimestamp}`
+- 007 - `GET /app/chains/:chainId/transactions?start_date=${startTimestamp}&end_date=${endTimestamp}`
+- 008 - `GET /app/chains/:chainId/blocks/:blockId`
+- 009 - `GET /app/chains/:chainId/transactions/:transactionId`
+- 010 - `GET /app/chains/:chainId/addresses/:addressId`
+- 011 - `GET /app/chains/:chainId/addresses/:addressId/reviews`
+- 012 - `GET /app/chains/:chainId/addresses/:addressId/red-flags`
+- 013 - `GET /app/chains/:chainId/addresses/:addressId/interactions`
+- 014 - `GET /app/chains/:chainId/contracts/:contractId`
+- 015 - `GET /app/chains/:chainId/evidence/:evidenceId`
+- 016 - `GET /app/currencies`
+- 017 - `GET /app/currencies/:currencyId`
+- 018 - `GET /app/currencies/:currencyId/red-flags`
+- 019 - `GET /app/blacklist`
+- 020 - `GET /app/red-flags?currency=${currencyId}&chain=${chainId}&address=${addressId}`
+- 021 - `GET /app/red-flags/:redFlagId`
+- 022 - `GET /app/transactions?address=${address1},${address2},...`
+- 023 - `GET /app/transactions?block_id=${blockId}`
+
+### 001 - Homepage Data
 
 HTTP Request: `GET /app`
+
+Parameters: none
+
+Request Example: `GET /app`
 
 Response Example:
 
@@ -27,9 +57,112 @@ Response Example:
 }
 ```
 
-### 002 Get data of chains
+### 002 - Search suggestions (關鍵字提示)
+
+HTTP Request: `GET /app/suggestions/:searchInput`
+
+Parameters: none
+
+Request Example: `GET /app/suggestions/11`
+
+Response Example:
+
+```json
+{
+  "suggestions": ["110029", "113248", "114007", "115588"]
+}
+```
+
+### 003 - Search Result
+
+HTTP Request: `GET /app/search?search_input=${searchInput}`
+
+Parameters: `search_input`
+
+Request Example: `GET /app/search?search_input=10`
+
+Response Example:
+
+```json
+[
+  {
+    "type": "BLOCK",
+    "data": {
+      "id": "210018",
+      "chainId": "btc",
+      "createdTimestamp": 1665798400,
+      "stability": "MEDIUM"
+    }
+  },
+  {
+    "type": "ADDRESS",
+    "data": {
+      "id": "148208",
+      "chainId": "usdt",
+      "createdTimestamp": 1682940241,
+      "addressHash": "0x278432201",
+      "flaggingCount": 10,
+      "riskLevel": "MEDIUM_RISK"
+    }
+  },
+  {
+    "type": "CONTRACT",
+    "data": {
+      "id": "314839",
+      "chainId": "btc",
+      "createdTimestamp": 1681918401,
+      "contractAddress": "0x444357813"
+    }
+  },
+  {
+    "type": "EVIDENCE",
+    "data": {
+      "id": "528401",
+      "chainId": "eth",
+      "createdTimestamp": 1680421348,
+      "evidenceAddess": "0x898765432"
+    }
+  },
+  {
+    "type": "TRANSACTION",
+    "data": {
+      "id": "924044",
+      "chainId": "eth",
+      "createdTimestamp": 1684482143,
+      "hash": "0x213456789"
+    }
+  },
+  {
+    "type": "BLACKLIST",
+    "data": {
+      "id": "142523",
+      "chainId": "usdt",
+      "createdTimestamp": 1684801889,
+      "addressHash": "0x270183713",
+      "publicTag": ["PUBLIC_TAG.HACKER"]
+    }
+  },
+  {
+    "type": "RED_FLAG",
+    "data": {
+      "id": "1138290086",
+      "chainId": "btc",
+      "createdTimestamp": 1689244021,
+      "addressHash": "0x383488493",
+      "redFlagType": "RED_FLAG_DETAIL_PAGE.FLAG_TYPE_MULTIPLE_RECEIVES"
+    }
+  }
+  // ... other result
+]
+```
+
+### 004 - Get data from chains
 
 HTTP Request: `GET /app/chains`
+
+Parameters: none
+
+Request Example: `GET /app/chains`
 
 Response Example:
 
@@ -74,10 +207,14 @@ Response Example:
 ]
 ```
 
-### 003 Get data of a chain
+### 005 - Get all data from a chain
 
 HTTP Request: `GET /app/chains/:chainId`
 
+Parameters: none
+
+Request Example: `GET /app/chains/isun`
+
 Response Example:
 
 ```json
@@ -133,14 +270,14 @@ Response Example:
 }
 ```
 
-### 003-1 Select Period for blocks
+### 006 - Select period for blocks
 
-HTTP Request: `GET /app/chains/:chainId?/blocks/start_date=${startTimestamp}&end_date=${endTimestamp}`
+HTTP Request: `GET /app/chains/:chainId/blocks?start_date=${startTimestamp}&end_date=${endTimestamp}`
 
 Parameters: `start_date`、`end_date` 根據時間區段回傳資料
 
 Request Example:
-`GET /app/chains/isun?start_date=1680176231&end_date=1679978900`
+`GET /app/chains/isun/blocks?start_date=1680176231&end_date=1679978900`
 
 Response Example:
 
@@ -197,14 +334,14 @@ Response Example:
 }
 ```
 
-### 003-2 Select Period for transactions
+### 007 - Select period for transactions
 
-HTTP Request: `GET /app/chains/:chainId?/transactions/start_date=${startTimestamp}&end_date=${endTimestamp}`
+HTTP Request: `GET /app/chains/:chainId/transactions?start_date=${startTimestamp}&end_date=${endTimestamp}`
 
 Parameters: `start_date`、`end_date` 根據時間區段回傳資料
 
 Request Example:
-`GET /app/chains/isun?start_date=1680176231&end_date=1679978900`
+`GET /app/chains/isun/transactions?start_date=1680176231&end_date=1679978900`
 
 Response Example:
 
@@ -261,9 +398,13 @@ Response Example:
 }
 ```
 
-### 004
+### 008 - Get a block data from a chain
 
-HTTP Request: `GET /app/chains/:chainId/block/:blockId`
+HTTP Request: `GET /app/chains/:chainId/blocks/:blockId`
+
+Parameters: none
+
+Request Example: `GET /app/chains/isun/blocks/230021`
 
 Response Example:
 
@@ -284,9 +425,13 @@ Response Example:
 }
 ```
 
-### 005
+### 009 - Get a transaction data from a chain
 
 HTTP Request: `GET /app/chains/:chainId/transactions/:transactionId`
+
+Parameters: none
+
+Request Example: `GET /app/chains/isun/transactions/930071`
 
 Response Example:
 
@@ -309,9 +454,13 @@ Response Example:
 }
 ```
 
-### 006
+### 010 - Get an address data from a chain
 
-HTTP Request: `GET /app/chains/:chainId/address/:addressId`
+HTTP Request: `GET /app/chains/:chainId/addresses/:addressId`
+
+Parameters: none
+
+Request Example: `GET /app/chains/btc/addresses/110132`
 
 Response Example:
 
@@ -319,7 +468,7 @@ Response Example:
 {
   "id": "110132",
   "type": "address",
-  "addressHash": "0x2775D3190693fEc256d156f9f74Cd8843A79",
+  "address": "0x2775D3190693fEc256d156f9f74Cd8843A79",
   "chainId": "btc",
   "chainIcon": "/currencies/isun.svg",
   "createdTimestamp": 1680827461,
@@ -382,14 +531,20 @@ Response Example:
 }
 ```
 
-### 007
+### 011 - Reviews of an address
 
-HTTP Request: `GET /app/chains/:chainId/address/:addressId/reviews`
+HTTP Request: `GET /app/chains/:chainId/addresses/:addressId/reviews`
+
+Parameters: none
+
+Request Example: `GET /app/chains/btc/addresses/115588/reviews`
 
 Response Example:
 
 ```json
 {
+  "id": "115588",
+  "address": "0x2775D3190693fEc256d156f9f74Cd8843A79",
   "score": 2.8,
   "reviewData": [
     {
@@ -433,9 +588,13 @@ Response Example:
 }
 ```
 
-### 008
+### 012 - Get red flags data from an Address
 
-HTTP Request: `GET /app/chains/:chainId/address/:addressId/red-flag`
+HTTP Request: `GET /app/chains/:chainId/addresses/:addressId/red-flags`
+
+Parameters: none
+
+Request Example: `GET /app/chains/btc/addresses/115588/red-flags`
 
 Response Example:
 
@@ -473,17 +632,19 @@ Response Example:
     "redFlagType": "RED_FLAG_DETAIL_PAGE.FLAG_TYPE_LARGE_WITHDRAW",
     "createdTimestamp": 1682729103
   }
-  // ... other red flag
+  // ... other red flags
 ]
 ```
 
-### 009
+### 013 - Interactions from an address
 
 HTTP Request: `GET /app/chains/:chainId/addresses/:addressId/interactions`
 
-Parameters: `type` | address/contract/all
+Parameters: `type` (value: all(default) | address | contract)
 
-Request Example: `/app/chains/isun/addresses/130294/interactions?type=address`
+Request Example:
+
+`GET /app/chains/isun/addresses/130294/interactions?type=address`
 
 Response Example:
 
@@ -521,9 +682,13 @@ Response Example:
 ]
 ```
 
-### 010 - contract detail、transaction history
+### 014 - Get a contract data from a chain
 
 HTTP Request: `GET /app/chains/:chainId/contracts/:contractId`
+
+Parameters: none
+
+Request Example: `GET /app/chains/isun/contracts/330029`
 
 Response Example:
 
@@ -555,9 +720,13 @@ Response Example:
 }
 ```
 
-### 011 - evidence detail、transaction history
+### 015 - Get evidence data from a chain
 
 HTTP Request: `GET /app/chains/:chainId/evidence/:evidenceId`
+
+Parameters: none
+
+Request Example: `GET /app/chains/btc/evidence/510071`
 
 Response Example:
 
@@ -590,9 +759,13 @@ Response Example:
 }
 ```
 
-### 012
+### 016 - Get data from currencies
 
 HTTP Request: `GET /app/currencies`
+
+Parameters: none
+
+Request Example: `GET /app/currencies`
 
 Response Example:
 
@@ -632,9 +805,13 @@ Response Example:
 ]
 ```
 
-### 013
+### 017 - Get data from a currency
 
 HTTP Request: `GET /app/currencies/:currencyId`
+
+Parameters: none
+
+Request Example: `GET /app/currencies/btc`
 
 Response Example:
 
@@ -703,9 +880,14 @@ Response Example:
 }
 ```
 
-### 014
+### 018 - Get red flags data from a currency
 
-HTTP Request: `/app/currencies/[currencyId]/red-flag`
+HTTP Request: `GET /app/currencies/:currencyId/red-flags`
+
+Parameters: none
+
+Request Example:
+`GET /app/currencies/btc/red-flags`
 
 Response Example:
 
@@ -739,13 +921,17 @@ Response Example:
     "redFlagType": "RED_FLAG_DETAIL_PAGE.FLAG_TYPE_MIXING_SERVICE",
     "createdTimestamp": 1689424291
   }
-  // ... other red flag
+  // ... other red flags
 ]
 ```
 
-### 015
+### 019 - Get data from blacklist
 
 HTTP Request: `GET /app/blacklist`
+
+Parameters: none
+
+Request Example: `GET /app/blacklist`
 
 Response Example:
 
@@ -776,9 +962,16 @@ Response Example:
 ]
 ```
 
-### 016
+### 020 - Get all red flags data / Get red flags data from a currency, chain, or address
 
-HTTP Request: `GET /app/red-flag`
+HTTP Request: `GET /app/red-flags?currency=${currencyId}&chain=${chainId}&address=${addressId}`
+
+Parameters: `currency` or `chain` or `address` or none
+(Maybe one or both or all or nothing will be chosen)
+
+Request Example:
+
+- `GET /app/red-flags`
 
 Response Example:
 
@@ -812,13 +1005,17 @@ Response Example:
     "redFlagType": "RED_FLAG_DETAIL_PAGE.FLAG_TYPE_LARGE_DEPOSIT",
     "createdTimestamp": 1690657412
   }
-  // ... other red flag
+  // ... other red flags
 ]
 ```
 
-### 017
+### 021 - Get data from a red flag
 
-HTTP Request: `/app/red-flag`
+HTTP Request: `GET /app/red-flags/:redFlagId`
+
+Parameters: none
+
+Request Example: `GET /app/red-flags/1400520038`
 
 Response Example:
 
@@ -852,10 +1049,66 @@ Response Example:
 }
 ```
 
-### 018 Transaction History of Addresses
+### 022 - Transaction History from Addresses
 
-HTTP Request: `/app/transactions?address=${address1},${address2},...`
-// something went wrong
+HTTP Request: `GET /app/transactions?address=${address1},${address2},...`
+
+Parameters: `address`
+
+Request Example:
+`GET /app/transactions?address=${114007},${110029},...`
+
+Response Example:
+
+```json
+[
+  {
+    "id": "916841",
+    "chainId": "btc",
+    "createdTimestamp": 1678057313,
+    "type": "Crypto Currency",
+    "status": "SUCCESS"
+  },
+  {
+    "id": "910237",
+    "chainId": "btc",
+    "createdTimestamp": 1681731057,
+    "type": "Evidence",
+    "status": "SUCCESS"
+  },
+  {
+    "id": "910237",
+    "chainId": "btc",
+    "createdTimestamp": 1683905718,
+    "type": "Crypto Currency",
+    "status": "SUCCESS"
+  },
+  {
+    "id": "919472",
+    "chainId": "btc",
+    "createdTimestamp": 1689732890,
+    "type": "Evidence",
+    "status": "FAILED"
+  },
+  {
+    "id": "911837",
+    "chainId": "btc",
+    "createdTimestamp": 1690209183,
+    "type": "Crypto Currency",
+    "status": "PENDING"
+  }
+  // ...other transactions
+]
+```
+
+### 023 - Transaction List form a block
+
+HTTP Request: `GET /app/transactions?block_id=${blockId}`
+
+Parameters: `block_id`
+
+Request Example:
+`GET /app/transactions?block_id=${230676}`
 
 Response Example:
 
