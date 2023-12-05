@@ -120,7 +120,7 @@ Response Example:
       "id": "528401",
       "chainId": "eth",
       "createdTimestamp": 1680421348,
-      "evidenceAddess": "0x898765432"
+      "evidenceAddress": "0x898765432"
     }
   },
   {
