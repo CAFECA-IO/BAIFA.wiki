@@ -60,7 +60,7 @@ Response Example:
 
 HTTP Request: `GET /app/suggestions?search_input=${searchInput}`
 
-Parameters: `search_input`
+Parameters: `search_input` - required\*
 
 Request Example: `GET /app/suggestions?search_input=11`
 
@@ -76,7 +76,7 @@ Response Example:
 
 HTTP Request: `GET /app/search?search_input=${searchInput}`
 
-Parameters: `search_input`
+Parameters: `search_input` - required\*
 
 Request Example: `GET /app/search?search_input=10`
 
@@ -273,7 +273,7 @@ Response Example:
 
 HTTP Request: `GET /app/chains/:chainId/blocks?start_date=${startTimestamp}&end_date=${endTimestamp}`
 
-Parameters: `start_date` and `end_date` (根據時間區段回傳資料)
+Parameters: `start_date` and `end_date` - required\* (根據時間區段回傳資料)
 
 Request Example:
 `GET /app/chains/isun/blocks?start_date=1680176231&end_date=1679978900`
@@ -337,7 +337,7 @@ Response Example:
 
 HTTP Request: `GET /app/chains/:chainId/transactions?start_date=${startTimestamp}&end_date=${endTimestamp}`
 
-Parameters: `start_date` and `end_date` (根據時間區段回傳資料)
+Parameters: `start_date` and `end_date` - required\* (根據時間區段回傳資料)
 
 Request Example:
 `GET /app/chains/isun/transactions?start_date=1680176231&end_date=1679978900`
@@ -639,7 +639,7 @@ Response Example:
 
 HTTP Request: `GET /app/chains/:chainId/addresses/:addressId/interactions`
 
-Parameters: `type` (value: all(default) | address | contract)
+Parameters: `type` - required\* (value: all(default) | address | contract)
 
 Request Example:
 
@@ -965,7 +965,7 @@ Response Example:
 
 HTTP Request: `GET /app/red-flags?currency=${currencyId}&chain=${chainId}&address=${addressId}`
 
-Parameters: `currency` or `chain` or `address` or none
+Parameters: `currency` or `chain` or `address` or none - optional\*
 (Maybe one or both or all or nothing will be chosen)
 
 Request Example:
@@ -1056,7 +1056,7 @@ HTTP Request:
 
 - `GET /app/transactions?block_id=${blockId}`
 
-Parameters: `address` or `block_id` (Cannot choose both)
+Parameters: `address` or `block_id` (Cannot choose both) - required\*
 
 Request Example:
 `GET /app/transactions?address=${114007},${110029},...`
