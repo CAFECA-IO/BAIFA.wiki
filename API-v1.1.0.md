@@ -37,7 +37,6 @@ List:
 - 020 - `GET /app/red-flags?currency=${currencyId}&chain=${chainId}&address=${addressId}`
 - 021 - `GET /app/red-flags/:redFlagId`
 - 022 - `GET /app/transactions?address=${address1},${address2},...`
-- 023 - `GET /app/transactions?block_id=${blockId}`
 
 ### 001 - Homepage Data
 
@@ -1049,66 +1048,14 @@ Response Example:
 }
 ```
 
-### 022 - Transaction History from Addresses
+### 022 - Transaction History from Addresses / Transaction List form a block
 
-HTTP Request: `GET /app/transactions?address=${address1},${address2},...`
+HTTP Request: `GET /app/transactions?address=${address1},${address2},...` or `GET /app/transactions?block_id=${blockId}`
 
-Parameters: `address`
+Parameters: `address` or `block_id`
 
 Request Example:
 `GET /app/transactions?address=${114007},${110029},...`
-
-Response Example:
-
-```json
-[
-  {
-    "id": "916841",
-    "chainId": "btc",
-    "createdTimestamp": 1678057313,
-    "type": "Crypto Currency",
-    "status": "SUCCESS"
-  },
-  {
-    "id": "910237",
-    "chainId": "btc",
-    "createdTimestamp": 1681731057,
-    "type": "Evidence",
-    "status": "SUCCESS"
-  },
-  {
-    "id": "910237",
-    "chainId": "btc",
-    "createdTimestamp": 1683905718,
-    "type": "Crypto Currency",
-    "status": "SUCCESS"
-  },
-  {
-    "id": "919472",
-    "chainId": "btc",
-    "createdTimestamp": 1689732890,
-    "type": "Evidence",
-    "status": "FAILED"
-  },
-  {
-    "id": "911837",
-    "chainId": "btc",
-    "createdTimestamp": 1690209183,
-    "type": "Crypto Currency",
-    "status": "PENDING"
-  }
-  // ...other transactions
-]
-```
-
-### 023 - Transaction List form a block
-
-HTTP Request: `GET /app/transactions?block_id=${blockId}`
-
-Parameters: `block_id`
-
-Request Example:
-`GET /app/transactions?block_id=${230676}`
 
 Response Example:
 
