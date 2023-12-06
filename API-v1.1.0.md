@@ -273,7 +273,7 @@ Response Example:
 
 HTTP Request: `GET /app/chains/:chainId/blocks?start_date=${startTimestamp}&end_date=${endTimestamp}`
 
-Parameters: `start_date`、`end_date` 根據時間區段回傳資料
+Parameters: `start_date` and `end_date` (根據時間區段回傳資料)
 
 Request Example:
 `GET /app/chains/isun/blocks?start_date=1680176231&end_date=1679978900`
@@ -337,7 +337,7 @@ Response Example:
 
 HTTP Request: `GET /app/chains/:chainId/transactions?start_date=${startTimestamp}&end_date=${endTimestamp}`
 
-Parameters: `start_date`、`end_date` 根據時間區段回傳資料
+Parameters: `start_date` and `end_date` (根據時間區段回傳資料)
 
 Request Example:
 `GET /app/chains/isun/transactions?start_date=1680176231&end_date=1679978900`
@@ -1050,9 +1050,13 @@ Response Example:
 
 ### 022 - Transaction History from Addresses / Transaction List form a block
 
-HTTP Request: `GET /app/transactions?address=${address1},${address2},...` or `GET /app/transactions?block_id=${blockId}`
+HTTP Request:
 
-Parameters: `address` or `block_id`
+- `GET /app/transactions?address=${address1},${address2},...`
+
+- `GET /app/transactions?block_id=${blockId}`
+
+Parameters: `address` or `block_id` (Cannot choose both)
 
 Request Example:
 `GET /app/transactions?address=${114007},${110029},...`
