@@ -21,9 +21,9 @@ List:
 - 004 - `GET /app/chains`
 - 005 - `GET /app/chains/:chainId`
 - 006 - `GET /app/chains/:chainId/blocks?start_date=${startTimestamp}&end_date=${endTimestamp}`
-- 007 - `GET /app/chains/:chainId/transactions?start_date=${startTimestamp}&end_date=${endTimestamp}`
-- 008 - `GET /app/chains/:chainId/blocks/:blockId`
-- 009 - `GET /app/chains/:chainId/blocks/:blockId/transactions` (NEW)
+- 007 - `GET /app/chains/:chainId/blocks/:blockId`
+- 008 - `GET /app/chains/:chainId/blocks/:blockId/transactions` (NEW)
+- 009 - `GET /app/chains/:chainId/transactions?start_date=${startTimestamp}&end_date=${endTimestamp}`
 - 010 - `GET /app/chains/:chainId/transactions/:transactionId`
 - 011 - `GET /app/chains/:chainId/addresses/:addressId`
 - 012 - `GET /app/chains/:chainId/addresses/:addressId/reviews`
@@ -333,7 +333,85 @@ Response Example:
 }
 ```
 
-### 007 - Select period for transactions / Transaction History from Addresses
+### 007 - Get a block data from a chain
+
+HTTP Request: `GET /app/chains/:chainId/blocks/:blockId`
+
+Parameters: none
+
+Request Example: `GET /app/chains/isun/blocks/230021`
+
+Response Example:
+
+```json
+{
+  "id": "230021",
+  "chainId": "isun",
+  "chainIcon": "/currencies/isun.svg",
+  "stability": "HIGH", //"MEDIUM" | "HIGH" | "LOW"
+  "createdTimestamp": 1679978900,
+  "managementTeam": ["Alice", "Bob", "Charlie"],
+  "transactionCount": 25,
+  "miner": "0x1234567890",
+  "reward": 2.5,
+  "size": 3523, //bytes
+  "previousBlockId": "230020",
+  "nextBlockId": "230022"
+}
+```
+
+### (NEW) 008 - Transaction List form a block
+
+HTTP Request: `GET /app/chains/:chainId/blocks/:blockId/transactions`
+
+Parameters: none
+
+Request Example: `GET /app/chains/btc/blocks/230021/transactions`
+
+Response Example:
+
+```json
+[
+  {
+    "id": "916841",
+    "chainId": "btc",
+    "createdTimestamp": 1678057313,
+    "type": "Crypto Currency",
+    "status": "SUCCESS"
+  },
+  {
+    "id": "910237",
+    "chainId": "btc",
+    "createdTimestamp": 1681731057,
+    "type": "Evidence",
+    "status": "SUCCESS"
+  },
+  {
+    "id": "910237",
+    "chainId": "btc",
+    "createdTimestamp": 1683905718,
+    "type": "Crypto Currency",
+    "status": "SUCCESS"
+  },
+  {
+    "id": "919472",
+    "chainId": "btc",
+    "createdTimestamp": 1689732890,
+    "type": "Evidence",
+    "status": "FAILED"
+  },
+  {
+    "id": "911837",
+    "chainId": "btc",
+    "createdTimestamp": 1690209183,
+    "type": "Crypto Currency",
+    "status": "PENDING"
+  }
+  // ...other transactions
+]
+```
+
+### 009 - Select period for transactions / Transaction History from Addresses
 
 HTTP Request: `GET /app/chains/:chainId/transactions`
 
@@ -406,84 +484,6 @@ Response Example:
 
 Request Example:
 `GET /app/transactions?address=${114007},${110029},...`
-
-Response Example:
-
-```json
-[
-  {
-    "id": "916841",
-    "chainId": "btc",
-    "createdTimestamp": 1678057313,
-    "type": "Crypto Currency",
-    "status": "SUCCESS"
-  },
-  {
-    "id": "910237",
-    "chainId": "btc",
-    "createdTimestamp": 1681731057,
-    "type": "Evidence",
-    "status": "SUCCESS"
-  },
-  {
-    "id": "910237",
-    "chainId": "btc",
-    "createdTimestamp": 1683905718,
-    "type": "Crypto Currency",
-    "status": "SUCCESS"
-  },
-  {
-    "id": "919472",
-    "chainId": "btc",
-    "createdTimestamp": 1689732890,
-    "type": "Evidence",
-    "status": "FAILED"
-  },
-  {
-    "id": "911837",
-    "chainId": "btc",
-    "createdTimestamp": 1690209183,
-    "type": "Crypto Currency",
-    "status": "PENDING"
-  }
-  // ...other transactions
-]
-```
-
-### 008 - Get a block data from a chain
-
-HTTP Request: `GET /app/chains/:chainId/blocks/:blockId`
-
-Parameters: none
-
-Request Example: `GET /app/chains/isun/blocks/230021`
-
-Response Example:
-
-```json
-{
-  "id": "230021",
-  "chainId": "isun",
-  "chainIcon": "/currencies/isun.svg",
-  "stability": "HIGH", //"MEDIUM" | "HIGH" | "LOW"
-  "createdTimestamp": 1679978900,
-  "managementTeam": ["Alice", "Bob", "Charlie"],
-  "transactionCount": 25,
-  "miner": "0x1234567890",
-  "reward": 2.5,
-  "size": 3523, //bytes
-  "previousBlockId": "230020",
-  "nextBlockId": "230022"
-}
-```
-
-### (NEW) 009 - Transaction List form a block
-
-HTTP Request: `GET /app/chains/:chainId/blocks/:blockId/transactions`
-
-Parameters: none
-
-Request Example: `GET /app/chains/btc/blocks/230021/transactions`
 
 Response Example:
 
