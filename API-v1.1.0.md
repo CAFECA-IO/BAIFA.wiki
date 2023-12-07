@@ -23,7 +23,7 @@ List:
 - 006 - `GET /app/chains/:chainId/blocks?start_date=${startTimestamp}&end_date=${endTimestamp}`
 - 007 - `GET /app/chains/:chainId/blocks/:blockId`
 - 008 - `GET /app/chains/:chainId/blocks/:blockId/transactions` (NEW)
-- 009 - `GET /app/chains/:chainId/transactions?start_date=${startTimestamp}&end_date=${endTimestamp}`
+- 009 - `GET /app/chains/:chainId/transactions`
 - 010 - `GET /app/chains/:chainId/transactions/:transactionId`
 - 011 - `GET /app/chains/:chainId/addresses/:addressId`
 - 012 - `GET /app/chains/:chainId/addresses/:addressId/reviews`
@@ -35,7 +35,7 @@ List:
 - 018 - `GET /app/currencies/:currencyId`
 - 019 - `GET /app/currencies/:currencyId/red-flags`
 - 020 - `GET /app/blacklist`
-- 021 - `GET /app/red-flags?currency=${currencyId}&chain=${chainId}&address=${addressId}`
+- 021 - `GET /app/red-flags`
 - 022 - `GET /app/red-flags/:redFlagId`
 
 ### 001 - Homepage Data
