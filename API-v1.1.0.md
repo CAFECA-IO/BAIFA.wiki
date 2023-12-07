@@ -23,20 +23,20 @@ List:
 - 006 - `GET /app/chains/:chainId/blocks?start_date=${startTimestamp}&end_date=${endTimestamp}`
 - 007 - `GET /app/chains/:chainId/transactions?start_date=${startTimestamp}&end_date=${endTimestamp}`
 - 008 - `GET /app/chains/:chainId/blocks/:blockId`
-- 009 - `GET /app/chains/:chainId/transactions/:transactionId`
-- 010 - `GET /app/chains/:chainId/addresses/:addressId`
-- 011 - `GET /app/chains/:chainId/addresses/:addressId/reviews`
-- 012 - `GET /app/chains/:chainId/addresses/:addressId/red-flags`
-- 013 - `GET /app/chains/:chainId/addresses/:addressId/interactions?type=address`
-- 014 - `GET /app/chains/:chainId/contracts/:contractId`
-- 015 - `GET /app/chains/:chainId/evidence/:evidenceId`
-- 016 - `GET /app/currencies`
-- 017 - `GET /app/currencies/:currencyId`
-- 018 - `GET /app/currencies/:currencyId/red-flags`
-- 019 - `GET /app/blacklist`
-- 020 - `GET /app/red-flags?currency=${currencyId}&chain=${chainId}&address=${addressId}`
-- 021 - `GET /app/red-flags/:redFlagId`
-- 022 - `GET /app/transactions?address=${address1},${address2},...`
+- 009 - `GET /app/chains/:chainId/blocks/:blockId/transactions` (NEW)
+- 010 - `GET /app/chains/:chainId/transactions/:transactionId`
+- 011 - `GET /app/chains/:chainId/addresses/:addressId`
+- 012 - `GET /app/chains/:chainId/addresses/:addressId/reviews`
+- 013 - `GET /app/chains/:chainId/addresses/:addressId/red-flags`
+- 014 - `GET /app/chains/:chainId/addresses/:addressId/interactions?type=address`
+- 015 - `GET /app/chains/:chainId/contracts/:contractId`
+- 016 - `GET /app/chains/:chainId/evidence/:evidenceId`
+- 017 - `GET /app/currencies`
+- 018 - `GET /app/currencies/:currencyId`
+- 019 - `GET /app/currencies/:currencyId/red-flags`
+- 020 - `GET /app/blacklist`
+- 021 - `GET /app/red-flags?currency=${currencyId}&chain=${chainId}&address=${addressId}`
+- 022 - `GET /app/red-flags/:redFlagId`
 
 ### 001 - Homepage Data
 
@@ -333,11 +333,18 @@ Response Example:
 }
 ```
 
-### 007 - Select period for transactions
+### 007 - Select period for transactions / Transaction History from Addresses
 
-HTTP Request: `GET /app/chains/:chainId/transactions?start_date=${startTimestamp}&end_date=${endTimestamp}`
+HTTP Request: `GET /app/chains/:chainId/transactions`
 
-Parameters: `start_date` and `end_date` - required\* (根據時間區段回傳資料)
+1. `GET /app/chains/:chainId/transactions?start_date=${startTimestamp}&end_date=${endTimestamp}`
+2. `GET /app/chains/:chainId/transactions?address=${address1},${address2},...`
+   // TODO: 不知道如何調整這裡的格式會比較 OK?
+
+Parameters:
+
+1. `start_date` and `end_date` - required\* (根據時間區段回傳資料)
+2. `address` - required\* (根據地址回傳交易清單)
 
 Request Example:
 `GET /app/chains/isun/transactions?start_date=1680176231&end_date=1679978900`
@@ -397,6 +404,52 @@ Response Example:
 }
 ```
 
+Request Example:
+`GET /app/transactions?address=${114007},${110029},...`
+
+Response Example:
+
+```json
+[
+  {
+    "id": "916841",
+    "chainId": "btc",
+    "createdTimestamp": 1678057313,
+    "type": "Crypto Currency",
+    "status": "SUCCESS"
+  },
+  {
+    "id": "910237",
+    "chainId": "btc",
+    "createdTimestamp": 1681731057,
+    "type": "Evidence",
+    "status": "SUCCESS"
+  },
+  {
+    "id": "910237",
+    "chainId": "btc",
+    "createdTimestamp": 1683905718,
+    "type": "Crypto Currency",
+    "status": "SUCCESS"
+  },
+  {
+    "id": "919472",
+    "chainId": "btc",
+    "createdTimestamp": 1689732890,
+    "type": "Evidence",
+    "status": "FAILED"
+  },
+  {
+    "id": "911837",
+    "chainId": "btc",
+    "createdTimestamp": 1690209183,
+    "type": "Crypto Currency",
+    "status": "PENDING"
+  }
+  // ...other transactions
+]
+```
+
 ### 008 - Get a block data from a chain
 
 HTTP Request: `GET /app/chains/:chainId/blocks/:blockId`
@@ -424,7 +477,58 @@ Response Example:
 }
 ```
 
-### 009 - Get a transaction data from a chain
+### (NEW) 009 - Transaction List form a block
+
+HTTP Request: `GET /app/chains/:chainId/blocks/:blockId/transactions`
+
+Parameters: none
+
+Request Example: `GET /app/chains/btc/blocks/230021/transactions`
+
+Response Example:
+
+```json
+[
+  {
+    "id": "916841",
+    "chainId": "btc",
+    "createdTimestamp": 1678057313,
+    "type": "Crypto Currency",
+    "status": "SUCCESS"
+  },
+  {
+    "id": "910237",
+    "chainId": "btc",
+    "createdTimestamp": 1681731057,
+    "type": "Evidence",
+    "status": "SUCCESS"
+  },
+  {
+    "id": "910237",
+    "chainId": "btc",
+    "createdTimestamp": 1683905718,
+    "type": "Crypto Currency",
+    "status": "SUCCESS"
+  },
+  {
+    "id": "919472",
+    "chainId": "btc",
+    "createdTimestamp": 1689732890,
+    "type": "Evidence",
+    "status": "FAILED"
+  },
+  {
+    "id": "911837",
+    "chainId": "btc",
+    "createdTimestamp": 1690209183,
+    "type": "Crypto Currency",
+    "status": "PENDING"
+  }
+  // ...other transactions
+]
+```
+
+### 010 - Get a transaction data from a chain
 
 HTTP Request: `GET /app/chains/:chainId/transactions/:transactionId`
 
@@ -453,7 +557,7 @@ Response Example:
 }
 ```
 
-### 010 - Get an address data from a chain
+### 011 - Get an address data from a chain
 
 HTTP Request: `GET /app/chains/:chainId/addresses/:addressId`
 
@@ -530,7 +634,7 @@ Response Example:
 }
 ```
 
-### 011 - Reviews of an address
+### 012 - Reviews of an address
 
 HTTP Request: `GET /app/chains/:chainId/addresses/:addressId/reviews`
 
@@ -587,7 +691,7 @@ Response Example:
 }
 ```
 
-### 012 - Get red flags data from an Address
+### 013 - Get red flags data from an Address
 
 HTTP Request: `GET /app/chains/:chainId/addresses/:addressId/red-flags`
 
@@ -635,7 +739,7 @@ Response Example:
 ]
 ```
 
-### 013 - Interactions from an address
+### 014 - Interactions from an address
 
 HTTP Request: `GET /app/chains/:chainId/addresses/:addressId/interactions?type=address`
 
@@ -681,7 +785,7 @@ Response Example:
 ]
 ```
 
-### 014 - Get a contract data from a chain
+### 015 - Get a contract data from a chain
 
 HTTP Request: `GET /app/chains/:chainId/contracts/:contractId`
 
@@ -719,7 +823,7 @@ Response Example:
 }
 ```
 
-### 015 - Get evidence data from a chain
+### 016 - Get evidence data from a chain
 
 HTTP Request: `GET /app/chains/:chainId/evidence/:evidenceId`
 
@@ -758,7 +862,7 @@ Response Example:
 }
 ```
 
-### 016 - Get data from currencies
+### 017 - Get data from currencies
 
 HTTP Request: `GET /app/currencies`
 
@@ -804,7 +908,7 @@ Response Example:
 ]
 ```
 
-### 017 - Get data from a currency
+### 018 - Get data from a currency
 
 HTTP Request: `GET /app/currencies/:currencyId`
 
@@ -879,7 +983,7 @@ Response Example:
 }
 ```
 
-### 018 - Get red flags data from a currency
+### 019 - Get red flags data from a currency
 
 HTTP Request: `GET /app/currencies/:currencyId/red-flags`
 
@@ -924,7 +1028,7 @@ Response Example:
 ]
 ```
 
-### 019 - Get data from blacklist
+### 020 - Get data from blacklist
 
 HTTP Request: `GET /app/blacklist`
 
@@ -961,7 +1065,7 @@ Response Example:
 ]
 ```
 
-### 020 - Get all red flags data / Get red flags data from a currency, chain, or address
+### 021 - Get all red flags data / Get red flags data from a currency, chain, or address
 
 HTTP Request: `GET /app/red-flags?currency=${currencyId}&chain=${chainId}&address=${addressId}`
 
@@ -1008,7 +1112,7 @@ Response Example:
 ]
 ```
 
-### 021 - Get data from a red flag
+### 022 - Get data from a red flag
 
 HTTP Request: `GET /app/red-flags/:redFlagId`
 
@@ -1046,60 +1150,4 @@ Response Example:
     //...
   ]
 }
-```
-
-### 022 - Transaction History from Addresses / Transaction List form a block
-
-HTTP Request:
-
-- `GET /app/transactions?address=${address1},${address2},...`
-
-- `GET /app/transactions?block_id=${blockId}`
-
-Parameters: `address` or `block_id` (Cannot choose both) - required\*
-
-Request Example:
-`GET /app/transactions?address=${114007},${110029},...`
-
-Response Example:
-
-```json
-[
-  {
-    "id": "916841",
-    "chainId": "btc",
-    "createdTimestamp": 1678057313,
-    "type": "Crypto Currency",
-    "status": "SUCCESS"
-  },
-  {
-    "id": "910237",
-    "chainId": "btc",
-    "createdTimestamp": 1681731057,
-    "type": "Evidence",
-    "status": "SUCCESS"
-  },
-  {
-    "id": "910237",
-    "chainId": "btc",
-    "createdTimestamp": 1683905718,
-    "type": "Crypto Currency",
-    "status": "SUCCESS"
-  },
-  {
-    "id": "919472",
-    "chainId": "btc",
-    "createdTimestamp": 1689732890,
-    "type": "Evidence",
-    "status": "FAILED"
-  },
-  {
-    "id": "911837",
-    "chainId": "btc",
-    "createdTimestamp": 1690209183,
-    "type": "Crypto Currency",
-    "status": "PENDING"
-  }
-  // ...other transactions
-]
 ```
