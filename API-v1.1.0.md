@@ -1067,7 +1067,10 @@ Response Example:
 
 ### 021 - Get all red flags data / Get red flags data from a currency, chain, or address
 
-HTTP Request: `GET /app/red-flags?currency=${currencyId}&chain=${chainId}&address=${addressId}`
+HTTP Request:
+
+- `GET /app/red-flags`
+- `GET /app/red-flags?currency=${currencyId}&chain=${chainId}&address=${addressId}`
 
 Parameters: `currency` or `chain` or `address` or none - optional\*
 (Maybe one or both or all or nothing will be chosen)
