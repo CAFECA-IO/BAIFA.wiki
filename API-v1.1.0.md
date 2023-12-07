@@ -27,7 +27,7 @@ List:
 - 010 - `GET /app/chains/:chainId/addresses/:addressId`
 - 011 - `GET /app/chains/:chainId/addresses/:addressId/reviews`
 - 012 - `GET /app/chains/:chainId/addresses/:addressId/red-flags`
-- 013 - `GET /app/chains/:chainId/addresses/:addressId/interactions`
+- 013 - `GET /app/chains/:chainId/addresses/:addressId/interactions?type=address`
 - 014 - `GET /app/chains/:chainId/contracts/:contractId`
 - 015 - `GET /app/chains/:chainId/evidence/:evidenceId`
 - 016 - `GET /app/currencies`
@@ -637,7 +637,7 @@ Response Example:
 
 ### 013 - Interactions from an address
 
-HTTP Request: `GET /app/chains/:chainId/addresses/:addressId/interactions`
+HTTP Request: `GET /app/chains/:chainId/addresses/:addressId/interactions?type=address`
 
 Parameters: `type` - required\* (value: all(default) | address | contract)
 
