@@ -22,7 +22,7 @@ List:
 - 005 - `GET /app/chains/:chainId`
 - 006 - `GET /app/chains/:chainId/blocks?start_date=${startTimestamp}&end_date=${endTimestamp}`
 - 007 - `GET /app/chains/:chainId/blocks/:blockId`
-- 008 - `GET /app/chains/:chainId/blocks/:blockId/transactions` (NEW)
+- 008 - `GET /app/chains/:chainId/blocks/:blockId/transactions`
 - 009 - `GET /app/chains/:chainId/transactions`
 - 010 - `GET /app/chains/:chainId/transactions/:transactionId`
 - 011 - `GET /app/chains/:chainId/addresses/:addressId`
@@ -417,7 +417,6 @@ HTTP Request: `GET /app/chains/:chainId/transactions`
 
 1. `GET /app/chains/:chainId/transactions?start_date=${startTimestamp}&end_date=${endTimestamp}`
 2. `GET /app/chains/:chainId/transactions?address=${address1},${address2},...`
-   // TODO: 不知道如何調整這裡的格式會比較 OK?
 
 Parameters:
 
