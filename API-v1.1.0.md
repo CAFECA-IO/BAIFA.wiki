@@ -481,52 +481,6 @@ Response Example:
 }
 ```
 
-Request Example:
-`GET /app/transactions?address=${114007},${110029},...`
-
-Response Example:
-
-```json
-[
-  {
-    "id": "916841",
-    "chainId": "btc",
-    "createdTimestamp": 1678057313,
-    "type": "Crypto Currency",
-    "status": "SUCCESS"
-  },
-  {
-    "id": "910237",
-    "chainId": "btc",
-    "createdTimestamp": 1681731057,
-    "type": "Evidence",
-    "status": "SUCCESS"
-  },
-  {
-    "id": "910237",
-    "chainId": "btc",
-    "createdTimestamp": 1683905718,
-    "type": "Crypto Currency",
-    "status": "SUCCESS"
-  },
-  {
-    "id": "919472",
-    "chainId": "btc",
-    "createdTimestamp": 1689732890,
-    "type": "Evidence",
-    "status": "FAILED"
-  },
-  {
-    "id": "911837",
-    "chainId": "btc",
-    "createdTimestamp": 1690209183,
-    "type": "Crypto Currency",
-    "status": "PENDING"
-  }
-  // ...other transactions
-]
-```
-
 ### 010 - Get a transaction data from a chain
 
 HTTP Request: `GET /app/chains/:chainId/transactions/:transactionId`
