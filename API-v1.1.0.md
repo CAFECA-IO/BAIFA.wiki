@@ -5,6 +5,8 @@ BASE URI: `/api/v1`
 
 ## `/balance_sheet`
 
+```json
+
 {
     "totalAssetsFairValue": null,
     "totalLiabilitiesAndEquityFairValue": null,
@@ -151,6 +153,8 @@ BASE URI: `/api/v1`
         }
     }
 }
+
+```
 
 ## `/cash-flow`
 
