@@ -6,154 +6,152 @@ BASE URI: `/api/v1`
 ## `/balance_sheet`
 
 ```json
-
 {
-    "totalAssetsFairValue": null,
-    "totalLiabilitiesAndEquityFairValue": null,
-    "assets": {
+  "totalAssetsFairValue": null,
+  "totalLiabilitiesAndEquityFairValue": null,
+  "assets": {
+    "totalAmountFairValue": null,
+    "details": {
+      "cryptocurrency": {
         "totalAmountFairValue": null,
-        "details": {
-            "cryptocurrency": {
-                "totalAmountFairValue": null,
-                "breakdown": {
-                    "USDT": {
-                        "amount": null,
-                        "fairValue": null
-                    },
-                    "ETH": {
-                        "amount": null,
-                        "fairValue": null
-                    },
-                    "BTC": {
-                        "amount": null,
-                        "fairValue": null
-                    }
-                }
-            },
-            "cashAndCashEquivalent": {
-                "totalAmountFairValue": null,
-                "breakdown": {
-                    "USD": {
-                        "amount": null,
-                        "fairValue": null
-                    }
-                }
-            },
-            "accountsReceivable": {
-                "totalAmountFairValue": null,
-                "breakdown": {
-                    "USDT": {
-                        "amount": null,
-                        "fairValue": null
-                    },
-                    "BTC": {
-                        "amount": null,
-                        "fairValue": null
-                    },
-                    "ETH": {
-                        "amount": null,
-                        "fairValue": null
-                    }
-                }
-            }
+        "breakdown": {
+          "USDT": {
+            "amount": null,
+            "fairValue": null
+          },
+          "ETH": {
+            "amount": null,
+            "fairValue": null
+          },
+          "BTC": {
+            "amount": null,
+            "fairValue": null
+          }
         }
-    },
-    "liabilities": {
+      },
+      "cashAndCashEquivalent": {
         "totalAmountFairValue": null,
-        "details": {
-            "userDeposit": {
-                "totalAmountFairValue": null,
-                "breakdown": {
-                    "USDT": {
-                        "amount": null,
-                        "fairValue": null
-                    },
-                    "USD": {
-                        "amount": null,
-                        "fairValue": null
-                    },
-                    "ETH": {
-                        "amount": null,
-                        "fairValue": null
-                    },
-                    "BTC": {
-                        "amount": null,
-                        "fairValue": null
-                    }
-                }
-            },
-            "accountsPayable": {
-                "totalAmountFairValue": null,
-                "breakdown": {
-                    "USDT": {
-                        "amount": null,
-                        "fairValue": null
-                    },
-                    "USD": {
-                        "amount": null,
-                        "fairValue": null
-                    },
-                    "BTC": {
-                        "amount": null,
-                        "fairValue": null
-                    },
-                    "ETH": {
-                        "amount": null,
-                        "fairValue": null
-                    }
-                }
-            }
+        "breakdown": {
+          "USD": {
+            "amount": null,
+            "fairValue": null
+          }
         }
-    },
-    "equity": {
+      },
+      "accountsReceivable": {
         "totalAmountFairValue": null,
-        "details": {
-            "retainedEarning": {
-                "totalAmountFairValue": null,
-                "breakdown": {
-                    "USDT": {
-                        "amount": null,
-                        "fairValue": null
-                    },
-                    "ETH": {
-                        "amount": null,
-                        "fairValue": null
-                    },
-                    "BTC": {
-                        "amount": null,
-                        "fairValue": null
-                    },
-                    "USD": {
-                        "amount": null,
-                        "fairValue": null
-                    }
-                }
-            },
-            "otherCapitalReserve": {
-                "fairValue": null,
-                "breakdown": {
-                    "USD": {
-                        "amount": null,
-                        "fairValue": null
-                    },
-                    "USDT": {
-                        "amount": null,
-                        "fairValue": null
-                    },
-                    "ETH": {
-                        "amount": null,
-                        "fairValue": null
-                    },
-                    "BTC": {
-                        "amount": null,
-                        "fairValue": null
-                    }
-                }
-            }
+        "breakdown": {
+          "USDT": {
+            "amount": null,
+            "fairValue": null
+          },
+          "BTC": {
+            "amount": null,
+            "fairValue": null
+          },
+          "ETH": {
+            "amount": null,
+            "fairValue": null
+          }
         }
+      }
     }
+  },
+  "liabilities": {
+    "totalAmountFairValue": null,
+    "details": {
+      "userDeposit": {
+        "totalAmountFairValue": null,
+        "breakdown": {
+          "USDT": {
+            "amount": null,
+            "fairValue": null
+          },
+          "USD": {
+            "amount": null,
+            "fairValue": null
+          },
+          "ETH": {
+            "amount": null,
+            "fairValue": null
+          },
+          "BTC": {
+            "amount": null,
+            "fairValue": null
+          }
+        }
+      },
+      "accountsPayable": {
+        "totalAmountFairValue": null,
+        "breakdown": {
+          "USDT": {
+            "amount": null,
+            "fairValue": null
+          },
+          "USD": {
+            "amount": null,
+            "fairValue": null
+          },
+          "BTC": {
+            "amount": null,
+            "fairValue": null
+          },
+          "ETH": {
+            "amount": null,
+            "fairValue": null
+          }
+        }
+      }
+    }
+  },
+  "equity": {
+    "totalAmountFairValue": null,
+    "details": {
+      "retainedEarning": {
+        "totalAmountFairValue": null,
+        "breakdown": {
+          "USDT": {
+            "amount": null,
+            "fairValue": null
+          },
+          "ETH": {
+            "amount": null,
+            "fairValue": null
+          },
+          "BTC": {
+            "amount": null,
+            "fairValue": null
+          },
+          "USD": {
+            "amount": null,
+            "fairValue": null
+          }
+        }
+      },
+      "otherCapitalReserve": {
+        "fairValue": null,
+        "breakdown": {
+          "USD": {
+            "amount": null,
+            "fairValue": null
+          },
+          "USDT": {
+            "amount": null,
+            "fairValue": null
+          },
+          "ETH": {
+            "amount": null,
+            "fairValue": null
+          },
+          "BTC": {
+            "amount": null,
+            "fairValue": null
+          }
+        }
+      }
+    }
+  }
 }
-
 ```
 
 ## `/cash-flow`
@@ -170,24 +168,24 @@ List:
 - 002 - `GET /app/suggestions?search_input=${searchInput}`
 - 003 - `GET /app/search?search_input=${searchInput}`
 - 004 - `GET /app/chains`
-- 005 - `GET /app/chains/:chainId`
-- 006 - `GET /app/chains/:chainId/blocks?start_date=${startTimestamp}&end_date=${endTimestamp}`
-- 007 - `GET /app/chains/:chainId/blocks/:blockId`
-- 008 - `GET /app/chains/:chainId/blocks/:blockId/transactions`
-- 009 - `GET /app/chains/:chainId/transactions`
-- 010 - `GET /app/chains/:chainId/transactions/:transactionId`
-- 011 - `GET /app/chains/:chainId/addresses/:addressId`
-- 012 - `GET /app/chains/:chainId/addresses/:addressId/reviews`
-- 013 - `GET /app/chains/:chainId/addresses/:addressId/red-flags`
-- 014 - `GET /app/chains/:chainId/addresses/:addressId/interactions?type=address`
-- 015 - `GET /app/chains/:chainId/contracts/:contractId`
-- 016 - `GET /app/chains/:chainId/evidence/:evidenceId`
+- 005 - `GET /app/chains/:chain_id`
+- 006 - `GET /app/chains/:chain_id/blocks?start_date=${startTimestamp}&end_date=${endTimestamp}`
+- 007 - `GET /app/chains/:chain_id/blocks/:block_id`
+- 008 - `GET /app/chains/:chain_id/blocks/:block_id/transactions`
+- 009 - `GET /app/chains/:chain_id/transactions`
+- 010 - `GET /app/chains/:chain_id/transactions/:transaction_id`
+- 011 - `GET /app/chains/:chain_id/addresses/:address_id`
+- 012 - `GET /app/chains/:chain_id/addresses/:address_id/reviews`
+- 013 - `GET /app/chains/:chain_id/addresses/:address_id/red_flags`
+- 014 - `GET /app/chains/:chain_id/addresses/:address_id/interactions?type=address`
+- 015 - `GET /app/chains/:chain_id/contracts/:contract_id`
+- 016 - `GET /app/chains/:chain_id/evidence/:evidence_id`
 - 017 - `GET /app/currencies`
-- 018 - `GET /app/currencies/:currencyId`
-- 019 - `GET /app/currencies/:currencyId/red-flags`
+- 018 - `GET /app/currencies/:currency_id`
+- 019 - `GET /app/currencies/:currency_id/red_flags`
 - 020 - `GET /app/blacklist`
-- 021 - `GET /app/red-flags`
-- 022 - `GET /app/red-flags/:redFlagId`
+- 021 - `GET /app/red_flags`
+- 022 - `GET /app/red_flags/:redFlag_id`
 
 ### 001 - Homepage Data
 
@@ -359,7 +357,7 @@ Response Example:
 
 ### 005 - Get all data from a chain
 
-HTTP Request: `GET /app/chains/:chainId`
+HTTP Request: `GET /app/chains/:chain_id`
 
 Parameters: none
 
@@ -422,7 +420,7 @@ Response Example:
 
 ### 006 - Select period for blocks
 
-HTTP Request: `GET /app/chains/:chainId/blocks?start_date=${startTimestamp}&end_date=${endTimestamp}`
+HTTP Request: `GET /app/chains/:chain_id/blocks?start_date=${startTimestamp}&end_date=${endTimestamp}`
 
 Parameters: `start_date` and `end_date` - required\* (根據時間區段回傳資料)
 
@@ -486,7 +484,7 @@ Response Example:
 
 ### 007 - Get a block data from a chain
 
-HTTP Request: `GET /app/chains/:chainId/blocks/:blockId`
+HTTP Request: `GET /app/chains/:chain_id/blocks/:block_id`
 
 Parameters: none
 
@@ -513,7 +511,7 @@ Response Example:
 
 ### 008 - Transaction List form a block
 
-HTTP Request: `GET /app/chains/:chainId/blocks/:blockId/transactions`
+HTTP Request: `GET /app/chains/:chain_id/blocks/:block_id/transactions`
 
 Parameters: none
 
@@ -564,10 +562,10 @@ Response Example:
 
 ### 009 - Select period for transactions / Transaction History from Addresses
 
-HTTP Request: `GET /app/chains/:chainId/transactions`
+HTTP Request: `GET /app/chains/:chain_id/transactions`
 
-1. `GET /app/chains/:chainId/transactions?start_date=${startTimestamp}&end_date=${endTimestamp}`
-2. `GET /app/chains/:chainId/transactions?address=${address1},${address2},...`
+1. `GET /app/chains/:chain_id/transactions?start_date=${startTimestamp}&end_date=${endTimestamp}`
+2. `GET /app/chains/:chain_id/transactions?address=${address1},${address2},...`
 
 Parameters:
 
@@ -634,7 +632,7 @@ Response Example:
 
 ### 010 - Get a transaction data from a chain
 
-HTTP Request: `GET /app/chains/:chainId/transactions/:transactionId`
+HTTP Request: `GET /app/chains/:chain_id/transactions/:transaction_id`
 
 Parameters: none
 
@@ -663,7 +661,7 @@ Response Example:
 
 ### 011 - Get an address data from a chain
 
-HTTP Request: `GET /app/chains/:chainId/addresses/:addressId`
+HTTP Request: `GET /app/chains/:chain_id/addresses/:address_id`
 
 Parameters: none
 
@@ -740,7 +738,7 @@ Response Example:
 
 ### 012 - Reviews of an address
 
-HTTP Request: `GET /app/chains/:chainId/addresses/:addressId/reviews`
+HTTP Request: `GET /app/chains/:chain_id/addresses/:address_id/reviews`
 
 Parameters: none
 
@@ -797,11 +795,11 @@ Response Example:
 
 ### 013 - Get red flags data from an Address
 
-HTTP Request: `GET /app/chains/:chainId/addresses/:addressId/red-flags`
+HTTP Request: `GET /app/chains/:chain_id/addresses/:address_id/red_flags`
 
 Parameters: none
 
-Request Example: `GET /app/chains/btc/addresses/115588/red-flags`
+Request Example: `GET /app/chains/btc/addresses/115588/red_flags`
 
 Response Example:
 
@@ -845,7 +843,7 @@ Response Example:
 
 ### 014 - Interactions from an address
 
-HTTP Request: `GET /app/chains/:chainId/addresses/:addressId/interactions?type=address`
+HTTP Request: `GET /app/chains/:chain_id/addresses/:address_id/interactions?type=address`
 
 Parameters: `type` - required\* (value: all(default) | address | contract)
 
@@ -891,7 +889,7 @@ Response Example:
 
 ### 015 - Get a contract data from a chain
 
-HTTP Request: `GET /app/chains/:chainId/contracts/:contractId`
+HTTP Request: `GET /app/chains/:chain_id/contracts/:contract_id`
 
 Parameters: none
 
@@ -929,7 +927,7 @@ Response Example:
 
 ### 016 - Get evidence data from a chain
 
-HTTP Request: `GET /app/chains/:chainId/evidence/:evidenceId`
+HTTP Request: `GET /app/chains/:chain_id/evidence/:evidence_id`
 
 Parameters: none
 
@@ -1014,7 +1012,7 @@ Response Example:
 
 ### 018 - Get data from a currency
 
-HTTP Request: `GET /app/currencies/:currencyId`
+HTTP Request: `GET /app/currencies/:currency_id`
 
 Parameters: none
 
@@ -1089,12 +1087,12 @@ Response Example:
 
 ### 019 - Get red flags data from a currency
 
-HTTP Request: `GET /app/currencies/:currencyId/red-flags`
+HTTP Request: `GET /app/currencies/:currency_id/red_flags`
 
 Parameters: none
 
 Request Example:
-`GET /app/currencies/btc/red-flags`
+`GET /app/currencies/btc/red_flags`
 
 Response Example:
 
@@ -1173,15 +1171,15 @@ Response Example:
 
 HTTP Request:
 
-- `GET /app/red-flags`
-- `GET /app/red-flags?currency=${currencyId}&chain=${chainId}&address=${addressId}`
+- `GET /app/red_flags`
+- `GET /app/red_flags?currency=${currencyId}&chain=${chainId}&address=${addressId}`
 
 Parameters: `currency` or `chain` or `address` or none - optional\*
 (Maybe one or both or all or nothing will be chosen)
 
 Request Example:
 
-- `GET /app/red-flags`
+- `GET /app/red_flags`
 
 Response Example:
 
@@ -1221,11 +1219,11 @@ Response Example:
 
 ### 022 - Get data from a red flag
 
-HTTP Request: `GET /app/red-flags/:redFlagId`
+HTTP Request: `GET /app/red_flags/:redFlag_id`
 
 Parameters: none
 
-Request Example: `GET /app/red-flags/1400520038`
+Request Example: `GET /app/red_flags/1400520038`
 
 Response Example:
 
