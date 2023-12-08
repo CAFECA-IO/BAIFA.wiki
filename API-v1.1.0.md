@@ -185,7 +185,7 @@ List:
 - 019 - `GET /app/currencies/:currency_id/red_flags`
 - 020 - `GET /app/blacklist`
 - 021 - `GET /app/red_flags`
-- 022 - `GET /app/red_flags/:redFlag_id`
+- 022 - `GET /app/red_flags/:red_flag_id`
 
 ### 001 - Homepage Data
 
@@ -1219,7 +1219,7 @@ Response Example:
 
 ### 022 - Get data from a red flag
 
-HTTP Request: `GET /app/red_flags/:redFlag_id`
+HTTP Request: `GET /app/red_flags/:red_flag_id`
 
 Parameters: none
 
