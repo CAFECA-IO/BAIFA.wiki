@@ -3,6 +3,154 @@ BASE URI: `/api/v1`
 
 # Accounting Report
 
+{
+    "totalAssetsFairValue": null,
+    "totalLiabilitiesAndEquityFairValue": null,
+    "assets": {
+        "totalAmountFairValue": null,
+        "details": {
+            "cryptocurrency": {
+                "totalAmountFairValue": null,
+                "breakdown": {
+                    "USDT": {
+                        "amount": null,
+                        "fairValue": null
+                    },
+                    "ETH": {
+                        "amount": null,
+                        "fairValue": null
+                    },
+                    "BTC": {
+                        "amount": null,
+                        "fairValue": null
+                    }
+                }
+            },
+            "cashAndCashEquivalent": {
+                "totalAmountFairValue": null,
+                "breakdown": {
+                    "USD": {
+                        "amount": null,
+                        "fairValue": null
+                    }
+                }
+            },
+            "accountsReceivable": {
+                "totalAmountFairValue": null,
+                "breakdown": {
+                    "USDT": {
+                        "amount": null,
+                        "fairValue": null
+                    },
+                    "BTC": {
+                        "amount": null,
+                        "fairValue": null
+                    },
+                    "ETH": {
+                        "amount": null,
+                        "fairValue": null
+                    }
+                }
+            }
+        }
+    },
+    "liabilities": {
+        "totalAmountFairValue": null,
+        "details": {
+            "userDeposit": {
+                "totalAmountFairValue": null,
+                "breakdown": {
+                    "USDT": {
+                        "amount": null,
+                        "fairValue": null
+                    },
+                    "USD": {
+                        "amount": null,
+                        "fairValue": null
+                    },
+                    "ETH": {
+                        "amount": null,
+                        "fairValue": null
+                    },
+                    "BTC": {
+                        "amount": null,
+                        "fairValue": null
+                    }
+                }
+            },
+            "accountsPayable": {
+                "totalAmountFairValue": null,
+                "breakdown": {
+                    "USDT": {
+                        "amount": null,
+                        "fairValue": null
+                    },
+                    "USD": {
+                        "amount": null,
+                        "fairValue": null
+                    },
+                    "BTC": {
+                        "amount": null,
+                        "fairValue": null
+                    },
+                    "ETH": {
+                        "amount": null,
+                        "fairValue": null
+                    }
+                }
+            }
+        }
+    },
+    "equity": {
+        "totalAmountFairValue": null,
+        "details": {
+            "retainedEarning": {
+                "totalAmountFairValue": null,
+                "breakdown": {
+                    "USDT": {
+                        "amount": null,
+                        "fairValue": null
+                    },
+                    "ETH": {
+                        "amount": null,
+                        "fairValue": null
+                    },
+                    "BTC": {
+                        "amount": null,
+                        "fairValue": null
+                    },
+                    "USD": {
+                        "amount": null,
+                        "fairValue": null
+                    }
+                }
+            },
+            "otherCapitalReserve": {
+                "fairValue": null,
+                "breakdown": {
+                    "USD": {
+                        "amount": null,
+                        "fairValue": null
+                    },
+                    "USDT": {
+                        "amount": null,
+                        "fairValue": null
+                    },
+                    "ETH": {
+                        "amount": null,
+                        "fairValue": null
+                    },
+                    "BTC": {
+                        "amount": null,
+                        "fairValue": null
+                    }
+                }
+            }
+        }
+    }
+}
+
+
 ## `/balance_sheet`
 
 ## `/cash-flow`
