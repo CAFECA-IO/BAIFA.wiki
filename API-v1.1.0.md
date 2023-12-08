@@ -3,6 +3,8 @@ BASE URI: `/api/v1`
 
 # Accounting Report
 
+## `/balance_sheet`
+
 {
     "totalAssetsFairValue": null,
     "totalLiabilitiesAndEquityFairValue": null,
@@ -149,9 +151,6 @@ BASE URI: `/api/v1`
         }
     }
 }
-
-
-## `/balance_sheet`
 
 ## `/cash-flow`
 
