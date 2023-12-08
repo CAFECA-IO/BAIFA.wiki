@@ -360,7 +360,7 @@ Response Example:
 }
 ```
 
-### (NEW) 008 - Transaction List form a block
+### 008 - Transaction List form a block
 
 HTTP Request: `GET /app/chains/:chainId/blocks/:blockId/transactions`
 
