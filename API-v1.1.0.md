@@ -159,11 +159,7 @@ BASE URI: `/api/v1`
 ## `/comprehensive-income`
 
 # Blockchain Explorer
-
-## `/app`
-
 List:
-
 - 001 - `GET /app`
 - 002 - `GET /app/suggestions?search_input=${searchInput}`
 - 003 - `GET /app/search?search_input=${searchInput}`
@@ -187,7 +183,7 @@ List:
 - 021 - `GET /app/red_flags`
 - 022 - `GET /app/red_flags/:red_flag_id`
 
-### 001 - Homepage Data
+## 001 - Homepage Data
 
 HTTP Request: `GET /app`
 
@@ -205,7 +201,7 @@ Response Example:
 }
 ```
 
-### 002 - Search suggestions (關鍵字提示)
+## 002 - Search suggestions (關鍵字提示)
 
 HTTP Request: `GET /app/suggestions?search_input=${searchInput}`
 
@@ -221,7 +217,7 @@ Response Example:
 }
 ```
 
-### 003 - Search Result
+## 003 - Search Result
 
 HTTP Request: `GET /app/search?search_input=${searchInput}`
 
@@ -304,7 +300,7 @@ Response Example:
 ]
 ```
 
-### 004 - Get data from chains
+## 004 - Get data from chains
 
 HTTP Request: `GET /app/chains`
 
@@ -355,7 +351,7 @@ Response Example:
 ]
 ```
 
-### 005 - Get all data from a chain
+## 005 - Get all data from a chain
 
 HTTP Request: `GET /app/chains/:chain_id`
 
@@ -418,7 +414,7 @@ Response Example:
 }
 ```
 
-### 006 - Select period for blocks
+## 006 - Select period for blocks
 
 HTTP Request: `GET /app/chains/:chain_id/blocks?start_date=${startTimestamp}&end_date=${endTimestamp}`
 
@@ -482,7 +478,7 @@ Response Example:
 }
 ```
 
-### 007 - Get a block data from a chain
+## 007 - Get a block data from a chain
 
 HTTP Request: `GET /app/chains/:chain_id/blocks/:block_id`
 
@@ -509,7 +505,7 @@ Response Example:
 }
 ```
 
-### 008 - Transaction List form a block
+## 008 - Transaction List form a block
 
 HTTP Request: `GET /app/chains/:chain_id/blocks/:block_id/transactions`
 
@@ -560,7 +556,7 @@ Response Example:
 ]
 ```
 
-### 009 - Select period for transactions / Transaction History from Addresses
+## 009 - Select period for transactions / Transaction History from Addresses
 
 HTTP Request: `GET /app/chains/:chain_id/transactions`
 
@@ -630,7 +626,7 @@ Response Example:
 }
 ```
 
-### 010 - Get a transaction data from a chain
+## 010 - Get a transaction data from a chain
 
 HTTP Request: `GET /app/chains/:chain_id/transactions/:transaction_id`
 
@@ -659,7 +655,7 @@ Response Example:
 }
 ```
 
-### 011 - Get an address data from a chain
+## 011 - Get an address data from a chain
 
 HTTP Request: `GET /app/chains/:chain_id/addresses/:address_id`
 
@@ -736,7 +732,7 @@ Response Example:
 }
 ```
 
-### 012 - Reviews of an address
+## 012 - Reviews of an address
 
 HTTP Request: `GET /app/chains/:chain_id/addresses/:address_id/reviews`
 
@@ -793,7 +789,7 @@ Response Example:
 }
 ```
 
-### 013 - Get red flags data from an Address
+## 013 - Get red flags data from an Address
 
 HTTP Request: `GET /app/chains/:chain_id/addresses/:address_id/red_flags`
 
@@ -841,7 +837,7 @@ Response Example:
 ]
 ```
 
-### 014 - Interactions from an address
+## 014 - Interactions from an address
 
 HTTP Request: `GET /app/chains/:chain_id/addresses/:address_id/interactions?type=address`
 
@@ -887,7 +883,7 @@ Response Example:
 ]
 ```
 
-### 015 - Get a contract data from a chain
+## 015 - Get a contract data from a chain
 
 HTTP Request: `GET /app/chains/:chain_id/contracts/:contract_id`
 
@@ -925,7 +921,7 @@ Response Example:
 }
 ```
 
-### 016 - Get evidence data from a chain
+## 016 - Get evidence data from a chain
 
 HTTP Request: `GET /app/chains/:chain_id/evidence/:evidence_id`
 
@@ -964,7 +960,7 @@ Response Example:
 }
 ```
 
-### 017 - Get data from currencies
+## 017 - Get data from currencies
 
 HTTP Request: `GET /app/currencies`
 
@@ -1010,7 +1006,7 @@ Response Example:
 ]
 ```
 
-### 018 - Get data from a currency
+## 018 - Get data from a currency
 
 HTTP Request: `GET /app/currencies/:currency_id`
 
@@ -1085,7 +1081,7 @@ Response Example:
 }
 ```
 
-### 019 - Get red flags data from a currency
+## 019 - Get red flags data from a currency
 
 HTTP Request: `GET /app/currencies/:currency_id/red_flags`
 
@@ -1130,7 +1126,7 @@ Response Example:
 ]
 ```
 
-### 020 - Get data from blacklist
+## 020 - Get data from blacklist
 
 HTTP Request: `GET /app/blacklist`
 
@@ -1167,7 +1163,7 @@ Response Example:
 ]
 ```
 
-### 021 - Get all red flags data / Get red flags data from a currency, chain, or address
+## 021 - Get all red flags data / Get red flags data from a currency, chain, or address
 
 HTTP Request:
 
@@ -1217,7 +1213,7 @@ Response Example:
 ]
 ```
 
-### 022 - Get data from a red flag
+## 022 - Get data from a red flag
 
 HTTP Request: `GET /app/red_flags/:red_flag_id`
 
