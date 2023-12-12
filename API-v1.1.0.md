@@ -5,7 +5,12 @@ BASE URI: `/api/v1`
 
 ## `/balance_sheet`
 
+```
+HTTP REQUEST : GET http://localhost:3000/api/report
+```
+
 ```json
+HTTP RESPONSE:
 {
   "totalAssetsFairValue": null,
   "totalLiabilitiesAndEquityFairValue": null,
