@@ -160,6 +160,266 @@ HTTP EXAMPLE : GET firstProject/TBDJH4gK8Lp0Z/balanceSheet/
 
 ## `/comprehensive-income`
 
+```json
+
+{
+  "id": "first_report",
+  "reportStartTime": "0.000000001702359779",
+  "reportEndTime": "0.000000001702359781",
+  "netProfit": "11.11",
+  "income": {
+    "weightedAverageCost": "0.0",
+    "details": {
+      "depositFee": {
+        "weightedAverageCost": "11.11",
+        "breakdown": {
+          "USDT": {
+            "amount": "11.0",
+            "weightedAverageCost": "11.11"
+          },
+          "ETH": {
+            "amount": "0.0",
+            "weightedAverageCost": "0.0"
+          },
+          "BTC": {
+            "amount": "0.0",
+            "weightedAverageCost": "0.0"
+          },
+          "USD": {
+            "amount": "0.0",
+            "weightedAverageCost": "0.0"
+          }
+        }
+      },
+      "withdrawalFee": {
+        "weightedAverageCost": "0.0",
+        "breakdown": {
+          "USDT": {
+            "amount": "0.0",
+            "weightedAverageCost": "0.0"
+          },
+          "ETH": {
+            "amount": "0.0",
+            "weightedAverageCost": "0.0"
+          },
+          "BTC": {
+            "amount": "0.0",
+            "weightedAverageCost": "0.0"
+          },
+          "USD": {
+            "amount": "0.0",
+            "weightedAverageCost": "0.0"
+          }
+        }
+      },
+      "tradingFee": {
+        "weightedAverageCost": "0.0",
+        "breakdown": {
+          "ETH": {
+            "amount": "0.0",
+            "weightedAverageCost": "0.0"
+          },
+          "BTC": {
+            "amount": "0.0",
+            "weightedAverageCost": "0.0"
+          },
+          "USDT": {
+            "amount": "0.0",
+            "weightedAverageCost": "0.0"
+          },
+          "USD": {
+            "amount": "0.0",
+            "weightedAverageCost": "0.0"
+          }
+        }
+      }
+    },
+    "spreadFee": {
+      "weightedAverageCost": "0.0",
+      "breakdown": {
+        "ETH": {
+          "amount": "0.0",
+          "weightedAverageCost": "0.0"
+        },
+        "BTC": {
+          "amount": "0.0",
+          "weightedAverageCost": "0.0"
+        },
+        "USDT": {
+          "amount": "0.0",
+          "weightedAverageCost": "0.0"
+        },
+        "USD": {
+          "amount": "0.0",
+          "weightedAverageCost": "0.0"
+        }
+      }
+    },
+    "liquidationFee": {
+      "weightedAverageCost": "0.0",
+      "breakdown": {
+        "ETH": {
+          "amount": "0.0",
+          "weightedAverageCost": "0.0"
+        },
+        "BTC": {
+          "amount": "0.0",
+          "weightedAverageCost": "0.0"
+        },
+        "USDT": {
+          "amount": "0.0",
+          "weightedAverageCost": "0.0"
+        },
+        "USD": {
+          "amount": "0.0",
+          "weightedAverageCost": "0.0"
+        }
+      }
+    },
+    "guaranteedStopLossFee": {
+      "weightedAverageCost": "0.0",
+      "breakdown": {
+        "ETH": {
+          "amount": "0.0",
+          "weightedAverageCost": "0.0"
+        },
+        "BTC": {
+          "amount": "0.0",
+          "weightedAverageCost": "0.0"
+        },
+        "USDT": {
+          "amount": "0.0",
+          "weightedAverageCost": "0.0"
+        },
+        "USD": {
+          "amount": "0.0",
+          "weightedAverageCost": "0.0"
+        }
+      }
+    }
+  },
+  "costs": {
+    "weightedAverageCost": "0.0",
+    "details": {
+      "technicalProviderFee": {
+        "weightedAverageCost": "0.0",
+        "breakdown": {
+          "ETH": {
+            "amount": "0.0",
+            "weightedAverageCost": "0.0"
+          },
+          "BTC": {
+            "amount": "0.0",
+            "weightedAverageCost": "0.0"
+          },
+          "USDT": {
+            "amount": "0.0",
+            "weightedAverageCost": "0.0"
+          },
+          "USD": {
+            "amount": "0.0",
+            "weightedAverageCost": "0.0"
+          }
+        }
+      },
+      "marketDataProviderFee": {
+        "weightedAverageCost": "0.0"
+      },
+      "newCoinListingCost": {
+        "weightedAverageCost": "0.0"
+      }
+    }
+  },
+  "operatingExpenses": {
+    "weightedAverageCost": "0.0",
+    "details": {
+      "salaries": "0.0",
+      "rent": "0.0",
+      "marketing": "0.0",
+      "rebateExpenses": {
+        "weightedAverageCost": "0.0",
+        "breakdown": {
+          "ETH": {
+            "amount": "0.0",
+            "weightedAverageCost": "0.0"
+          },
+          "BTC": {
+            "amount": "0.0",
+            "weightedAverageCost": "0.0"
+          },
+          "USDT": {
+            "amount": "0.0",
+            "weightedAverageCost": "0.0"
+          },
+          "USD": {
+            "amount": "0.0",
+            "weightedAverageCost": "0.0"
+          }
+        }
+      }
+    }
+  },
+  "financialCosts": {
+    "weightedAverageCost": "0.0",
+    "details": {
+      "interestExpense": "0.0",
+      "cryptocurrencyForexLosses": {
+        "weightedAverageCost": "0.0",
+        "breakdown": {
+          "ETH": {
+            "amount": "0.0",
+            "weightedAverageCost": "0.0"
+          },
+          "BTC": {
+            "amount": "0.0",
+            "weightedAverageCost": "0.0"
+          },
+          "USDT": {
+            "amount": "0.0",
+            "weightedAverageCost": "0.0"
+          },
+          "USD": {
+            "amount": "0.0",
+            "weightedAverageCost": "0.0"
+          }
+        }
+      },
+      "fiatToCryptocurrencyConversionLosses": "0.0",
+      "cryptocurrencyToFiatConversionLosses": "0.0",
+      "fiatToFiatConversionLosses": "0.0"
+    }
+  },
+  "otherGainLosses": {
+    "weightedAverageCost": "0.0",
+    "details": {
+      "investmentGains": "0.0",
+      "forexGains": "0.0",
+      "cryptocurrencyGains": {
+        "weightedAverageCost": "0.0",
+        "breakdown": {
+          "USDT": {
+            "amount": "0.0",
+            "weightedAverageCost": "0.0"
+          },
+          "ETH": {
+            "amount": "0.0",
+            "weightedAverageCost": "0.0"
+          },
+          "BTC": {
+            "amount": "0.0",
+            "weightedAverageCost": "0.0"
+          },
+          "USD": {
+            "amount": "0.0",
+            "weightedAverageCost": "0.0"
+          }
+        }
+      }
+    }
+  }
+}
+```
+
 # Blockchain Explorer
 List:
 - 001 - `GET /app`
