@@ -3,11 +3,12 @@ BASE URI: `/api/v1`
 
 # Accounting Report
 
-## `/balance_sheet`
+```
+HTTP REQUEST : GET http://localhost:3000/api/{reportType}
+HTTP EXAMPLE : GET http://localhost:3000/api/balanceSheetReport
+```
 
-```
-HTTP REQUEST : GET http://localhost:3000/api/report
-```
+## `/balance_sheet`
 
 ```json
 HTTP RESPONSE:
