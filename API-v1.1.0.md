@@ -13,8 +13,8 @@ HTTP EXAMPLE : GET firstProject/TBDJH4gK8Lp0Z/balanceSheet/
 ```json
 {
   "id": "first_report",
-  "reportStartTime": "0.000000001702353707",
-  "reportEndTime": "0.000000017023537081",
+  "reportStartTime": "1702357811.0",
+  "reportEndTime": "17023578121.0",
   "totalAssetsFairValue": "9900.99",
   "totalLiabilitiesAndEquityFairValue": "9900.99",
   "assets": {
