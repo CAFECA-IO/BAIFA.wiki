@@ -4,8 +4,8 @@ BASE URI: `/api/v1`
 # Accounting Report
 
 ```
-HTTP REQUEST : GET http://localhost:3000/api/{reportType}
-HTTP EXAMPLE : GET http://localhost:3000/api/balanceSheetReport
+HTTP REQUEST : GET { projectName }/{ projectParams }/{ reportType }/
+HTTP EXAMPLE : GET firstProject/TBDJH4gK8Lp0Z/balanceSheet/
 ```
 
 ## `/balance_sheet`
