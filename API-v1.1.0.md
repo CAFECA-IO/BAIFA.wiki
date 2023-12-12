@@ -13,145 +13,231 @@ HTTP EXAMPLE : GET http://localhost:3000/api/balanceSheetReport
 ```json
 HTTP RESPONSE:
 {
-  "totalAssetsFairValue": null,
-  "totalLiabilitiesAndEquityFairValue": null,
-  "assets": {
-    "totalAmountFairValue": null,
-    "details": {
-      "cryptocurrency": {
-        "totalAmountFairValue": null,
-        "breakdown": {
-          "USDT": {
-            "amount": null,
-            "fairValue": null
-          },
-          "ETH": {
-            "amount": null,
-            "fairValue": null
-          },
-          "BTC": {
-            "amount": null,
-            "fairValue": null
+  "success": true,
+  "code": "00000000",
+  "reason": "ERROR_MESSAGE.SUCCESS",
+  "data": {
+    "id": "first_report",
+    "date": 1702347840009,
+    "totalAssetsFairValue": "9900.99",
+    "totalLiabilitiesAndEquityFairValue": "9900.99",
+    "assets": {
+      "totalAmountFairValue": "9900.99",
+      "details": {
+        "accountsReceivable": {
+          "totalAmountFairValue": "0.0",
+          "breakdown": {
+            "ETH": {
+              "currencyType": "CRYPTOCURRENCY",
+              "name": "ETH"
+            },
+            "BTC": {
+              "currencyType": "CRYPTOCURRENCY",
+              "name": "BTC"
+            },
+            "USDT": {
+              "currencyType": "CRYPTOCURRENCY",
+              "name": "USDT",
+              "amount": "0.0",
+              "fairValue": "0.0"
+            },
+            "USD": {
+              "currencyType": "FIAT",
+              "name": "USD",
+              "amount": 0,
+              "fairValue": 0
+            }
           }
-        }
-      },
-      "cashAndCashEquivalent": {
-        "totalAmountFairValue": null,
-        "breakdown": {
-          "USD": {
-            "amount": null,
-            "fairValue": null
+        },
+        "cryptocurrency": {
+          "totalAmountFairValue": "9900.99",
+          "breakdown": {
+            "ETH": {
+              "currencyType": "CRYPTOCURRENCY",
+              "name": "ETH",
+              "amount": "0.0",
+              "fairValue": "0.0"
+            },
+            "BTC": {
+              "currencyType": "CRYPTOCURRENCY",
+              "name": "BTC",
+              "amount": "0.0",
+              "fairValue": "0.0"
+            },
+            "USDT": {
+              "currencyType": "CRYPTOCURRENCY",
+              "name": "USDT",
+              "amount": "10001.0",
+              "fairValue": "9900.99"
+            }
           }
-        }
-      },
-      "accountsReceivable": {
-        "totalAmountFairValue": null,
-        "breakdown": {
-          "USDT": {
-            "amount": null,
-            "fairValue": null
-          },
-          "BTC": {
-            "amount": null,
-            "fairValue": null
-          },
-          "ETH": {
-            "amount": null,
-            "fairValue": null
-          }
-        }
-      }
-    }
-  },
-  "liabilities": {
-    "totalAmountFairValue": null,
-    "details": {
-      "userDeposit": {
-        "totalAmountFairValue": null,
-        "breakdown": {
-          "USDT": {
-            "amount": null,
-            "fairValue": null
-          },
-          "USD": {
-            "amount": null,
-            "fairValue": null
-          },
-          "ETH": {
-            "amount": null,
-            "fairValue": null
-          },
-          "BTC": {
-            "amount": null,
-            "fairValue": null
-          }
-        }
-      },
-      "accountsPayable": {
-        "totalAmountFairValue": null,
-        "breakdown": {
-          "USDT": {
-            "amount": null,
-            "fairValue": null
-          },
-          "USD": {
-            "amount": null,
-            "fairValue": null
-          },
-          "BTC": {
-            "amount": null,
-            "fairValue": null
-          },
-          "ETH": {
-            "amount": null,
-            "fairValue": null
+        },
+        "cashAndCashEquivalent": {
+          "totalAmountFairValue": "0.0",
+          "breakdown": {
+            "USD": {
+              "currencyType": "FIAT",
+              "name": "USD",
+              "amount": "0.0",
+              "fairValue": "0.0"
+            },
+            "ETH": {
+              "currencyType": "CRYPTOCURRENCY",
+              "name": "ETH",
+              "amount": "0",
+              "fairValue": "0"
+            },
+            "BTC": {
+              "currencyType": "CRYPTOCURRENCY",
+              "name": "BTC",
+              "amount": "0",
+              "fairValue": "0"
+            },
+            "USDT": {
+              "currencyType": "CRYPTOCURRENCY",
+              "name": "USDT",
+              "amount": "0",
+              "fairValue": "0"
+            }
           }
         }
       }
-    }
-  },
-  "equity": {
-    "totalAmountFairValue": null,
-    "details": {
-      "retainedEarning": {
-        "totalAmountFairValue": null,
-        "breakdown": {
-          "USDT": {
-            "amount": null,
-            "fairValue": null
-          },
-          "ETH": {
-            "amount": null,
-            "fairValue": null
-          },
-          "BTC": {
-            "amount": null,
-            "fairValue": null
-          },
-          "USD": {
-            "amount": null,
-            "fairValue": null
+    },
+    "nonAssets": {
+      "totalAmountFairValue": 0,
+      "details": {
+        "accountsReceivable": {
+          "totalAmountFairValue": "0",
+          "breakdown": {}
+        },
+        "cashAndCashEquivalent": {
+          "totalAmountFairValue": "0",
+          "breakdown": {}
+        }
+      }
+    },
+    "liabilities": {
+      "totalAmountFairValue": "9890.1",
+      "details": {
+        "accountsPayable": {
+          "totalAmountFairValue": {},
+          "breakdown": {
+            "ETH": {
+              "currencyType": "CRYPTOCURRENCY",
+              "name": "ETH",
+              "amount": {},
+              "fairValue": {}
+            },
+            "BTC": {
+              "currencyType": "CRYPTOCURRENCY",
+              "name": "BTC",
+              "amount": {},
+              "fairValue": {}
+            },
+            "USDT": {
+              "currencyType": "CRYPTOCURRENCY",
+              "name": "USDT",
+              "amount": {},
+              "fairValue": {}
+            },
+            "USD": {
+              "currencyType": "FIAT",
+              "name": "USD",
+              "amount": {},
+              "fairValue": {}
+            }
+          }
+        },
+        "userDeposit": {
+          "totalAmountFairValue": "9890.1",
+          "breakdown": {
+            "ETH": {
+              "currencyType": "CRYPTOCURRENCY",
+              "name": "ETH",
+              "amount": "0.0",
+              "fairValue": "0.0"
+            },
+            "BTC": {
+              "currencyType": "CRYPTOCURRENCY",
+              "name": "BTC",
+              "amount": "0.0",
+              "fairValue": "0.0"
+            },
+            "USDT": {
+              "currencyType": "CRYPTOCURRENCY",
+              "name": "USDT",
+              "amount": "9990.0",
+              "fairValue": "9890.1"
+            },
+            "USD": {
+              "currencyType": "FIAT",
+              "name": "USD",
+              "amount": "0.0",
+              "fairValue": "0.0"
+            }
           }
         }
-      },
-      "otherCapitalReserve": {
-        "fairValue": null,
-        "breakdown": {
-          "USD": {
-            "amount": null,
-            "fairValue": null
-          },
-          "USDT": {
-            "amount": null,
-            "fairValue": null
-          },
-          "ETH": {
-            "amount": null,
-            "fairValue": null
-          },
-          "BTC": {
-            "amount": null,
-            "fairValue": null
+      }
+    },
+    "equity": {
+      "totalAmountFairValue": "10.89",
+      "details": {
+        "retainedEarnings": {
+          "totalAmountFairValue": "10.89",
+          "breakdown": {
+            "ETH": {
+              "currencyType": "CRYPTOCURRENCY",
+              "name": "ETH",
+              "amount": "0.0",
+              "fairValue": "0.0"
+            },
+            "BTC": {
+              "currencyType": "CRYPTOCURRENCY",
+              "name": "BTC",
+              "amount": "0.0",
+              "fairValue": "0.0"
+            },
+            "USDT": {
+              "currencyType": "CRYPTOCURRENCY",
+              "name": "USDT",
+              "amount": "11.0",
+              "fairValue": "10.89"
+            },
+            "USD": {
+              "currencyType": "FIAT",
+              "name": "USD",
+              "amount": "0.0",
+              "fairValue": "0.0"
+            }
+          }
+        },
+        "capital": {
+          "totalAmountFairValue": "0",
+          "breakdown": {
+            "USD": {
+              "currencyType": "FIAT",
+              "name": "USD",
+              "amount": "0",
+              "fairValue": "0"
+            },
+            "ETH": {
+              "currencyType": "CRYPTOCURRENCY",
+              "name": "ETH",
+              "amount": "0",
+              "fairValue": "0"
+            },
+            "BTC": {
+              "currencyType": "CRYPTOCURRENCY",
+              "name": "BTC",
+              "amount": "0",
+              "fairValue": "0"
+            },
+            "USDT": {
+              "currencyType": "CRYPTOCURRENCY",
+              "name": "USDT",
+              "amount": "0",
+              "fairValue": "0"
+            }
           }
         }
       }
