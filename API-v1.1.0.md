@@ -3,12 +3,20 @@ BASE URI: `/api/v1`
 
 # Accounting Report
 
+List:
+- 001 - `GET /api/v1/balanceSheet`
+- 002 - `GET /api/v1/cashFlow`
+- 003 - `GET /app/v1/comprehensiveIncome`
+
+
+
+
+## `/balance_sheet`
+
 ```
 HTTP REQUEST : GET { projectName }/{ projectParams }/{ reportType }/
 HTTP EXAMPLE : GET firstProject/TBDJH4gK8Lp0Z/balanceSheet/
 ```
-
-## `/balance_sheet`
 
 ```json
 {
@@ -157,6 +165,11 @@ HTTP EXAMPLE : GET firstProject/TBDJH4gK8Lp0Z/balanceSheet/
 ```
 
 ## `/cash-flow`
+
+```
+HTTP REQUEST : GET { projectName }/{ projectParams }/{ reportType }/
+HTTP EXAMPLE : GET firstProject/TBDJH4gK8Lp0Z/balanceSheet/
+```
 
 ```json
 {
@@ -403,7 +416,10 @@ HTTP EXAMPLE : GET firstProject/TBDJH4gK8Lp0Z/balanceSheet/
 }
 ```
 ## `/comprehensive-income`
-
+```
+HTTP REQUEST : GET { projectName }/{ projectParams }/{ reportType }/
+HTTP EXAMPLE : GET firstProject/TBDJH4gK8Lp0Z/balanceSheet/
+```
 ```json
 
 {
