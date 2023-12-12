@@ -160,6 +160,9 @@ HTTP EXAMPLE : GET firstProject/TBDJH4gK8Lp0Z/balanceSheet/
 
 ```json
 {
+  "id": "first_report",
+  "reportStartTime": "0.000000001702359779",
+  "reportEndTime": "0.000000001702359781",
   "supplementalScheduleOfNonCashOperatingActivities": {
     "weightedAverageCost": "10101.01",
     "details": {
