@@ -164,8 +164,8 @@ HTTP EXAMPLE : GET firstProject/TBDJH4gK8Lp0Z/balanceSheet/
 
 {
   "id": "first_report",
-  "reportStartTime": "0.000000001702359779",
-  "reportEndTime": "0.000000001702359781",
+  "reportStartTime": "1702359779",
+  "reportEndTime": "1702359781",
   "netProfit": "11.11",
   "income": {
     "weightedAverageCost": "0.0",
