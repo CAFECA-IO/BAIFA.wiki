@@ -158,6 +158,247 @@ HTTP EXAMPLE : GET firstProject/TBDJH4gK8Lp0Z/balanceSheet/
 
 ## `/cash-flow`
 
+```json
+{
+  "supplementalScheduleOfNonCashOperatingActivities": {
+    "weightedAverageCost": "10101.01",
+    "details": {
+      "cryptocurrenciesPaidToCustomersForPerpetualContractProfits": {
+        "weightedAverageCost": 0
+      },
+      "cryptocurrenciesDepositedByCustomers": {
+        "weightedAverageCost": "10089.9",
+        "breakdown": {
+          "USDT": {
+            "amount": "9990.0",
+            "weightedAverageCost": "10089.9"
+          },
+          "ETH": {
+            "amount": "0.0",
+            "weightedAverageCost": "0.0"
+          },
+          "BTC": {
+            "amount": "0.0",
+            "weightedAverageCost": "0.0"
+          }
+        }
+      },
+      "cryptocurrenciesWithdrawnByCustomers": {
+        "weightedAverageCost": "0.0",
+        "breakdown": {
+          "USDT": {
+            "amount": "0.0",
+            "weightedAverageCost": "0.0"
+          },
+          "ETH": {
+            "amount": "0.0",
+            "weightedAverageCost": "0.0"
+          },
+          "BTC": {
+            "amount": "0.0",
+            "weightedAverageCost": "0.0"
+          }
+        }
+      },
+      "cryptocurrenciesPaidToSuppliersForExpenses": {
+        "weightedAverageCost": "0.0",
+        "breakdown": {
+          "ETH": {
+            "amount": "0.0",
+            "weightedAverageCost": "0.0"
+          },
+          "USDT": {
+            "amount": "0.0",
+            "weightedAverageCost": "0.0"
+          },
+          "BTC": {
+            "amount": "0.0",
+            "weightedAverageCost": "0.0"
+          }
+        }
+      },
+      "cryptocurrencyInflows": {
+        "weightedAverageCost": "0.0",
+        "breakdown": {
+          "ETH": {
+            "amount": "0.0",
+            "weightedAverageCost": "0.0"
+          },
+          "BTC": {
+            "amount": "0.0",
+            "weightedAverageCost": "0.0"
+          },
+          "USDT": {
+            "amount": "0.0",
+            "weightedAverageCost": "0.0"
+          }
+        }
+      },
+      "cryptocurrencyOutflows": {
+        "weightedAverageCost": "0.0",
+        "breakdown": {
+          "ETH": {
+            "amount": "0.0",
+            "weightedAverageCost": "0.0"
+          },
+          "BTC": {
+            "amount": "0.0",
+            "weightedAverageCost": "0.0"
+          },
+          "USDT": {
+            "amount": "0.0",
+            "weightedAverageCost": "0.0"
+          }
+        }
+      },
+      "purchaseOfCryptocurrenciesWithNonCashConsideration": {
+        "weightedAverageCost": "0.0",
+        "breakdown": {
+          "ETH": {
+            "amount": "0.0",
+            "weightedAverageCost": "0.0"
+          },
+          "BTC": {
+            "amount": "0.0",
+            "weightedAverageCost": "0.0"
+          },
+          "USDT": {
+            "amount": "0.0",
+            "weightedAverageCost": "0.0"
+          }
+        }
+      },
+      "disposalOfCryptocurrenciesForNonCashConsideration": {
+        "weightedAverageCost": "0.0",
+        "breakdown": {
+          "ETH": {
+            "amount": "0.0",
+            "weightedAverageCost": "0.0"
+          },
+          "BTC": {
+            "amount": "0.0",
+            "weightedAverageCost": "0.0"
+          },
+          "USDT": {
+            "amount": "0.0",
+            "weightedAverageCost": "0.0"
+          }
+        }
+      },
+      "cryptocurrenciesReceivedFromCustomersAsTransactionFees": {
+        "weightedAverageCost": "11.11",
+        "breakdown": {
+          "USDT": {
+            "amount": "0.0",
+            "weightedAverageCost": "0.0"
+          },
+          "ETH": {
+            "amount": "0.0",
+            "weightedAverageCost": "0.0"
+          },
+          "BTC": {
+            "amount": "0.0",
+            "weightedAverageCost": "0.0"
+          }
+        }
+      }
+    }
+  },
+  "otherSupplementaryItems": {
+    "details": {
+      "relatedToNonCash": {
+        "cryptocurrenciesEndOfPeriod": {
+          "weightedAverageCost": "10101.01"
+        },
+        "cryptocurrenciesBeginningOfPeriod": {
+          "weightedAverageCost": "0.0"
+        }
+      },
+      "relatedToCash": {
+        "netIncreaseDecreaseInCashCashEquivalentsAndRestrictedCash": {
+          "weightedAverageCost": "0.0"
+        },
+        "cryptocurrenciesBeginningOfPeriod": {
+          "weightedAverageCost": 0
+        },
+        "cryptocurrenciesEndOfPeriod": {
+          "weightedAverageCost": 0
+        }
+      }
+    }
+  },
+  "operatingActivities": {
+    "weightedAverageCost": "0.0",
+    "details": {
+      "cashDepositedByCustomers": {
+        "weightedAverageCost": "0.0",
+        "breakdown": {
+          "USD": {
+            "amount": "0.0",
+            "weightedAverageCost": "0.0"
+          }
+        }
+      },
+      "cashWithdrawnByCustomers": {
+        "weightedAverageCost": "0.0",
+        "breakdown": {
+          "USD": {
+            "amount": "0.0",
+            "weightedAverageCost": "0.0"
+          }
+        }
+      },
+      "purchaseOfCryptocurrencies": {
+        "weightedAverageCost": "0.0"
+      },
+      "disposalOfCryptocurrencies": {
+        "weightedAverageCost": "0.0"
+      },
+      "cashReceivedFromCustomersAsTransactionFee": {
+        "weightedAverageCost": "0.0",
+        "breakdown": {
+          "USD": {
+            "amount": "0.0",
+            "weightedAverageCost": "0.0"
+          }
+        }
+      },
+      "cashPaidToSuppliersForExpenses": {
+        "weightedAverageCost": "0.0",
+        "breakdown": {
+          "USD": {
+            "amount": "0.0",
+            "weightedAverageCost": "0.0"
+          }
+        }
+      }
+    }
+  },
+  "investingActivities": {
+    "weightedAverageCost": "0.0"
+  },
+  "financingActivities": {
+    "weightedAverageCost": "0.0",
+    "details": {
+      "proceedsFromIssuanceOfCommonStock": {
+        "weightedAverageCost": "0.0"
+      },
+      "longTermDebt": {
+        "weightedAverageCost": "0.0"
+      },
+      "shortTermBorrowings": {
+        "weightedAverageCost": "0.0"
+      },
+      "paymentsOfDividends": {
+        "weightedAverageCost": "0.0"
+      },
+      "treasuryStock": {
+        "weightedAverageCost": "0.0"
+      }
+    }
+  }
+}
+```
 ## `/comprehensive-income`
 
 ```json
