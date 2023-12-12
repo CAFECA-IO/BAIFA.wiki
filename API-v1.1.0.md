@@ -11,7 +11,149 @@ HTTP EXAMPLE : GET firstProject/TBDJH4gK8Lp0Z/balanceSheet/
 ## `/balance_sheet`
 
 ```json
-
+{
+  "id": "first_report",
+  "reportStartTime": "0.000000001702353707",
+  "reportEndTime": "0.000000017023537081",
+  "totalAssetsFairValue": "9900.99",
+  "totalLiabilitiesAndEquityFairValue": "9900.99",
+  "assets": {
+    "totalAmountFairValue": "9900.99",
+    "details": {
+      "cryptocurrency": {
+        "totalAmountFairValue": "9900.99",
+        "breakdown": {
+          "USDT": {
+            "amount": "10001.0",
+            "fairValue": "9900.99"
+          },
+          "ETH": {
+            "amount": "0.0",
+            "fairValue": "0.0"
+          },
+          "BTC": {
+            "amount": "0.0",
+            "fairValue": "0.0"
+          }
+        }
+      },
+      "cashAndCashEquivalent": {
+        "totalAmountFairValue": "0.0",
+        "breakdown": {
+          "USD": {
+            "amount": "0.0",
+            "fairValue": "0.0"
+          }
+        }
+      },
+      "accountsReceivable": {
+        "totalAmountFairValue": "0.0",
+        "breakdown": {
+          "USDT": {
+            "amount": "0.0",
+            "fairValue": "0.0"
+          },
+          "BTC": {},
+          "ETH": {}
+        }
+      }
+    }
+  },
+  "liabilities": {
+    "totalAmountFairValue": "9890.1",
+    "details": {
+      "userDeposit": {
+        "totalAmountFairValue": "9890.1",
+        "breakdown": {
+          "USDT": {
+            "amount": "9990.0",
+            "fairValue": "9890.1"
+          },
+          "USD": {
+            "amount": "0.0",
+            "fairValue": "0.0"
+          },
+          "ETH": {
+            "amount": "0.0",
+            "fairValue": "0.0"
+          },
+          "BTC": {
+            "amount": "0.0",
+            "fairValue": "0.0"
+          }
+        }
+      },
+      "accountsPayable": {
+        "totalAmountFairValue": {},
+        "breakdown": {
+          "USDT": {
+            "amount": {},
+            "fairValue": {}
+          },
+          "USD": {
+            "amount": {},
+            "fairValue": {}
+          },
+          "BTC": {
+            "amount": {},
+            "fairValue": {}
+          },
+          "ETH": {
+            "amount": {},
+            "fairValue": {}
+          }
+        }
+      }
+    }
+  },
+  "equity": {
+    "totalAmountFairValue": "10.89",
+    "details": {
+      "retainedEarning": {
+        "totalAmountFairValue": "10.89",
+        "breakdown": {
+          "USDT": {
+            "amount": "11.0",
+            "fairValue": "10.89"
+          },
+          "ETH": {
+            "amount": "0.0",
+            "fairValue": "0.0"
+          },
+          "BTC": {
+            "amount": "0.0",
+            "fairValue": "0.0"
+          },
+          "USD": {
+            "amount": "0.0",
+            "fairValue": "0.0"
+          }
+        }
+      },
+      "otherCapitalReserve": {
+        "fairValue": "0.0",
+        "breakdown": {
+          "USD": {
+            "amount": "0.0",
+            "fairValue": "0.0"
+          },
+          "USDT": {
+            "amount": "0.0",
+            "fairValue": "0.0"
+          },
+          "ETH": {
+            "amount": "0.0",
+            "fairValue": "0.0"
+          },
+          "BTC": {
+            "amount": "0.0",
+            "fairValue": "0.0"
+          }
+        }
+      }
+    }
+  }
+}
 
 ```
 
