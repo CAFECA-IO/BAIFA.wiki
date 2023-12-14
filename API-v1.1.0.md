@@ -1214,14 +1214,20 @@ Response Example:
   ],
   "blockProducedData": [
     {
-      "id": "230976",
+      "id": "217328",
       "createdTimestamp": 1678940724,
-      "stability": "MEDIUM"
+      "stability": "MEDIUM",
+      "reward": 2.4,
+      "uint": "btc",
+      "chainIcon": "/currencies/btc.svg"
     },
     {
-      "id": "234680",
+      "id": "217329",
       "createdTimestamp": 1684176283,
-      "stability": "LOW"
+      "stability": "LOW",
+      "reward": 2.4,
+      "uint": "btc",
+      "chainIcon": "/currencies/btc.svg"
     }
     //...
   ],
