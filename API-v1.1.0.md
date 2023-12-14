@@ -916,20 +916,45 @@ Response Example:
       "id": "930071",
       "chainId": "isun",
       "createdTimestamp": 1607957394,
+      "from": [
+        { "type": "address", "address": "130294" }
+        // FIXME:address like 0x356f9537631A773Ab9069fEc25f74Cd884132776
+      ],
+      "to": [
+        { "type": "contract", "address": "310071" }
+        // FIXME:address like 0x356f9537631A773Ab9069fEc25f74Cd884132776
+      ],
       "type": "Crypto Currency",
       "status": "SUCCESS"
     },
     {
-      "id": "930072",
+      "id": "930291",
       "chainId": "isun",
       "createdTimestamp": 1679978900,
+      "from": [
+        { "type": "address", "address": "130682" }
+        // ...
+        // FIXME:address like 0x356f9537631A773Ab9069fEc25f74Cd884132776
+      ],
+      "to": [
+        { "type": "contract", "address": "310071" }
+        // FIXME:address like 0x356f9537631A773Ab9069fEc25f74Cd884132776
+      ],
       "type": "Evidence",
       "status": "FAILED"
     },
     {
-      "id": "930073",
-      "chainId": "usdt",
+      "id": "930032",
+      "chainId": "isun",
       "createdTimestamp": 1680176231,
+      "from": [
+        { "type": "address", "address": "130008" }
+        // FIXME:address like 0x356f9537631A773Ab9069fEc25f74Cd884132776
+      ],
+      "to": [
+        { "type": "contract", "address": "310029" }
+        // FIXME:address like 0x356f9537631A773Ab9069fEc25f74Cd884132776
+      ],
       "type": "NFT",
       "status": "PENDING"
     }
@@ -1168,14 +1193,20 @@ Response Example:
   ],
   "transactionHistoryData": [
     {
-      "id": "930154",
+      "id": "918402",
+      "chainId": "btc",
       "createdTimestamp": 1679978987,
-      "type": "Crypto Currency",
+      "from": [{ "type": "address", "address": "114007" }], // FIXME:address like 0x356f9537631A773Ab9069fEc25f74Cd884132776
+      "to": [{ "type": "contract", "address": "110132" }],
+      "type": "Evidence",
       "status": "SUCCESS"
     },
     {
-      "id": "930785",
+      "id": "912299",
+      "chainId": "btc",
       "createdTimestamp": 1687909392,
+      "from": [{ "type": "address", "address": "110132" }], // FIXME:address like 0x356f9537631A773Ab9069fEc25f74Cd884132776
+      "to": [{ "type": "contract", "address": "310683" }],
       "type": "Evidence",
       "status": "FAILED"
     }
@@ -1372,16 +1403,19 @@ Response Example:
   "sourceCode": "",
   "transactionData": [
     {
-      "id": "930918",
-      "createdTimestamp": 1689957331,
-      "toAddressId": "329013",
+      "id": "931314",
+      "chainId": "isun",
+      "createdTimestamp": 1607957394,
+      "from": [
+        { "type": "address", "address": "130008" }
+        // FIXME:address like 0x356f9537631A773Ab9069fEc25f74Cd884132776
+      ],
+      "to": [
+        { "type": "contract", "address": "330029" }
+        // FIXME:address like 0x356f9537631A773Ab9069fEc25f74Cd884132776
+      ],
+      "type": "Evidence",
       "status": "SUCCESS"
-    },
-    {
-      "id": "932726",
-      "createdTimestamp": 1692977381,
-      "toAddressId": "339103",
-      "status": "PENDING"
     }
     //...
   ],
@@ -1410,18 +1444,32 @@ Response Example:
   "content": "",
   "transactionData": [
     {
-      "id": "918436",
+      "id": "915024",
       "chainId": "btc",
       "createdTimestamp": 1682817342,
-      "toAddressId": "313823",
-      "status": "FAILED"
+      "from": [
+        { "type": "address", "address": "114007" }
+        // FIXME:address like 0x356f9537631A773Ab9069fEc25f74Cd884132776
+      ],
+      "to": [
+        { "type": "contract", "address": "311382" }
+        // FIXME:address like 0x356f9537631A773Ab9069fEc25f74Cd884132776
+      ],
+      "status": "SUCCESS"
     },
     {
-      "id": "913827",
+      "id": "912299",
       "chainId": "btc",
       "createdTimestamp": 1684029313,
-      "toAddressId": "309135",
-      "status": "SUCCESS"
+      "from": [
+        { "type": "address", "address": "110132" }
+        // FIXME:address like 0x356f9537631A773Ab9069fEc25f74Cd884132776
+      ],
+      "to": [
+        { "type": "contract", "address": "310683" }
+        // FIXME:address like 0x356f9537631A773Ab9069fEc25f74Cd884132776
+      ],
+      "status": "FAILED"
     }
     //...
   ]
@@ -1531,18 +1579,22 @@ Response Example:
   "riskLevel": "HIGH_RISK",
   "transactionHistoryData": [
     {
-      "id": "910154",
+      "id": "916841",
       "chainId": "btc",
-      "createdTimestamp": 1679987093,
-      "type": "Crypto Currency",
-      "status": "SUCCESS"
-    },
-    {
-      "id": "910785",
-      "chainId": "btc",
-      "createdTimestamp": 1689787324,
+      "createdTimestamp": 1679978987,
+      "from": [{ "type": "address", "address": "115588" }], // FIXME:address like 0x356f9537631A773Ab9069fEc25f74Cd884132776
+      "to": [{ "type": "contract", "address": "311382" }],
       "type": "Evidence",
       "status": "FAILED"
+    },
+    {
+      "id": "914025",
+      "chainId": "btc",
+      "createdTimestamp": 1687909392,
+      "from": [{ "type": "address", "address": "114007" }], // FIXME:address like 0x356f9537631A773Ab9069fEc25f74Cd884132776
+      "to": [{ "type": "contract", "address": "311025" }],
+      "type": "Crypto Currency",
+      "status": "SUCCESS"
     }
     // ...other transaction history
   ]
@@ -1687,13 +1739,13 @@ HTTP Request: `GET /app/red_flags/:red_flag_id`
 
 Parameters: none
 
-Request Example: `GET /app/red_flags/1400520038`
+Request Example: `GET /app/red_flags/140050038`
 
 Response Example:
 
 ```json
 {
-  "id": "1400520038",
+  "id": "140050038",
   "chainId": "usdt",
   "addressId": "140052",
   "address": "0x1f9840a85d5af5bf1d1762f925bdaddc4201f984",
@@ -1703,17 +1755,19 @@ Response Example:
   "totalAmount": 100,
   "transactionData": [
     {
-      "id": "943029",
+      "id": "918402",
       "chainId": "btc",
       "createdTimestamp": 1686579229,
-      "toAddressId": "123452",
+      "from": [{ "type": "address", "address": "912299" }],
+      "to": [{ "type": "contract", "address": "110132" }],
       "status": "SUCCESS"
     },
     {
-      "id": "944291",
+      "id": "912299",
       "chainId": "btc",
       "createdTimestamp": 1687860718,
-      "toAddressId": "181716",
+      "from": [{ "type": "address", "address": "110132" }],
+      "to": [{ "type": "contract", "address": "310683" }],
       "status": "PENDING"
     }
     //...
