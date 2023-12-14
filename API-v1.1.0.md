@@ -1018,6 +1018,7 @@ Response Example:
   "transactionCount": 25,
   "miner": "0x1234567890",
   "reward": 2.5,
+  "uint": "isun",
   "size": 3523, //bytes
   "previousBlockId": "230020",
   "nextBlockId": "230022"
