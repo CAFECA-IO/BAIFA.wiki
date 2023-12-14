@@ -1167,7 +1167,17 @@ Response Example:
   "chainIcon": "/currencies/isun.svg",
   "createdTimestamp": 1680827461,
   "latestActiveTime": 1682935384,
-  "relatedAddressIds": ["110029", "112840", "114007"],
+  "relatedAddresses": [
+    {
+      "id": "214134",
+      "chainId": "btc"
+    },
+    {
+      "id": "234143",
+      "chainId": "eth"
+    }
+    // ...
+  ],
   "interactedAddressCount": 3,
   "interactedContactCount": 2,
   "score": 2.8,
@@ -1253,6 +1263,7 @@ Response Example:
   "id": "115588",
   "address": "0x2775D3190693fEc256d156f9f74Cd8843A79",
   "score": 2.8,
+  "chainIcon": "/currencies/eth.svg",
   "reviewData": [
     {
       "id": "T99283100001",
