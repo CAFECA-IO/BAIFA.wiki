@@ -1372,8 +1372,6 @@ Response Example:
     "id": "122134",
     "type": "address",
     "chainId": "eth",
-    "chainIcon": "/currencies/eth.svg",
-    "publicTag": ["PUBLIC_TAG.UNKNOWN_USER"],
     "createdTimestamp": 167823123,
     "transactionCount": 2
   },
@@ -1381,8 +1379,6 @@ Response Example:
     "id": "129381",
     "type": "address",
     "chainId": "eth",
-    "chainIcon": "/currencies/eth.svg",
-    "publicTag": ["PUBLIC_TAG.UNKNOWN_USER"],
     "createdTimestamp": 167538231,
     "transactionCount": 3
   },
@@ -1390,8 +1386,6 @@ Response Example:
     "id": "322738",
     "type": "contract",
     "chainId": "eth",
-    "chainIcon": "/currencies/eth.svg",
-    "publicTag": ["PUBLIC_TAG.UNKNOWN_USER"],
     "createdTimestamp": 1678273194,
     "transactionCount": 2
   },
@@ -1399,8 +1393,6 @@ Response Example:
     "id": "324472",
     "type": "contract",
     "chainId": "eth",
-    "chainIcon": "/currencies/eth.svg",
-    "publicTag": ["PUBLIC_TAG.UNKNOWN_USER"],
     "createdTimestamp": 1681310427,
     "transactionCount": 1
   }
@@ -1427,7 +1419,7 @@ Response Example:
   "creatorAddressId": "130008",
   "createdTimestamp": 1688341795,
   "sourceCode": "",
-  "transactionHistoryData": [
+  "transactionData": [
     {
       "id": "931314",
       "chainId": "isun",
@@ -1468,7 +1460,7 @@ Response Example:
   "creatorAddressId": "114007",
   "createdTimestamp": 1687103913,
   "content": "",
-  "transactionHistoryData": [
+  "transactionData": [
     {
       "id": "915024",
       "chainId": "btc",
@@ -1563,8 +1555,6 @@ Response Example:
   "currencyId": "btc",
   "currencyName": "Bitcoin",
   "rank": 1,
-  "chainIcon": "/currencies/btc.svg",
-  "holderCount": 324,
   "price": 27755.4,
   "volumeIn24h": 14867304472,
   "unit": "BTC",
@@ -1781,7 +1771,7 @@ Response Example:
   "createdTimestamp": 1686579200,
   "interactedAddressIds": ["140197", "141253", "144282", "149371"],
   "totalAmount": 100,
-  "transactionHistoryData": [
+  "transactionData": [
     {
       "id": "918402",
       "chainId": "btc",
