@@ -1354,6 +1354,7 @@ Response Example:
   {
     "id": "1300200004",
     "chainId": "isun",
+    "chainName": "iSunCloud",
     "chainIcon": "/currencies/isun.svg",
     "addressId": "130020",
     "redFlagType": "RED_FLAG_DETAIL_PAGE.FLAG_TYPE_LARGE_WITHDRAW",
