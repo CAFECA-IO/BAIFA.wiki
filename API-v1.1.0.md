@@ -1144,7 +1144,13 @@ Response Example:
   "evidenceId": "530029",
   "value": 0.01,
   "fee": 0.01,
-  "flaggingType": "RED_FLAG_DETAIL_PAGE.FLAG_TYPE_MULTIPLE_RECEIVES"
+  "unit": "ETH",
+  "flaggingRecords": [
+    {
+      "redFlagId": "1378976701",
+      "redFlagType": "RED_FLAG_DETAIL_PAGE. FLAG_TYPE_LARGE_DEPOSIT"
+    }
+  ]
 }
 ```
 
