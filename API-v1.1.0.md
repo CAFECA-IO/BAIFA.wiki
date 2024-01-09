@@ -1148,7 +1148,7 @@ Response Example:
   "flaggingRecords": [
     {
       "redFlagId": "1378976701",
-      "redFlagType": "RED_FLAG_DETAIL_PAGE. FLAG_TYPE_LARGE_DEPOSIT"
+      "redFlagType": "RED_FLAG_DETAIL_PAGE.FLAG_TYPE_LARGE_DEPOSIT"
     }
   ]
 }
