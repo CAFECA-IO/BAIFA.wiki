@@ -889,85 +889,23 @@ Response Example:
 {
   "chainId": "isun",
   "chainName": "iSunCloud",
-  "chainIcon": "/currencies/isun.svg",
-  "blockData": [
-    {
-      "id": "230020",
-      "chainId": "isun",
-      "createdTimestamp": 1673940795,
-      "stability": "MEDIUM"
-    },
-    {
-      "id": "230021",
-      "chainId": "isun",
-      "createdTimestamp": 1679978900,
-      "stability": "HIGH"
-    },
-    {
-      "id": "230022",
-      "chainId": "isun",
-      "createdTimestamp": 1680176231,
-      "stability": "LOW"
-    }
-    //...
-  ],
-  "transactionData": [
-    {
-      "id": "930071",
-      "chainId": "isun",
-      "createdTimestamp": 1607957394,
-      "from": [
-        { "type": "address", "address": "130294" }
-        // FIXME:address like 0x356f9537631A773Ab9069fEc25f74Cd884132776
-      ],
-      "to": [
-        { "type": "contract", "address": "310071" }
-        // FIXME:address like 0x356f9537631A773Ab9069fEc25f74Cd884132776
-      ],
-      "type": "Crypto Currency",
-      "status": "SUCCESS"
-    },
-    {
-      "id": "930291",
-      "chainId": "isun",
-      "createdTimestamp": 1679978900,
-      "from": [
-        { "type": "address", "address": "130682" }
-        // ...
-        // FIXME:address like 0x356f9537631A773Ab9069fEc25f74Cd884132776
-      ],
-      "to": [
-        { "type": "contract", "address": "310071" }
-        // FIXME:address like 0x356f9537631A773Ab9069fEc25f74Cd884132776
-      ],
-      "type": "Evidence",
-      "status": "FAILED"
-    },
-    {
-      "id": "930032",
-      "chainId": "isun",
-      "createdTimestamp": 1680176231,
-      "from": [
-        { "type": "address", "address": "130008" }
-        // FIXME:address like 0x356f9537631A773Ab9069fEc25f74Cd884132776
-      ],
-      "to": [
-        { "type": "contract", "address": "310029" }
-        // FIXME:address like 0x356f9537631A773Ab9069fEc25f74Cd884132776
-      ],
-      "type": "NFT",
-      "status": "PENDING"
-    }
-    //...
-  ]
+  "chainIcon": "/currencies/isun.svg"
 }
 ```
 
-## 006 - Select period for blocks
+## 006 - Get all blocks data from a chain / Get period blocks data from a chain
 
-HTTP Request: `GET /app/chains/:chain_id/blocks?start_date=${startTimestamp}&end_date=${endTimestamp}`
+HTTP Request:
 
-Parameters: `start_date` and `end_date` - required\* (根據時間區段回傳資料)
+1. 回傳預設最新一段時間區間內的 blocks data:
+
+   `GET /app/chains/:chain_id/blocks`
+
+2. 根據使用者選擇的時間區間回傳 blocks data:
+
+   `GET /app/chains/:chain_id/blocks?start_date=${startTimestamp}&end_date=${endTimestamp}`
+
+Parameters: `start_date` and `end_date` - optional\* (根據時間區間回傳資料)
 
 Request Example:
 `GET /app/chains/isun/blocks?start_date=1680176231&end_date=1679978900`
@@ -1076,17 +1014,26 @@ Response Example:
 ]
 ```
 
-## 009 - Select period for transactions / Transaction History from Addresses
+## 009 - Get all transactions data from a chain / Get period transactions data from a chain / Transaction History from Addresses
 
-HTTP Request: `GET /app/chains/:chain_id/transactions`
+HTTP Request:
 
-1. `GET /app/chains/:chain_id/transactions?start_date=${startTimestamp}&end_date=${endTimestamp}`
-2. `GET /app/chains/:chain_id/transactions?address=${address1},${address2},...`
+1. 回傳預設最新一段時間區間內的 transactions data:
+
+   `GET /app/chains/:chain_id/transactions`
+
+2. 根據使用者選擇的時間區間回傳 transactions data:
+
+   `GET /app/chains/:chain_id/transactions?start_date=${startTimestamp}&end_date=${endTimestamp}`
+
+3. 根據地址回傳交易歷史清單:
+
+   `GET /app/chains/:chain_id/transactions?address=${address1},${address2},...`
 
 Parameters:
 
-1. `start_date` and `end_date` - required\* (根據時間區段回傳資料)
-2. `address` - required\* (根據地址回傳交易清單)
+1. `start_date` and `end_date` - optional\* (根據時間區間回傳資料)
+2. `address` - optional\* (根據地址回傳交易歷史清單)
 
 Request Example:
 `GET /app/chains/isun/transactions?start_date=1680176231&end_date=1679978900`
