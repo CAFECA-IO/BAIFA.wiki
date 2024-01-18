@@ -963,7 +963,7 @@ Response Example:
 }
 ```
 
-## 008 - Transaction List form a block
+## 008 - Transaction List from a block
 
 HTTP Request: `GET /app/chains/:chain_id/blocks/:block_id/transactions`
 
