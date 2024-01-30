@@ -816,7 +816,16 @@ Response Example:
       "id": "1138290086",
       "chainId": "btc",
       "createdTimestamp": 1689244021,
-      "address": "0x383488493",
+      "interactedAddresses": [
+        {
+          "id": "122134",
+          "chainId": "eth"
+        },
+        {
+          "id": "134325",
+          "chainId": "usdt"
+        }
+      ],
       "redFlagType": "RED_FLAG_DETAIL_PAGE.FLAG_TYPE_MULTIPLE_RECEIVES"
     }
   }
