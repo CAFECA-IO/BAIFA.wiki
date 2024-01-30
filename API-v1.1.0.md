@@ -839,35 +839,30 @@ Response Example:
   {
     "chainId": "eth",
     "chainName": "Ethereum",
-    "chainIcon": "/currencies/eth.svg",
     "blocks": 56789,
     "transactions": 123456
   },
   {
     "chainId": "bit",
     "chainName": "Bitcoin",
-    "chainIcon": "/currencies/btc.svg",
     "blocks": 67890,
     "transactions": 987654
   },
   {
     "chainId": "isun",
     "chainName": "iSunCloud",
-    "chainIcon": "/currencies/isun.svg",
     "blocks": 17313,
     "transactions": 917361
   },
   {
     "chainId": "usdt",
     "chainName": "Tether",
-    "chainIcon": "/currencies/usdt.svg",
     "blocks": 34567,
     "transactions": 567890
   },
   {
     "chainId": "bnb",
     "chainName": "Binance",
-    "chainIcon": "/currencies/bnb.svg",
     "blocks": 45678,
     "transactions": 789012
   }
@@ -888,8 +883,7 @@ Response Example:
 ```json
 {
   "chainId": "isun",
-  "chainName": "iSunCloud",
-  "chainIcon": "/currencies/isun.svg"
+  "chainName": "iSunCloud"
 }
 ```
 
@@ -949,7 +943,6 @@ Response Example:
 {
   "id": "230021",
   "chainId": "isun",
-  "chainIcon": "/currencies/isun.svg",
   "stability": "HIGH", //"MEDIUM" | "HIGH" | "LOW"
   "createdTimestamp": 1679978900,
   "managementTeam": ["Alice", "Bob", "Charlie"],
@@ -1083,7 +1076,6 @@ Response Example:
   "type": "NFT",
   "status": "PROCESSING",
   "chainId": "isun",
-  "chainIcon": "/currencies/isun.svg",
   "blockId": "230021",
   "createdTimestamp": 1688342795,
   "from": [{ "type": "address", "address": "130294" }],
@@ -1117,7 +1109,6 @@ Response Example:
   "type": "address",
   "address": "0x2775D3190693fEc256d156f9f74Cd8843A79",
   "chainId": "btc",
-  "chainIcon": "/currencies/isun.svg",
   "createdTimestamp": 1680827461,
   "latestActiveTime": 1682935384,
   "relatedAddresses": [
@@ -1182,16 +1173,14 @@ Response Example:
       "createdTimestamp": 1678940724,
       "stability": "MEDIUM",
       "reward": 2.4,
-      "uint": "btc",
-      "chainIcon": "/currencies/btc.svg"
+      "uint": "btc"
     },
     {
       "id": "217329",
       "createdTimestamp": 1684176283,
       "stability": "LOW",
       "reward": 2.4,
-      "uint": "btc",
-      "chainIcon": "/currencies/btc.svg"
+      "uint": "btc"
     }
     //...
   ],
@@ -1216,7 +1205,6 @@ Response Example:
   "id": "115588",
   "address": "0x2775D3190693fEc256d156f9f74Cd8843A79",
   "score": 2.8,
-  "chainIcon": "/currencies/eth.svg",
   "reviewData": [
     {
       "id": "T99283100001",
@@ -1275,8 +1263,6 @@ Response Example:
     "id": "1300200001",
     "chainId": "isun",
     "chainName": "iSunCloud",
-    "chainIcon": "/currencies/isun.svg",
-    "addressId": "130020",
     "redFlagType": "RED_FLAG_DETAIL_PAGE.FLAG_TYPE_MULTIPLE_WITHDRAW",
     "createdTimestamp": 1679978900
   },
@@ -1284,8 +1270,6 @@ Response Example:
     "id": "1300200002",
     "chainId": "isun",
     "chainName": "iSunCloud",
-    "chainIcon": "/currencies/isun.svg",
-    "addressId": "130020",
     "redFlagType": "RED_FLAG_DETAIL_PAGE.FLAG_TYPE_MULTIPLE_RECEIVES",
     "createdTimestamp": 1680183194
   },
@@ -1293,8 +1277,6 @@ Response Example:
     "id": "1300200003",
     "chainId": "isun",
     "chainName": "iSunCloud",
-    "chainIcon": "/currencies/isun.svg",
-    "addressId": "130020",
     "redFlagType": "RED_FLAG_DETAIL_PAGE.FLAG_TYPE_LARGE_WITHDRAW",
     "createdTimestamp": 1682194724
   },
@@ -1302,8 +1284,6 @@ Response Example:
     "id": "1300200004",
     "chainId": "isun",
     "chainName": "iSunCloud",
-    "chainIcon": "/currencies/isun.svg",
-    "addressId": "130020",
     "redFlagType": "RED_FLAG_DETAIL_PAGE.FLAG_TYPE_LARGE_WITHDRAW",
     "createdTimestamp": 1682729103
   }
@@ -1329,7 +1309,6 @@ Response Example:
     "id": "122134",
     "type": "address",
     "chainId": "eth",
-    "chainIcon": "/currencies/eth.svg",
     "publicTag": ["PUBLIC_TAG.UNKNOWN_USER"],
     "createdTimestamp": 167823123,
     "transactionCount": 2
@@ -1338,7 +1317,6 @@ Response Example:
     "id": "129381",
     "type": "address",
     "chainId": "eth",
-    "chainIcon": "/currencies/eth.svg",
     "publicTag": ["PUBLIC_TAG.UNKNOWN_USER"],
     "createdTimestamp": 167538231,
     "transactionCount": 3
@@ -1347,7 +1325,6 @@ Response Example:
     "id": "322738",
     "type": "contract",
     "chainId": "eth",
-    "chainIcon": "/currencies/eth.svg",
     "publicTag": ["PUBLIC_TAG.UNKNOWN_USER"],
     "createdTimestamp": 1678273194,
     "transactionCount": 2
@@ -1356,7 +1333,6 @@ Response Example:
     "id": "324472",
     "type": "contract",
     "chainId": "eth",
-    "chainIcon": "/currencies/eth.svg",
     "publicTag": ["PUBLIC_TAG.UNKNOWN_USER"],
     "createdTimestamp": 1681310427,
     "transactionCount": 1
@@ -1520,7 +1496,6 @@ Response Example:
   "currencyId": "btc",
   "currencyName": "Bitcoin",
   "rank": 1,
-  "chainIcon": "/currencies/btc.svg",
   "holderCount": 324,
   "price": 27755.4,
   "volumeIn24h": 14867304472,
@@ -1603,7 +1578,6 @@ Response Example:
     "id": "1183720028",
     "chainId": "btc",
     "chainName": "Bitcoin",
-    "addressId": "118372",
     "redFlagType": "RED_FLAG_DETAIL_PAGE.FLAG_TYPE_MULTIPLE_RECEIVES",
     "createdTimestamp": 1679099781
   },
@@ -1611,7 +1585,6 @@ Response Example:
     "id": "1132480029",
     "chainId": "btc",
     "chainName": "Bitcoin",
-    "addressId": "113248",
     "redFlagType": "RED_FLAG_DETAIL_PAGE.FLAG_TYPE_LARGE_WITHDRAW",
     "createdTimestamp": 1682172429
   },
@@ -1619,7 +1592,6 @@ Response Example:
     "id": "1182740004",
     "chainId": "btc",
     "chainName": "Bitcoin",
-    "addressId": "118274",
     "redFlagType": "RED_FLAG_DETAIL_PAGE.FLAG_TYPE_BLACK_LIST",
     "createdTimestamp": 1689427103
   },
@@ -1627,7 +1599,6 @@ Response Example:
     "id": "1192830192",
     "chainId": "btc",
     "chainName": "Bitcoin",
-    "addressId": "119283",
     "redFlagType": "RED_FLAG_DETAIL_PAGE.FLAG_TYPE_MIXING_SERVICE",
     "createdTimestamp": 1689424291
   }
@@ -1672,12 +1643,11 @@ Response Example:
 ]
 ```
 
-## 021 - Get all red flags data / Get red flags data from a currency, chain, or address
+## 021 - Get all red flags data
 
 HTTP Request:
 
 - `GET /app/red_flags`
-- `GET /app/red_flags?currency=${currencyId}&chain=${chainId}&address=${addressId}`
 
 Parameters: `currency` or `chain` or `address` or none - optional\*
 (Maybe one or both or all or nothing will be chosen)
@@ -1694,7 +1664,6 @@ Response Example:
     "id": "1223724980",
     "chainId": "eth",
     "chainName": "Ethereum",
-    "addressId": "122372",
     "redFlagType": "RED_FLAG_DETAIL_PAGE.FLAG_TYPE_LARGE_TRANSFER",
     "createdTimestamp": 1677769870
   },
@@ -1702,7 +1671,6 @@ Response Example:
     "id": "1132480029",
     "chainId": "btc",
     "chainName": "Bitcoin",
-    "addressId": "113248",
     "redFlagType": "RED_FLAG_DETAIL_PAGE.FLAG_TYPE_LARGE_WITHDRAW",
     "createdTimestamp": 1682172429
   },
@@ -1710,7 +1678,6 @@ Response Example:
     "id": "1468697785",
     "chainId": "usdt",
     "chainName": "Tether",
-    "addressId": "146869",
     "redFlagType": "RED_FLAG_DETAIL_PAGE.FLAG_TYPE_GAMBLING_SITE",
     "createdTimestamp": 1686548904
   },
@@ -1718,7 +1685,6 @@ Response Example:
     "id": "1378976701",
     "chainId": "isun",
     "chainName": "iSunCloud",
-    "addressId": "137897",
     "redFlagType": "RED_FLAG_DETAIL_PAGE.FLAG_TYPE_LARGE_DEPOSIT",
     "createdTimestamp": 1690657412
   }
@@ -1740,9 +1706,6 @@ Response Example:
 {
   "id": "140050038",
   "chainId": "usdt",
-  "chainIcon": "/currencies/usdt.svg",
-  "addressId": "140052",
-  "address": "0x1f9840a85d5af5bf1d1762f925bdaddc4201f984",
   "redFlagType": "RED_FLAG_DETAIL_PAGE.FLAG_TYPE_MULTIPLE_WITHDRAW",
   "createdTimestamp": 1686579200,
   "interactedAddresses": [
