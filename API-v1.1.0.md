@@ -1715,6 +1715,7 @@ Response Example:
 {
   "id": "140050038",
   "chainId": "usdt",
+  "chain_name": "iSunChain",
   "redFlagType": "RED_FLAG_DETAIL_PAGE.FLAG_TYPE_MULTIPLE_WITHDRAW",
   "createdTimestamp": 1686579200,
   "interactedAddresses": [
