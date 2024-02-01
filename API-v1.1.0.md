@@ -1658,8 +1658,7 @@ HTTP Request:
 
 - `GET /app/red_flags`
 
-Parameters: `currency` or `chain` or `address` or none - optional\*
-(Maybe one or both or all or nothing will be chosen)
+Parameters: none
 
 Request Example:
 
