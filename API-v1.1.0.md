@@ -1685,9 +1685,9 @@ Response Example:
 
 HTTP Request: `GET /app/chains/:chain_id/addresses/:address_id/transactions`
 
-Parameters: none
+Parameters: `order`, `page`, `offset` are optional
 
-Request Example: `GET /app/chains/btc/addresses/110132/transactions`
+Request Example: `GET /app/chains/btc/addresses/110132/transactions?order=desc&page=1&offset=10`
 
 Response Example:
 
@@ -1720,16 +1720,17 @@ Response Example:
     }
     //...
   ],
+  "transactionCount": 22222
 }
 ```
 
 ## 024 - Get block produced by the address
 
-HTTP Request: `GET /app/chains/:chain_id/addresses/:address_id/produced_blocks`
+HTTP Request: `GET /app/chains/:chain_id/addresses/:address_id/produced_blocks?`
 
-Parameters: none
+Parameters: `order`, `page`, `offset` are optional
 
-Request Example: `GET /app/chains/btc/addresses/110132/produced_blocks`
+Request Example: `GET /app/chains/btc/addresses/110132/produced_blocks?order=desc&page=1&offset=10`
 
 Response Example:
 
@@ -1756,6 +1757,7 @@ Response Example:
     }
     //...
   ],
+  "blockCount": 123456789
 }
 ```
 
