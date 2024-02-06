@@ -706,6 +706,8 @@ List:
 - 020 - `GET /app/blacklist`
 - 021 - `GET /app/red_flags`
 - 022 - `GET /app/red_flags/:red_flag_id`
+- 023 - `GET /app/chains/:chain_id/addresses/:address_id/transactions`
+- 024 - `GET /app/chains/:chain_id/addresses/:address_id/produced_blocks`
 
 ## 001 - Homepage Data
 
