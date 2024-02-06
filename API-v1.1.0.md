@@ -1704,7 +1704,7 @@ Response Example:
       "id": "918402",
       "chainId": "btc",
       "createdTimestamp": 1679978987,
-      "from": [{ "type": "address", "address": "114007" }], // FIXME:address like 0x356f9537631A773Ab9069fEc25f74Cd884132776
+      "from": [{ "type": "address", "address": "114007" }], 
       "to": [{ "type": "contract", "address": "110132" }],
       "type": "Evidence",
       "status": "SUCCESS"
@@ -1713,7 +1713,7 @@ Response Example:
       "id": "912299",
       "chainId": "btc",
       "createdTimestamp": 1687909392,
-      "from": [{ "type": "address", "address": "110132" }], // FIXME:address like 0x356f9537631A773Ab9069fEc25f74Cd884132776
+      "from": [{ "type": "address", "address": "110132" }], 
       "to": [{ "type": "contract", "address": "310683" }],
       "type": "Evidence",
       "status": "FAILED"
