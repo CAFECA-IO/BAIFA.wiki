@@ -1726,7 +1726,7 @@ Response Example:
 
 ## 024 - Get block produced by the address
 
-HTTP Request: `GET /app/chains/:chain_id/addresses/:address_id/produced_blocks?`
+HTTP Request: `GET /app/chains/:chain_id/addresses/:address_id/produced_blocks`
 
 Parameters: `order`, `page`, `offset` are optional
 
