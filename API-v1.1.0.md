@@ -918,26 +918,29 @@ Request Example:
 Response Example:
 
 ```json
-[
-  {
-    "id": "230020",
-    "chainId": "isun",
-    "createdTimestamp": 1673940795,
-    "stability": "MEDIUM"
-  },
-  {
-    "id": "230021",
-    "chainId": "isun",
-    "createdTimestamp": 1679978900,
-    "stability": "HIGH"
-  },
-  {
-    "id": "230022",
-    "chainId": "isun",
-    "createdTimestamp": 1680176231,
-    "stability": "LOW"
-  }
-]
+{
+  "blocks": [
+    {
+      "id": "230020",
+      "chainId": "isun",
+      "createdTimestamp": 1673940795,
+      "stability": "MEDIUM"
+    },
+    {
+      "id": "230021",
+      "chainId": "isun",
+      "createdTimestamp": 1679978900,
+      "stability": "HIGH"
+    },
+    {
+      "id": "230022",
+      "chainId": "isun",
+      "createdTimestamp": 1680176231,
+      "stability": "LOW"
+    }
+  ],
+  "totalPages": 30
+}
 ```
 
 ## 007 - Get a block data from a chain
