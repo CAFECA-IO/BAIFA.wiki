@@ -1305,24 +1305,6 @@ Response Example:
   "creatorAddressId": "130008",
   "createdTimestamp": 1688341795,
   "sourceCode": "",
-  "transactionHistoryData": [
-    {
-      "id": "931314",
-      "chainId": "isun",
-      "createdTimestamp": 1607957394,
-      "from": [
-        { "type": "address", "address": "130008" }
-        // FIXME:address like 0x356f9537631A773Ab9069fEc25f74Cd884132776
-      ],
-      "to": [
-        { "type": "contract", "address": "330029" }
-        // FIXME:address like 0x356f9537631A773Ab9069fEc25f74Cd884132776
-      ],
-      "type": "Evidence",
-      "status": "SUCCESS"
-    }
-    //...
-  ],
   "publicTag": ["PUBLIC_TAG.UNKNOWN_USER"]
 }
 ```
@@ -1769,3 +1751,56 @@ Response Example:
 }
 ```
 
+## 025 - Get transaction history related to the contract
+
+HTTP Request: `GET /app/chains/:chain_id/contracts/:contract_id/transactions`
+
+Parameters: `start_date`, `end_date`, `page`
+
+Request Example: `GET /app/chains/isun/contracts/330029/transactions`
+
+Response Example:
+
+```json
+[
+  {
+    "id": "2161",
+    "chainId": "8017",
+    "createdTimestamp": 1707295109,
+    "from": [
+      {
+        "type": "address",
+        "address": "0x2390b5b1da7a78266111143d503d50c4636f5680"
+      }
+    ],
+    "to": [
+      {
+        "type": "address",
+        "address": "0x2390b5b1da7a78266111143d503d50c4636f5680"
+      }
+    ],
+    "type": "",
+    "status": "Success"
+  },
+  {
+    "id": "2160",
+    "chainId": "8017",
+    "createdTimestamp": 1707195452,
+    "from": [
+      {
+        "type": "address",
+        "address": "0x2390b5b1da7a78266111143d503d50c4636f5680"
+      }
+    ],
+    "to": [
+      {
+        "type": "address",
+        "address": "0x2390b5b1da7a78266111143d503d50c4636f5680"
+      }
+    ],
+    "type": "",
+    "status": "Success"
+  },
+  //...
+]
+```
