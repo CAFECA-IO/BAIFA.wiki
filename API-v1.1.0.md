@@ -1726,7 +1726,8 @@ Response Example:
     }
     //...
   ],
-  "transactionCount": 22222
+  "transactionCount": 22222,
+  "totalPages": 2223
 }
 ```
 
@@ -1763,7 +1764,8 @@ Response Example:
     }
     //...
   ],
-  "blockCount": 123456789
+  "blockCount": 123456789,
+  "totalPages": 12345679
 }
 ```
 
