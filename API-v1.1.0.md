@@ -1546,25 +1546,84 @@ Response Example:
 ```json
 [
   {
-    "id": "120008",
-    "chainId": "eth",
-    "latestActiveTime": 1686710310,
-    "flaggingRecords": ["RED_FLAG_DETAIL_PAGE.FLAG_TYPE_HIGH_RISK_LOCATION"],
-    "publicTag": ["PUBLIC_TAG.HACKER"]
+    "id": "1",
+    "chainId": "8017",
+    "createdTimestamp": 1707440949,
+    "address": "0x048adee1b0e93b30f9f7b71f18b963ca9ba5de3b",
+    "tagName": "hacker",
+    "tagType": "9",
+    "targetType": "1",
+    "latestActiveTime": 1708056329
   },
   {
-    "id": "143281",
-    "chainId": "usdt",
-    "latestActiveTime": 1690283421,
-    "flaggingRecords": ["RED_FLAG_DETAIL_PAGE.FLAG_TYPE_LARGE_WITHDRAW", "RED_FLAG_DETAIL_PAGE.FLAG_TYPE_MULTIPLE_WITHDRAW"],
-    "publicTag": ["PUBLIC_TAG.HACKER"]
+    "id": "2",
+    "chainId": "8017",
+    "createdTimestamp": 1707531010,
+    "address": "0x2390b5b1da7a78266111143d503d50c4636f5680",
+    "tagName": "hacker",
+    "tagType": "9",
+    "targetType": "1",
+    "latestActiveTime": 1707295109
   },
   {
-    "id": "117263",
-    "chainId": "btc",
-    "latestActiveTime": 1682740134,
-    "flaggingRecords": ["RED_FLAG_DETAIL_PAGE.FLAG_TYPE_MULTIPLE_TRANSFER", "RED_FLAG_DETAIL_PAGE.FLAG_TYPE_MULTIPLE_RECEIVES"],
-    "publicTag": ["PUBLIC_TAG.HACKER"]
+    "id": "3",
+    "chainId": "8017",
+    "createdTimestamp": 1707621071,
+    "address": "0x2390b5b1da7a78266111143d503d50c4636f5680",
+    "tagName": "thief",
+    "tagType": "9",
+    "targetType": "1",
+    "latestActiveTime": 1707295109
+  },
+  {
+    "id": "4",
+    "chainId": "8017",
+    "createdTimestamp": 1707711132,
+    "address": "0x87b966e36cc1f3a2b855ffff904f6f6acaaec1db",
+    "tagName": "thief",
+    "tagType": "9",
+    "targetType": "1",
+    "latestActiveTime": 1706063789
+  },
+  {
+    "id": "5",
+    "chainId": "8017",
+    "createdTimestamp": 1707801193,
+    "address": "0x87b966e36cc1f3a2b855ffff904f6f6acaaec1db",
+    "tagName": "hacker",
+    "tagType": "9",
+    "targetType": "1",
+    "latestActiveTime": 1706063789
+  },
+  {
+    "id": "6",
+    "chainId": "8017",
+    "createdTimestamp": 1707891254,
+    "address": "0xe9a4d3f2439d0fbfe3898afcdb7dbefc92bd5c6f",
+    "tagName": "hacker",
+    "tagType": "9",
+    "targetType": "1",
+    "latestActiveTime": 1703064896
+  },
+  {
+    "id": "7",
+    "chainId": "8017",
+    "createdTimestamp": 1707981315,
+    "address": "0xd26b3236c4f4e6df16b41eecf18a1c573abdb75e",
+    "tagName": "hacker",
+    "tagType": "9",
+    "targetType": "1",
+    "latestActiveTime": 1703582591
+  },
+  {
+    "id": "8",
+    "chainId": "8017",
+    "createdTimestamp": 1708034766,
+    "address": "0xd26b3236c4f4e6df16b41eecf18a1c573abdb75e",
+    "tagName": "thief",
+    "tagType": "9",
+    "targetType": "1",
+    "latestActiveTime": 1703582591
   }
   // ...other blacklisted addresses
 ]
@@ -1692,7 +1751,7 @@ Response Example:
       "id": "918402",
       "chainId": "btc",
       "createdTimestamp": 1679978987,
-      "from": [{ "type": "address", "address": "114007" }], 
+      "from": [{ "type": "address", "address": "114007" }],
       "to": [{ "type": "contract", "address": "110132" }],
       "type": "Evidence",
       "status": "SUCCESS"
@@ -1701,7 +1760,7 @@ Response Example:
       "id": "912299",
       "chainId": "btc",
       "createdTimestamp": 1687909392,
-      "from": [{ "type": "address", "address": "110132" }], 
+      "from": [{ "type": "address", "address": "110132" }],
       "to": [{ "type": "contract", "address": "310683" }],
       "type": "Evidence",
       "status": "FAILED"
@@ -1800,7 +1859,7 @@ Response Example:
     ],
     "type": "",
     "status": "Success"
-  },
+  }
   //...
 ]
 ```
