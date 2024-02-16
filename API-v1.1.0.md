@@ -1048,29 +1048,32 @@ Request Example:
 Response Example:
 
 ```json
-[
-  {
-    "id": "930071",
-    "chainId": "isun",
-    "createdTimestamp": 1607957394,
-    "type": "Crypto Currency",
-    "status": "SUCCESS"
-  },
-  {
-    "id": "930072",
-    "chainId": "isun",
-    "createdTimestamp": 1679978900,
-    "type": "Evidence",
-    "status": "FAILED"
-  },
-  {
-    "id": "930073",
-    "chainId": "usdt",
-    "createdTimestamp": 1680176231,
-    "type": "NFT",
-    "status": "PENDING"
-  }
-]
+{
+  "transactions": [
+    {
+      "id": "930071",
+      "chainId": "isun",
+      "createdTimestamp": 1607957394,
+      "type": "Crypto Currency",
+      "status": "SUCCESS"
+    },
+    {
+      "id": "930072",
+      "chainId": "isun",
+      "createdTimestamp": 1679978900,
+      "type": "Evidence",
+      "status": "FAILED"
+    },
+    {
+      "id": "930073",
+      "chainId": "usdt",
+      "createdTimestamp": 1680176231,
+      "type": "NFT",
+      "status": "PENDING"
+    }
+  ],
+  "totalPages": 30
+}
 ```
 
 ## 010 - Get a transaction data from a chain
