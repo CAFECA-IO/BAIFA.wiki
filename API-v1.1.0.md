@@ -1838,7 +1838,7 @@ Response Example:
         "address": "0x2390b5b1da7a78266111143d503d50c4636f5680"
       }
     ],
-    "type": "",
+    "type": "contract",
     "status": "Success"
   }
   //...
@@ -1872,7 +1872,7 @@ Response Example:
         "address": "0x2390b5b1da7a78266111143d503d50c4636f5680"
       }
     ],
-    "type": "",
+    "type": "Evidence",
     "status": "Success"
   }
 ]
