@@ -1816,7 +1816,7 @@ HTTP Request: `GET /app/chains/:chain_id/contracts/:contract_id/transactions`
 
 Parameters: `start_date`, `end_date`, `page`
 
-Request Example: `GET /app/chains/isun/contracts/330029/transactions`
+Request Example: `GET /app/chains/8017/contracts/330029/transactions`
 
 Response Example:
 
@@ -1824,6 +1824,40 @@ Response Example:
 [
   {
     "id": "2161",
+    "chainId": "8017",
+    "createdTimestamp": 1704959686,
+    "from": [
+      {
+        "type": "address",
+        "address": "0x2390b5b1da7a78266111143d503d50c4636f5680"
+      }
+    ],
+    "to": [
+      {
+        "type": "address",
+        "address": "0x2390b5b1da7a78266111143d503d50c4636f5680"
+      }
+    ],
+    "type": "",
+    "status": "Success"
+  }
+  //...
+]
+```
+## 026 - Get transaction history related to the evidence
+
+HTTP Request: `GET /app/chains/:chain_id/evidence/:evidence_id/transactions`
+
+Parameters: `start_date`, `end_date`, `page`
+
+Request Example: `GET /app/chains/8017/evidence/c53eef459e9/transactions`
+
+Response Example:
+
+```json
+[
+  {
+    "id": "1309",
     "chainId": "8017",
     "createdTimestamp": 1707295109,
     "from": [
