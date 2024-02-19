@@ -1874,26 +1874,6 @@ Response Example:
     ],
     "type": "",
     "status": "Success"
-  },
-  {
-    "id": "2160",
-    "chainId": "8017",
-    "createdTimestamp": 1707195452,
-    "from": [
-      {
-        "type": "address",
-        "address": "0x2390b5b1da7a78266111143d503d50c4636f5680"
-      }
-    ],
-    "to": [
-      {
-        "type": "address",
-        "address": "0x2390b5b1da7a78266111143d503d50c4636f5680"
-      }
-    ],
-    "type": "",
-    "status": "Success"
   }
-  //...
 ]
 ```
