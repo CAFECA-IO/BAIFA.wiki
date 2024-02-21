@@ -708,6 +708,9 @@ List:
 - 022 - `GET /app/red_flags/:red_flag_id`
 - 023 - `GET /app/chains/:chain_id/addresses/:address_id/transactions`
 - 024 - `GET /app/chains/:chain_id/addresses/:address_id/produced_blocks`
+- 025 - `GET /app/chains/:chain_id/contracts/:contract_id/transactions`
+- 026 - `GET /app/chains/:chain_id/evidence/:evidence_id/transactions`
+- 027 - `GET /app/chains/:chain_id/addresses/:address_id/reviews`
 
 ## 001 - Homepage Data
 
@@ -1874,6 +1877,39 @@ Response Example:
     ],
     "type": "Evidence",
     "status": "Success"
+  }
+]
+```
+
+## 027 - Get reviews related to the address
+
+HTTP Request: `GET /app/chains/:chain_id/addresses/:address_id/reviews`
+
+Parameters: none
+
+Request Example: `GET /app/chains/8017/addresses/0x1234/reviews`
+
+Response Example:
+
+```json
+[
+  {
+    "id": "T93130200001",
+    "transactionId": "931302",
+    "chainId": "eth",
+    "createdTimestamp": 1689352795,
+    "authorAddressId": "324801",
+    "content": "This is a review",
+    "stars": 3
+  },
+  {
+    "id": "T93130200002",
+    "transactionId": "9313029",
+    "chainId": "eth",
+    "createdTimestamp": 1689352795,
+    "authorAddressId": "3248012",
+    "content": "This is a review",
+    "stars": 5
   }
 ]
 ```
