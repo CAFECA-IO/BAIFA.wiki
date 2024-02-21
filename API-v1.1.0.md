@@ -1889,9 +1889,9 @@ Response Example:
 
 HTTP Request: `GET /app/chains/:chain_id/addresses/:address_id/review_list`
 
-Parameters: none
+Parameters: `order`, `page`, `offset` are optional
 
-Request Example: `GET /app/chains/8017/addresses/0x1234/review_list`
+Request Example: `GET /app/chains/8017/addresses/0x1234/review_list?order=asc&page=1&offset=10`
 
 Response Example:
 
