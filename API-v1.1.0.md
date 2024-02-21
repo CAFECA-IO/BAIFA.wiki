@@ -1156,10 +1156,9 @@ Response Example:
   "reviewData": [
     {
       "id": "T99283100001",
-      "transactionId": "992831",
       "chainId": "eth",
       "createdTimestamp": 1675289690,
-      "authorAddressId": "392801",
+      "authorAddress": "392801",
       "content": "This is a review",
       "stars": 3
     },
@@ -1168,25 +1167,23 @@ Response Example:
       "transactionId": "992831",
       "chainId": "eth",
       "createdTimestamp": 1675351393,
-      "authorAddressId": "331824",
+      "authorAddress": "331824",
       "content": "This is a review",
       "stars": 2
     },
     {
       "id": "T93823000002",
-      "transactionId": "938230",
       "chainId": "eth",
       "createdTimestamp": 1679589352,
-      "authorAddressId": "327923",
+      "authorAddress": "327923",
       "content": "This is a review",
       "stars": 5
     },
     {
       "id": "T98139400002",
-      "transactionId": "981394",
       "chainId": "eth",
       "createdTimestamp": 1684378204,
-      "authorAddressId": "322372",
+      "authorAddress": "322372",
       "content": "This is a review",
       "stars": 1
     }
@@ -1895,19 +1892,17 @@ Response Example:
 [
   {
     "id": "T93130200001",
-    "transactionId": "931302",
     "chainId": "eth",
     "createdTimestamp": 1689352795,
-    "authorAddressId": "324801",
+    "authorAddress": "324801",
     "content": "This is a review",
     "stars": 3
   },
   {
     "id": "T93130200002",
-    "transactionId": "9313029",
     "chainId": "eth",
     "createdTimestamp": 1689352795,
-    "authorAddressId": "3248012",
+    "authorAddress": "3248012",
     "content": "This is a review",
     "stars": 5
   }
