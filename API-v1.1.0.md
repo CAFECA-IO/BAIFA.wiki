@@ -913,7 +913,14 @@ HTTP Request:
 
    `GET /app/chains/:chain_id/blocks?start_date=${startTimestamp}&end_date=${endTimestamp}`
 
-Parameters: `start_date` and `end_date` - optional\* (根據時間區間回傳資料)
+Parameters: 
+| name | type | required | default |
+| --- | --- | --- | --- |
+| page | number | false | null |
+| sort | string | false | null |
+| search | string | false | null |
+| start_date | number | false | null |
+| end_date | number | false | null |
 
 Request Example:
 `GET /app/chains/isun/blocks?start_date=1680176231&end_date=1679978900`
