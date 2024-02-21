@@ -710,7 +710,7 @@ List:
 - 024 - `GET /app/chains/:chain_id/addresses/:address_id/produced_blocks`
 - 025 - `GET /app/chains/:chain_id/contracts/:contract_id/transactions`
 - 026 - `GET /app/chains/:chain_id/evidence/:evidence_id/transactions`
-- 027 - `GET /app/chains/:chain_id/addresses/:address_id/reviews`
+- 027 - `GET /app/chains/:chain_id/addresses/:address_id/review_list`
 
 ## 001 - Homepage Data
 
@@ -1880,11 +1880,11 @@ Response Example:
 
 ## 027 - Get reviews related to the address
 
-HTTP Request: `GET /app/chains/:chain_id/addresses/:address_id/reviews`
+HTTP Request: `GET /app/chains/:chain_id/addresses/:address_id/review_list`
 
 Parameters: none
 
-Request Example: `GET /app/chains/8017/addresses/0x1234/reviews`
+Request Example: `GET /app/chains/8017/addresses/0x1234/review_list`
 
 Response Example:
 
