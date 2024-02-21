@@ -1878,7 +1878,7 @@ Response Example:
 ]
 ```
 
-## 027 - Get reviews related to the address
+## 027 - Get review list related to the address
 
 HTTP Request: `GET /app/chains/:chain_id/addresses/:address_id/review_list`
 
