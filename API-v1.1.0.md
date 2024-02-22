@@ -903,15 +903,7 @@ Response Example:
 
 ## 006 - Get all blocks data from a chain / Get period blocks data from a chain
 
-HTTP Request:
-
-1. 回傳預設最新一段時間區間內的 blocks data:
-
-   `GET /app/chains/:chain_id/blocks`
-
-2. 根據使用者選擇的時間區間回傳 blocks data:
-
-   `GET /app/chains/:chain_id/blocks?start_date=${startTimestamp}&end_date=${endTimestamp}`
+HTTP Request:`GET /app/chains/:chain_id/blocks`
 
 Parameters: 
 | name | type | required | default |
@@ -923,7 +915,7 @@ Parameters:
 | end_date | number | false | null |
 
 Request Example:
-`GET /app/chains/isun/blocks?start_date=1680176231&end_date=1679978900`
+`GET /app/chains/8017/block?page=3&sort=SORTING.OLDEST&search=243&start_date=1706803200&end_date=1707494399.999`
 
 Response Example:
 
@@ -1039,21 +1031,22 @@ HTTP Request:
 
    `GET /app/chains/:chain_id/transactions`
 
-2. 根據使用者選擇的時間區間回傳 transactions data:
-
-   `GET /app/chains/:chain_id/transactions?start_date=${startTimestamp}&end_date=${endTimestamp}`
-
-3. 根據地址回傳交易歷史清單:
+2. 根據地址回傳交易歷史清單:
 
    `GET /app/chains/:chain_id/transactions?address=${address1},${address2},...`
 
 Parameters:
-
-1. `start_date` and `end_date` - optional\* (根據時間區間回傳資料)
-2. `address` - optional\* (根據地址回傳交易歷史清單)
+| name | type | required | default |
+| --- | --- | --- | --- |
+| page | number | false | null |
+| sort | string | false | null |
+| search | string | false | null |
+| start_date | number | false | null |
+| end_date | number | false | null |
+| address | string | false | null |
 
 Request Example:
-`GET /app/chains/isun/transactions?start_date=1680176231&end_date=1679978900`
+`GET /app/chains/8017/transactions?page=1&sort=SORTING.NEWEST&search=0345&start_date=1703174400&end_date=1704124799.999`
 
 Response Example:
 
