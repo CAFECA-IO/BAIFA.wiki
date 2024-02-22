@@ -991,42 +991,23 @@ Response Example:
 
 ```json
 [
-  {
-    "id": "916841",
-    "chainId": "btc",
-    "createdTimestamp": 1678057313,
-    "type": "Crypto Currency",
-    "status": "SUCCESS"
-  },
-  {
-    "id": "910237",
-    "chainId": "btc",
-    "createdTimestamp": 1681731057,
-    "type": "Evidence",
-    "status": "SUCCESS"
-  },
-  {
-    "id": "910237",
-    "chainId": "btc",
-    "createdTimestamp": 1683905718,
-    "type": "Crypto Currency",
-    "status": "SUCCESS"
-  },
-  {
-    "id": "919472",
-    "chainId": "btc",
-    "createdTimestamp": 1689732890,
-    "type": "Evidence",
-    "status": "FAILED"
-  },
-  {
-    "id": "911837",
-    "chainId": "btc",
-    "createdTimestamp": 1690209183,
-    "type": "Crypto Currency",
-    "status": "PENDING"
-  }
-  // ...other transactions
+  "transactions": [
+    {
+      "id": "0x0abc622f41379eaf2bd8846b5a5f5688848863192d899c8021af1ebc92a39f3c",
+      "chainId": "8017",
+      "createdTimestamp": 1703573042,
+      "type": "Create contract",
+      "status": "Success"
+    },
+    {
+      "id": "0xf540c41ed82ba27f0dba445eda51e729554bf5cb216c442cf3141cd56525c509",
+      "chainId": "8017",
+      "createdTimestamp": 1703573042,
+      "type": "Evidence",
+      "status": "Success"
+    }
+  ],
+  "totalPages": 1
 ]
 ```
 
