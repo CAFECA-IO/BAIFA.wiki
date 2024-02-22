@@ -976,9 +976,16 @@ Response Example:
 
 HTTP Request: `GET /app/chains/:chain_id/blocks/:block_id/transactions`
 
-Parameters: none
+Parameters: 
+| name | type | required | default |
+| --- | --- | --- | --- |
+| page | number | false | null |
+| sort | string | false | null |
+| search | string | false | null |
+| start_date | number | false | null |
+| end_date | number | false | null |
 
-Request Example: `GET /app/chains/btc/blocks/230021/transactions`
+Request Example: `GET /app/chains/8017/block/80802/transactions?page=1&sort=SORTING.NEWEST&search=0x`
 
 Response Example:
 
