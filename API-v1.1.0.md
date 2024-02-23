@@ -1130,9 +1130,9 @@ Response Example:
 
 HTTP Request: `GET /app/chains/:chain_id/addresses/:address_id/reviews`
 
-Parameters: none
+Parameters: `order` 
 
-Request Example: `GET /app/chains/btc/addresses/115588/reviews`
+Request Example: `GET /app/chains/btc/addresses/115588/reviews?order=asc`
 
 Response Example:
 
