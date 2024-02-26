@@ -905,7 +905,7 @@ Response Example:
 
 HTTP Request:`GET /app/chains/:chain_id/blocks`
 
-Parameters: 
+Parameters:
 | name | type | required | default |
 | --- | --- | --- | --- |
 | page | number | false | null |
@@ -976,7 +976,7 @@ Response Example:
 
 HTTP Request: `GET /app/chains/:chain_id/blocks/:block_id/transactions`
 
-Parameters: 
+Parameters:
 | name | type | required | default |
 | --- | --- | --- | --- |
 | page | number | false | null |
@@ -1130,7 +1130,7 @@ Response Example:
 
 HTTP Request: `GET /app/chains/:chain_id/addresses/:address_id/reviews`
 
-Parameters: `order` 
+Parameters: `order`
 
 Request Example: `GET /app/chains/btc/addresses/115588/reviews?order=asc`
 
@@ -1408,70 +1408,58 @@ Response Example:
 
 ```json
 {
-  "currencyId": "btc",
-  "currencyName": "Bitcoin",
-  "rank": 1,
-  "holderCount": 324,
-  "price": 27755.4,
-  "volumeIn24h": 14867304472,
-  "unit": "BTC",
-  "totalAmount": 19388600,
+  "currencyId": "0x0000000000000000000000000000000000000000",
+  "currencyName": "iSunCoin",
+  "chainId": "8017",
+  "rank": 0,
+  "holderCount": 0,
+  "price": 0,
+  "volumeIn24h": 0,
+  "unit": "ISC",
+  "totalAmount": "435,987.000000009313624320",
   "holders": [
     {
-      "addressId": "110029",
-      "holdingAmount": 248597,
-      "holdingPercentage": 1.28,
-      "publicTag": ["PUBLIC_TAG.BINANCE_COLDWALLET"]
-    },
-    {
-      "addressId": "110132",
-      "holdingAmount": 178010,
-      "holdingPercentage": 0.92,
-      "publicTag": ["PUBLIC_TAG.BINANCE_COLDWALLET"]
-    },
-    {
-      "addressId": "112840",
-      "holdingAmount": 117351,
-      "holdingPercentage": 0.61,
-      "publicTag": ["PUBLIC_TAG.UNKNOWN_USER"]
-    },
-    {
-      "addressId": "114007",
-      "holdingAmount": 93109,
-      "holdingPercentage": 0.48,
-      "publicTag": ["PUBLIC_TAG.UNKNOWN_USER"]
-    },
-    {
-      "addressId": "115588",
-      "holdingAmount": 62352,
-      "holdingPercentage": 0.32,
-      "publicTag": ["PUBLIC_TAG.UNKNOWN_USER"]
+      "addressId": "0xd26b3236c4f4e6df16b41eecf18a1c573abdb75e",
+      "holdingAmount": "19.999903801999551076",
+      "holdingPercentage": "0.00",
+      "holdingBarWidth": 0,
+      "publicTag": ["Unknown User"]
     }
-    // other holders
+    // ... other holders
   ],
-  "totalTransfers": 48010097,
-  "flaggingCount": 24,
-  "riskLevel": "HIGH_RISK",
+  "totalTransfers": 16,
+  "flagging": [
+    {
+      "id": "2",
+      "chainId": "8017",
+      "redFlagType": "3",
+      "createdTimestamp": 1708368924
+    }
+    // ... other flaggings
+  ],
+  "flaggingCount": 3,
+  "riskLevel": "Normal",
   "transactionHistoryData": [
     {
-      "id": "916841",
-      "chainId": "btc",
-      "createdTimestamp": 1679978987,
-      "from": [{ "type": "address", "address": "115588" }], // FIXME:address like 0x356f9537631A773Ab9069fEc25f74Cd884132776
-      "to": [{ "type": "contract", "address": "311382" }],
-      "type": "Evidence",
-      "status": "FAILED"
-    },
-    {
-      "id": "914025",
-      "chainId": "btc",
-      "createdTimestamp": 1687909392,
-      "from": [{ "type": "address", "address": "114007" }], // FIXME:address like 0x356f9537631A773Ab9069fEc25f74Cd884132776
-      "to": [{ "type": "contract", "address": "311025" }],
+      "id": "0x02af92b816ce7bfa1e338f0b1394c0e094d23eb3d262f5c20207a47c57c7aa1a",
+      "chainId": "8017",
+      "createdTimestamp": 1702615885,
+      "from": [
+        {
+          "type": "address",
+          "address": "0x048adee1b0e93b30f9f7b71f18b963ca9ba5de3b"
+        }
+      ],
+      "to": [
+        {
+          "type": "address",
+          "address": "0x87b966e36cc1f3a2b855ffff904f6f6acaaec1db"
+        }
+      ],
       "type": "Crypto Currency",
-      "status": "SUCCESS"
+      "status": "Success"
     }
-    // ...other transaction history
+    // ... other transactions history data
   ]
 }
 ```
@@ -1832,6 +1820,7 @@ Response Example:
   //...
 ]
 ```
+
 ## 026 - Get transaction history related to the evidence
 
 HTTP Request: `GET /app/chains/:chain_id/evidence/:evidence_id/transactions`
