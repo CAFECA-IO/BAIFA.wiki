@@ -908,7 +908,7 @@ HTTP Request:`GET /app/chains/:chain_id/blocks`
 Parameters:
 | name | type | required | default |
 | --- | --- | --- | --- |
-| page | number | false | null |
+| page | number | false | 0 |
 | sort | string | false | null |
 | search | string | false | null |
 | start_date | number | false | null |
@@ -979,7 +979,7 @@ HTTP Request: `GET /app/chains/:chain_id/blocks/:block_id/transactions`
 Parameters:
 | name | type | required | default |
 | --- | --- | --- | --- |
-| page | number | false | null |
+| page | number | false | 0 |
 | sort | string | false | null |
 | search | string | false | null |
 | start_date | number | false | null |
@@ -1026,7 +1026,7 @@ HTTP Request:
 Parameters:
 | name | type | required | default |
 | --- | --- | --- | --- |
-| page | number | false | null |
+| page | number | false | 0 |
 | sort | string | false | null |
 | search | string | false | null |
 | start_date | number | false | null |
@@ -1772,69 +1772,90 @@ Response Example:
 
 HTTP Request: `GET /app/chains/:chain_id/contracts/:contract_id/transactions`
 
-Parameters: `start_date`, `end_date`, `page`
+Parameters: 
+| name | type | required | default |
+| --- | --- | --- | --- |
+| page | number | false | 0 |
+| sort | string | false | null |
+| search | string | false | null |
+| start_date | number | false | null |
+| end_date | number | false | null |
 
-Request Example: `GET /app/chains/8017/contracts/330029/transactions`
+Request Example: `GET /app/chains/8017/contracts/0xff8662d2998c372611d1c541c6ebf638f872c1a0/transactions?page=1&sort=SORTING.OLDEST&search=00&start_date=1706112000&end_date=1706284799`
 
 Response Example:
 
 ```json
-[
-  {
-    "id": "2161",
-    "chainId": "8017",
-    "createdTimestamp": 1704959686,
-    "from": [
-      {
-        "type": "address",
-        "address": "0x2390b5b1da7a78266111143d503d50c4636f5680"
-      }
-    ],
-    "to": [
-      {
-        "type": "address",
-        "address": "0x2390b5b1da7a78266111143d503d50c4636f5680"
-      }
-    ],
-    "type": "contract",
-    "status": "Success"
-  }
-  //...
-]
+{
+  "transactions": [
+    {
+      "id": "0x0c0cb8c17d0f682705d4aab4c50546b123a39d850ac44500172c480e4be468e4",
+      "chainId": "8017",
+      "createdTimestamp": 1706259947,
+      "from": [
+        {
+          "type": "address",
+          "address": "0x2390b5b1da7a78266111143d503d50c4636f5680"
+        }
+      ],
+      "to": [
+        {
+          "type": "contract",
+          "address": "0x2390b5b1da7a78266111143d503d50c4636f5680"
+        }
+      ],
+      "type": "Evidence",
+      "status": "Success"
+    },
+  ],
+  "totalPages": 1,
+  "transactionCount": 9
+}
 ```
 
 ## 026 - Get transaction history related to the evidence
 
 HTTP Request: `GET /app/chains/:chain_id/evidence/:evidence_id/transactions`
 
-Parameters: `start_date`, `end_date`, `page`
+Parameters: 
+| name | type | required | default |
+| --- | --- | --- | --- |
+| page | number | false | 0 |
+| sort | string | false | null |
+| search | string | false | null |
+| start_date | number | false | null |
+| end_date | number | false | null |
 
-Request Example: `GET /app/chains/8017/evidence/c53eef459e9/transactions`
+Request Example: `GET /app/chains/8017/evidence/d18e924434d2adf969e0f1ffa16b3c9312976012/transactions?page=1&sort=SORTING.NEWEST&search=89&start_date=1706889600&end_date=1707580799`
 
 Response Example:
 
 ```json
-[
-  {
-    "id": "1309",
-    "chainId": "8017",
-    "createdTimestamp": 1707295109,
-    "from": [
-      {
-        "type": "address",
-        "address": "0x2390b5b1da7a78266111143d503d50c4636f5680"
-      }
-    ],
-    "to": [
-      {
-        "type": "address",
-        "address": "0x2390b5b1da7a78266111143d503d50c4636f5680"
-      }
-    ],
-    "type": "Evidence",
-    "status": "Success"
-  }
-]
+{
+  "transactions": [
+    {
+      "id": "0xa29b3a7d6cbf02239f8c7ba0b8ea5ed067a22749ce9e8057be5d10543641669a",
+      "chainId": "8017",
+      "createdTimestamp": 1703568734,
+      "from": [
+        {
+          "type": "address",
+          "address": "0x2390b5b1da7a78266111143d503d50c4636f5680"
+        }
+      ],
+      "to": [
+        {
+          "type": "contract",
+          "address": "0x2390b5b1da7a78266111143d503d50c4636f5680"
+        }
+      ],
+      "type": "Evidence",
+      "status": "Success"
+    }
+  ],
+  "totalPages": 1,
+  "transactionCount": 1
+}
 ```
 
 ## 027 - Get review list related to the address
