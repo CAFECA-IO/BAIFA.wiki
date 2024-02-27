@@ -1363,36 +1363,18 @@ Response Example:
 ```json
 [
   {
-    "currencyId": "btc",
-    "currencyName": "Bitcoin",
-    "rank": 1,
-    "riskLevel": "HIGH_RISK"
+    "currencyId": "0xc2309548b0de027e22c25e714205321750ce909d",
+    "currencyName": "iSunCoin TWD",
+    "rank": 0,
+    "riskLevel": "Normal"
   },
   {
-    "currencyId": "eth",
-    "currencyName": "Ethereum",
-    "rank": 2,
-    "riskLevel": "MEDIUM_RISK"
-  },
-  {
-    "currencyId": "isun",
-    "currencyName": "iSunCloud",
-    "rank": 3,
-    "riskLevel": "LOW_RISK"
-  },
-  {
-    "currencyId": "usdt",
-    "currencyName": "Tether",
-    "rank": 4,
-    "riskLevel": "MEDIUM_RISK"
-  },
-  {
-    "currencyId": "bnb",
-    "currencyName": "Binace Coin",
-    "rank": 5,
-    "riskLevel": "LOW_RISK"
+    "currencyId": "0x0000000000000000000000000000000000000000",
+    "currencyName": "iSunCoin",
+    "rank": 0,
+    "riskLevel": "Normal"
   }
-  // other currencies
+  // ... other currencies
 ]
 ```
 
