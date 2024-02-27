@@ -1460,32 +1460,25 @@ Response Example:
 ```json
 [
   {
-    "id": "1183720028",
-    "chainId": "btc",
-    "chainName": "Bitcoin",
-    "redFlagType": "RED_FLAG_DETAIL_PAGE.FLAG_TYPE_MULTIPLE_RECEIVES",
-    "createdTimestamp": 1679099781
+    "id": "4",
+    "chainId": "8017",
+    "chainName": "iSunCoin",
+    "redFlagType": "With Gambling Site",
+    "createdTimestamp": 1708568924
   },
   {
-    "id": "1132480029",
-    "chainId": "btc",
-    "chainName": "Bitcoin",
-    "redFlagType": "RED_FLAG_DETAIL_PAGE.FLAG_TYPE_LARGE_WITHDRAW",
-    "createdTimestamp": 1682172429
+    "id": "2",
+    "chainId": "8017",
+    "chainName": "iSunCoin",
+    "redFlagType": "With Mixing Service",
+    "createdTimestamp": 1708368924
   },
   {
-    "id": "1182740004",
-    "chainId": "btc",
-    "chainName": "Bitcoin",
-    "redFlagType": "RED_FLAG_DETAIL_PAGE.FLAG_TYPE_BLACK_LIST",
-    "createdTimestamp": 1689427103
-  },
-  {
-    "id": "1192830192",
-    "chainId": "btc",
-    "chainName": "Bitcoin",
-    "redFlagType": "RED_FLAG_DETAIL_PAGE.FLAG_TYPE_MIXING_SERVICE",
-    "createdTimestamp": 1689424291
+    "id": "1",
+    "chainId": "8017",
+    "chainName": "iSunCoin",
+    "redFlagType": "Multiple Receives",
+    "createdTimestamp": 1707954536
   }
   // ... other red flags
 ]
@@ -1772,7 +1765,7 @@ Response Example:
 
 HTTP Request: `GET /app/chains/:chain_id/contracts/:contract_id/transactions`
 
-Parameters: 
+Parameters:
 | name | type | required | default |
 | --- | --- | --- | --- |
 | page | number | false | 0 |
@@ -1806,7 +1799,7 @@ Response Example:
       ],
       "type": "Evidence",
       "status": "Success"
-    },
+    }
   ],
   "totalPages": 1,
   "transactionCount": 9
@@ -1817,7 +1810,7 @@ Response Example:
 
 HTTP Request: `GET /app/chains/:chain_id/evidence/:evidence_id/transactions`
 
-Parameters: 
+Parameters:
 | name | type | required | default |
 | --- | --- | --- | --- |
 | page | number | false | 0 |
