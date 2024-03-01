@@ -1683,9 +1683,9 @@ Response Example:
 
 HTTP Request: `GET /app/chains/:chain_id/addresses/:address_id/transactions`
 
-Parameters: `order`, `page`, `offset`, `start_date` (timestamp in sec), `end_date` (timestamp in sec) are optional
+Parameters: `order`, `page`, `offset`, `start_date` (timestamp in sec), `end_date` (timestamp in sec), `search` are optional
 
-Request Example: `GET /app/chains/btc/addresses/110132/transactions?order=desc&page=1&offset=10`
+Request Example: `GET /app/chains/btc/addresses/110132/transactions?order=desc&page=1&offset=10&search=7aa&start_date=1707840000&end_date=1708099199.999`
 
 Response Example:
 
@@ -1727,9 +1727,9 @@ Response Example:
 
 HTTP Request: `GET /app/chains/:chain_id/addresses/:address_id/produced_blocks`
 
-Parameters: `order`, `page`, `offset`, `start_date` (timestamp in sec), `end_date` (timestamp in sec) are optional
+Parameters: `order`, `page`, `offset`, `start_date` (timestamp in sec), `end_date` (timestamp in sec), `search` are optional
 
-Request Example: `GET /app/chains/btc/addresses/110132/produced_blocks?order=desc&page=1&offset=10`
+Request Example: `GET /app/chains/btc/addresses/110132/produced_blocks?order=desc&page=1&offset=10&search=436662&start_date=1707926400&end_date=1708099199.999`
 
 Response Example:
 
