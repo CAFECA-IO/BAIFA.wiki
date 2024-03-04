@@ -1184,44 +1184,43 @@ Response Example:
 
 HTTP Request: `GET /app/chains/:chain_id/addresses/:address_id/red_flags`
 
-Parameters: none
+Parameters: `order`, `page`, `offset`, `start_date` (timestamp in sec), `end_date` (timestamp in sec), `search` are optional
 
-Request Example: `GET /app/chains/btc/addresses/115588/red_flags`
+Request Example: `GET /app/chains/btc/addresses/115588/red_flags?search=0x2390b5b1da7a78266111143d503d50c4636f5680&start_date=&end_date=&order=desc&page=1&offset=10&type=With%20Black%20List`
 
 Response Example:
 
 ```json
-[
-  {
-    "id": "1300200001",
-    "chainId": "isun",
-    "chainName": "iSunCloud",
-    "redFlagType": "RED_FLAG_DETAIL_PAGE.FLAG_TYPE_MULTIPLE_WITHDRAW",
-    "createdTimestamp": 1679978900
-  },
-  {
-    "id": "1300200002",
-    "chainId": "isun",
-    "chainName": "iSunCloud",
-    "redFlagType": "RED_FLAG_DETAIL_PAGE.FLAG_TYPE_MULTIPLE_RECEIVES",
-    "createdTimestamp": 1680183194
-  },
-  {
-    "id": "1300200003",
-    "chainId": "isun",
-    "chainName": "iSunCloud",
-    "redFlagType": "RED_FLAG_DETAIL_PAGE.FLAG_TYPE_LARGE_WITHDRAW",
-    "createdTimestamp": 1682194724
-  },
-  {
-    "id": "1300200004",
-    "chainId": "isun",
-    "chainName": "iSunCloud",
-    "redFlagType": "RED_FLAG_DETAIL_PAGE.FLAG_TYPE_LARGE_WITHDRAW",
-    "createdTimestamp": 1682729103
-  }
-  // ... other red flags
-]
+{
+    "redFlagCount": 1,
+    "totalPage": 1,
+    "redFlagData": [
+        {
+            "id": "1",
+            "chainId": "8017",
+            "addressId": "0x048adee1b0e93b30f9f7b71f18b963ca9ba5de3b",
+            "redFlagType": "With Black List",
+            "createdTimestamp": 1706995149,
+            "interactedAddresses": [
+                {
+                    "id": "0x048adee1b0e93b30f9f7b71f18b963ca9ba5de3b",
+                    "chainId": "8017"
+                },
+                {
+                    "id": "0x2390b5b1da7a78266111143d503d50c4636f5680",
+                    "chainId": "8017"
+                }
+            ]
+        }
+    ],
+    "allRedFlagTypes": [
+        "With Black List",
+        "Large Withdraw",
+        "With Gambling Site",
+        "Multiple Withdraw",
+        "Multiple Receives"
+    ]
+}
 ```
 
 ## 014 - Interactions from an address
