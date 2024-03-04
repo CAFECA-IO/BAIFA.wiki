@@ -1497,84 +1497,31 @@ Response Example:
 ```json
 [
   {
-    "id": "1",
+    "id": "3",
     "chainId": "8017",
-    "createdTimestamp": 1707440949,
-    "address": "0x048adee1b0e93b30f9f7b71f18b963ca9ba5de3b",
-    "tagName": "hacker",
-    "tagType": "9",
-    "targetType": "1",
-    "latestActiveTime": 1708056329
+    "createdTimestamp": 1709579473,
+    "address": "0x044f9b94eb9b4149300b91702c346f26137b7c20",
+    "tagName": "Mixer",
+    "targetType": "contract",
+    "latestActiveTime": 1702616831
   },
   {
     "id": "2",
     "chainId": "8017",
-    "createdTimestamp": 1707531010,
+    "createdTimestamp": 1709579473,
     "address": "0x2390b5b1da7a78266111143d503d50c4636f5680",
-    "tagName": "hacker",
-    "tagType": "9",
-    "targetType": "1",
-    "latestActiveTime": 1707295109
+    "tagName": "Thief",
+    "targetType": "address",
+    "latestActiveTime": 1709278572
   },
   {
-    "id": "3",
+    "id": "1",
     "chainId": "8017",
-    "createdTimestamp": 1707621071,
-    "address": "0x2390b5b1da7a78266111143d503d50c4636f5680",
-    "tagName": "thief",
-    "tagType": "9",
-    "targetType": "1",
-    "latestActiveTime": 1707295109
-  },
-  {
-    "id": "4",
-    "chainId": "8017",
-    "createdTimestamp": 1707711132,
-    "address": "0x87b966e36cc1f3a2b855ffff904f6f6acaaec1db",
-    "tagName": "thief",
-    "tagType": "9",
-    "targetType": "1",
-    "latestActiveTime": 1706063789
-  },
-  {
-    "id": "5",
-    "chainId": "8017",
-    "createdTimestamp": 1707801193,
-    "address": "0x87b966e36cc1f3a2b855ffff904f6f6acaaec1db",
-    "tagName": "hacker",
-    "tagType": "9",
-    "targetType": "1",
-    "latestActiveTime": 1706063789
-  },
-  {
-    "id": "6",
-    "chainId": "8017",
-    "createdTimestamp": 1707891254,
-    "address": "0xe9a4d3f2439d0fbfe3898afcdb7dbefc92bd5c6f",
-    "tagName": "hacker",
-    "tagType": "9",
-    "targetType": "1",
-    "latestActiveTime": 1703064896
-  },
-  {
-    "id": "7",
-    "chainId": "8017",
-    "createdTimestamp": 1707981315,
-    "address": "0xd26b3236c4f4e6df16b41eecf18a1c573abdb75e",
-    "tagName": "hacker",
-    "tagType": "9",
-    "targetType": "1",
-    "latestActiveTime": 1703582591
-  },
-  {
-    "id": "8",
-    "chainId": "8017",
-    "createdTimestamp": 1708034766,
-    "address": "0xd26b3236c4f4e6df16b41eecf18a1c573abdb75e",
-    "tagName": "thief",
-    "tagType": "9",
-    "targetType": "1",
-    "latestActiveTime": 1703582591
+    "createdTimestamp": 1708379473,
+    "address": "0x048adee1b0e93b30f9f7b71f18b963ca9ba5de3b",
+    "tagName": "Hacker",
+    "targetType": "address",
+    "latestActiveTime": 1708056329
   }
   // ...other blacklisted addresses
 ]
