@@ -750,9 +750,9 @@ Response Example:
 
 HTTP Request: `GET /app/search?search_input=${searchInput}`
 
-Parameters: `search_input` - required\*
+Parameters: `search_input` - required\*, `order`, `page`, `offset`, `start_date` (timestamp in sec), `end_date` (timestamp in sec), `search` are optional
 
-Request Example: `GET /app/search?search_input=10`
+Request Example: `GET /app/search?search_input=0x048&start_date=1704902400&end_date=1705593599.999&order=desc&page=1&offset=10&type=TRANSACTION`
 
 Response Example:
 
