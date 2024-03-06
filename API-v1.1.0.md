@@ -750,92 +750,83 @@ Response Example:
 
 HTTP Request: `GET /app/search?search_input=${searchInput}`
 
-Parameters: `search_input` - required\*, `order`, `page`, `offset`, `start_date` (timestamp in sec), `end_date` (timestamp in sec), `search` are optional
+Parameters: `search_input` - required\*, `order`, `page`, `offset`, `start_date` (timestamp in sec), `end_date` (timestamp in sec), `type` are optional
 
-Request Example: `GET /app/search?search_input=0x048&start_date=1704902400&end_date=1705593599.999&order=desc&page=1&offset=10&type=TRANSACTION`
+Request Example: `GET /app/search?search_input=0x044&start_date=&end_date=&order=desc&page=1&offset=10&type=ALL`
 
 Response Example:
 
 ```json
-[
-  {
-    "type": "BLOCK",
-    "data": {
-      "id": "210018",
-      "chainId": "btc",
-      "createdTimestamp": 1665798400,
-      "stability": "MEDIUM"
-    }
-  },
-  {
-    "type": "ADDRESS",
-    "data": {
-      "id": "148208",
-      "chainId": "usdt",
-      "createdTimestamp": 1682940241,
-      "address": "0x278432201",
-      "flaggingCount": 10,
-      "riskLevel": "MEDIUM_RISK"
-    }
-  },
-  {
-    "type": "CONTRACT",
-    "data": {
-      "id": "314839",
-      "chainId": "btc",
-      "createdTimestamp": 1681918401,
-      "contractAddress": "0x444357813"
-    }
-  },
-  {
-    "type": "EVIDENCE",
-    "data": {
-      "id": "528401",
-      "chainId": "eth",
-      "createdTimestamp": 1680421348,
-      "evidenceAddress": "0x898765432"
-    }
-  },
-  {
-    "type": "TRANSACTION",
-    "data": {
-      "id": "924044",
-      "chainId": "eth",
-      "createdTimestamp": 1684482143,
-      "hash": "0x213456789"
-    }
-  },
-  {
-    "type": "BLACKLIST",
-    "data": {
-      "id": "142523",
-      "chainId": "usdt",
-      "createdTimestamp": 1684801889,
-      "address": "0x270183713",
-      "publicTag": ["PUBLIC_TAG.HACKER"]
-    }
-  },
-  {
-    "type": "RED_FLAG",
-    "data": {
-      "id": "1138290086",
-      "chainId": "btc",
-      "createdTimestamp": 1689244021,
-      "interactedAddresses": [
+{
+    "type": "ALL",
+    "count": 6,
+    "totalPage": 1,
+    "data": [
         {
-          "id": "122134",
-          "chainId": "eth"
+            "type": "TRANSACTION",
+            "data": {
+                "id": "4756",
+                "chainId": "8017",
+                "createdTimestamp": 1709278496,
+                "hash": "0x044ab1bf407a375b0de6e4a41d8f87330fd88bb975b2eece3f80c0831b619033"
+            }
         },
         {
-          "id": "134325",
-          "chainId": "usdt"
+            "type": "TRANSACTION",
+            "data": {
+                "id": "4654",
+                "chainId": "8017",
+                "createdTimestamp": 1709262623,
+                "hash": "0x044098eb43777dd6b16df8aaa156b1a8414ec2a89bbc1e022e2dc3076b8d3c52"
+            }
+        },
+        {
+            "type": "CONTRACT",
+            "data": {
+                "id": "1052",
+                "chainId": "8017",
+                "createdTimestamp": 1702616831,
+                "contractAddress": "0x044f9b94eb9b4149300b91702c346f26137b7c20"
+            }
+        },
+        {
+            "type": "BLACKLIST",
+            "data": {
+                "id": "12",
+                "chainId": "8017",
+                "createdTimestamp": 1709534490,
+                "address": "0x044f9b94eb9b4149300b91702c346f26137b7c20",
+                "targetType": "contract",
+                "latestActiveTime": 0,
+                "tagName": "Mixer"
+            }
+        },
+        {
+            "type": "BLACKLIST",
+            "data": {
+                "id": "7",
+                "chainId": "8017",
+                "createdTimestamp": 1708579600,
+                "address": "0x044f9b94eb9b4149300b91702c346f26137b7c20",
+                "targetType": "contract",
+                "latestActiveTime": 0,
+                "tagName": "Mixer"
+            }
+        },
+        {
+            "type": "BLACKLIST",
+            "data": {
+                "id": "3",
+                "chainId": "8017",
+                "createdTimestamp": 1702589400,
+                "address": "0x044f9b94eb9b4149300b91702c346f26137b7c20",
+                "targetType": "contract",
+                "latestActiveTime": 0,
+                "tagName": "Mixer"
+            }
         }
-      ],
-      "redFlagType": "RED_FLAG_DETAIL_PAGE.FLAG_TYPE_MULTIPLE_RECEIVES"
-    }
-  }
-  // ... other result
-]
+    ]
+}
 ```
 
 ## 004 - Get data from chains
