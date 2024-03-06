@@ -1192,34 +1192,28 @@ Response Example:
 
 ```json
 {
-    "redFlagCount": 1,
-    "totalPage": 1,
-    "redFlagData": [
+  "redFlagCount": 1,
+  "totalPage": 1,
+  "redFlagData": [
+    {
+      "id": "1",
+      "chainId": "8017",
+      "addressId": "0x048adee1b0e93b30f9f7b71f18b963ca9ba5de3b",
+      "redFlagType": "With Black List",
+      "createdTimestamp": 1706995149,
+      "interactedAddresses": [
         {
-            "id": "1",
-            "chainId": "8017",
-            "addressId": "0x048adee1b0e93b30f9f7b71f18b963ca9ba5de3b",
-            "redFlagType": "With Black List",
-            "createdTimestamp": 1706995149,
-            "interactedAddresses": [
-                {
-                    "id": "0x048adee1b0e93b30f9f7b71f18b963ca9ba5de3b",
-                    "chainId": "8017"
-                },
-                {
-                    "id": "0x2390b5b1da7a78266111143d503d50c4636f5680",
-                    "chainId": "8017"
-                }
-            ]
+          "id": "0x048adee1b0e93b30f9f7b71f18b963ca9ba5de3b",
+          "chainId": "8017"
+        },
+        {
+          "id": "0x2390b5b1da7a78266111143d503d50c4636f5680",
+          "chainId": "8017"
         }
-    ],
-    "allRedFlagTypes": [
-        "With Black List",
-        "Large Withdraw",
-        "With Gambling Site",
-        "Multiple Withdraw",
-        "Multiple Receives"
-    ]
+      ]
+    }
+  ],
+  "allRedFlagTypes": ["With Black List", "Large Withdraw", "With Gambling Site", "Multiple Withdraw", "Multiple Receives"]
 }
 ```
 
@@ -1485,45 +1479,52 @@ Response Example:
 
 ## 020 - Get data from blacklist
 
-HTTP Request: `GET /app/blacklist`
+HTTP Request:
 
-Parameters: none
+1. `GET /app/blacklist`
+2. `GET /app/blacklist?page=1&sort=SORTING.NEWEST&search=&tag=`
+
+Parameters: page / sort / search / tag
 
 Request Example: `GET /app/blacklist`
 
 Response Example:
 
 ```json
-[
-  {
-    "id": "3",
-    "chainId": "8017",
-    "createdTimestamp": 1709579473,
-    "address": "0x044f9b94eb9b4149300b91702c346f26137b7c20",
-    "tagName": "Mixer",
-    "targetType": "contract",
-    "latestActiveTime": 1702616831
-  },
-  {
-    "id": "2",
-    "chainId": "8017",
-    "createdTimestamp": 1709579473,
-    "address": "0x2390b5b1da7a78266111143d503d50c4636f5680",
-    "tagName": "Thief",
-    "targetType": "address",
-    "latestActiveTime": 1709278572
-  },
-  {
-    "id": "1",
-    "chainId": "8017",
-    "createdTimestamp": 1708379473,
-    "address": "0x048adee1b0e93b30f9f7b71f18b963ca9ba5de3b",
-    "tagName": "Hacker",
-    "targetType": "address",
-    "latestActiveTime": 1708056329
-  }
-  // ...other blacklisted addresses
-]
+{
+  "blacklist": [
+    {
+      "id": "2",
+      "chainId": "8017",
+      "createdTimestamp": 1702579473,
+      "address": "0x2390b5b1da7a78266111143d503d50c4636f5680",
+      "tagName": "Thief",
+      "targetType": "address",
+      "latestActiveTime": 1709278572
+    },
+    {
+      "id": "5",
+      "chainId": "8017",
+      "createdTimestamp": 1704379473,
+      "address": "0x048adee1b0e93b30f9f7b71f18b963ca9ba5de3b",
+      "tagName": "Hacker",
+      "targetType": "address",
+      "latestActiveTime": 1708056329
+    },
+    {
+      "id": "3",
+      "chainId": "8017",
+      "createdTimestamp": 1702589400,
+      "address": "0x044f9b94eb9b4149300b91702c346f26137b7c20",
+      "tagName": "Mixer",
+      "targetType": "contract",
+      "latestActiveTime": 1702616831
+    }
+    // ...other blacklisted addresses
+  ],
+  "totalPages": 3,
+  "tagNameOptions": ["Thief", "Mixer", "Hacker"]
+}
 ```
 
 ## 021 - Get all red flags data
