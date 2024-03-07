@@ -1841,19 +1841,35 @@ Body:
   "content": "message content",
   "stars": // 0,1,2,3,4,5
   "author_address": "user wallet address",
-  "transaction": "transaction_id" // ??
+  "transaction": "transaction_id"
 }
 ```
 
 Request Example: `Post /app/chains/8017/addresses/0x1234/review_data`
 
+Body Example:
+```json
+{
+  "target": "0x1234",
+  "target_type": "0",  // address
+  "content": "黃金達人",
+  "stars": 3, // 0,1,2,3,4,5
+  "author_address": "0x5678",
+  "transaction": "0x1688888" 
+}
+```
+
 Response Example:
 
 ```json
 {
-  "content": "message content",
-  "stars": // 0,1,2,3,4,5
-  "author_address": "user wallet address",
-  "transaction": "transaction_id"
+  "message": "Review created successfully",
+  "data": {
+     "content": "黃金達人",
+     "stars": 3,
+     "author_address": "0x5678",
+     "created_timestamp": 1709796384633,
+     "transaction": "0x1688888"
+  }
 }
 ```
