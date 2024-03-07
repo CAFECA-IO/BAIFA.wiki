@@ -1827,3 +1827,33 @@ Response Example:
   }
 ]
 ```
+
+## 028 - Post review data related to the address
+
+HTTP Request: `Post /app/chains/:chain_id/addresses/:address_id/review_data`
+
+Body: 
+
+```json
+{
+  "target": "address_id",
+  "target_type": "0",  // address
+  "content": "message content",
+  "stars": // 0,1,2,3,4,5
+  "author_address": "user wallet address",
+  "transaction": "transaction_id" // ??
+}
+```
+
+Request Example: `Post /app/chains/8017/addresses/0x1234/review_data`
+
+Response Example:
+
+```json
+{
+  "content": "message content",
+  "stars": // 0,1,2,3,4,5
+  "author_address": "user wallet address",
+  "transaction": "transaction_id"
+}
+```
