@@ -758,74 +758,74 @@ Response Example:
 
 ```json
 {
-    "type": "ALL",
-    "count": 6,
-    "totalPage": 1,
-    "data": [
-        {
-            "type": "TRANSACTION",
-            "data": {
-                "id": "4756",
-                "chainId": "8017",
-                "createdTimestamp": 1709278496,
-                "hash": "0x044ab1bf407a375b0de6e4a41d8f87330fd88bb975b2eece3f80c0831b619033"
-            }
-        },
-        {
-            "type": "TRANSACTION",
-            "data": {
-                "id": "4654",
-                "chainId": "8017",
-                "createdTimestamp": 1709262623,
-                "hash": "0x044098eb43777dd6b16df8aaa156b1a8414ec2a89bbc1e022e2dc3076b8d3c52"
-            }
-        },
-        {
-            "type": "CONTRACT",
-            "data": {
-                "id": "1052",
-                "chainId": "8017",
-                "createdTimestamp": 1702616831,
-                "contractAddress": "0x044f9b94eb9b4149300b91702c346f26137b7c20"
-            }
-        },
-        {
-            "type": "BLACKLIST",
-            "data": {
-                "id": "12",
-                "chainId": "8017",
-                "createdTimestamp": 1709534490,
-                "address": "0x044f9b94eb9b4149300b91702c346f26137b7c20",
-                "targetType": "contract",
-                "latestActiveTime": 0,
-                "tagName": "Mixer"
-            }
-        },
-        {
-            "type": "BLACKLIST",
-            "data": {
-                "id": "7",
-                "chainId": "8017",
-                "createdTimestamp": 1708579600,
-                "address": "0x044f9b94eb9b4149300b91702c346f26137b7c20",
-                "targetType": "contract",
-                "latestActiveTime": 0,
-                "tagName": "Mixer"
-            }
-        },
-        {
-            "type": "BLACKLIST",
-            "data": {
-                "id": "3",
-                "chainId": "8017",
-                "createdTimestamp": 1702589400,
-                "address": "0x044f9b94eb9b4149300b91702c346f26137b7c20",
-                "targetType": "contract",
-                "latestActiveTime": 0,
-                "tagName": "Mixer"
-            }
-        }
-    ]
+  "type": "ALL",
+  "count": 6,
+  "totalPage": 1,
+  "data": [
+    {
+      "type": "TRANSACTION",
+      "data": {
+        "id": "4756",
+        "chainId": "8017",
+        "createdTimestamp": 1709278496,
+        "hash": "0x044ab1bf407a375b0de6e4a41d8f87330fd88bb975b2eece3f80c0831b619033"
+      }
+    },
+    {
+      "type": "TRANSACTION",
+      "data": {
+        "id": "4654",
+        "chainId": "8017",
+        "createdTimestamp": 1709262623,
+        "hash": "0x044098eb43777dd6b16df8aaa156b1a8414ec2a89bbc1e022e2dc3076b8d3c52"
+      }
+    },
+    {
+      "type": "CONTRACT",
+      "data": {
+        "id": "1052",
+        "chainId": "8017",
+        "createdTimestamp": 1702616831,
+        "contractAddress": "0x044f9b94eb9b4149300b91702c346f26137b7c20"
+      }
+    },
+    {
+      "type": "BLACKLIST",
+      "data": {
+        "id": "12",
+        "chainId": "8017",
+        "createdTimestamp": 1709534490,
+        "address": "0x044f9b94eb9b4149300b91702c346f26137b7c20",
+        "targetType": "contract",
+        "latestActiveTime": 0,
+        "tagName": "Mixer"
+      }
+    },
+    {
+      "type": "BLACKLIST",
+      "data": {
+        "id": "7",
+        "chainId": "8017",
+        "createdTimestamp": 1708579600,
+        "address": "0x044f9b94eb9b4149300b91702c346f26137b7c20",
+        "targetType": "contract",
+        "latestActiveTime": 0,
+        "tagName": "Mixer"
+      }
+    },
+    {
+      "type": "BLACKLIST",
+      "data": {
+        "id": "3",
+        "chainId": "8017",
+        "createdTimestamp": 1702589400,
+        "address": "0x044f9b94eb9b4149300b91702c346f26137b7c20",
+        "targetType": "contract",
+        "latestActiveTime": 0,
+        "tagName": "Mixer"
+      }
+    }
+  ]
 }
 ```
 
@@ -1523,8 +1523,9 @@ Response Example:
 HTTP Request:
 
 - `GET /app/red_flags`
+- `GET /app/red_flags?page=1&sort=SORTING.NEWEST&search=&flag=&start_date=0&end_date=0`
 
-Parameters: none
+Parameters: `page`, `sort`, `search`, `flag`, `start_date` (timestamp in sec), `end_date` (timestamp in sec)
 
 Request Example:
 
@@ -1533,37 +1534,40 @@ Request Example:
 Response Example:
 
 ```json
-[
-  {
-    "id": "1223724980",
-    "chainId": "eth",
-    "chainName": "Ethereum",
-    "redFlagType": "RED_FLAG_DETAIL_PAGE.FLAG_TYPE_LARGE_TRANSFER",
-    "createdTimestamp": 1677769870
-  },
-  {
-    "id": "1132480029",
-    "chainId": "btc",
-    "chainName": "Bitcoin",
-    "redFlagType": "RED_FLAG_DETAIL_PAGE.FLAG_TYPE_LARGE_WITHDRAW",
-    "createdTimestamp": 1682172429
-  },
-  {
-    "id": "1468697785",
-    "chainId": "usdt",
-    "chainName": "Tether",
-    "redFlagType": "RED_FLAG_DETAIL_PAGE.FLAG_TYPE_GAMBLING_SITE",
-    "createdTimestamp": 1686548904
-  },
-  {
-    "id": "1378976701",
-    "chainId": "isun",
-    "chainName": "iSunCloud",
-    "redFlagType": "RED_FLAG_DETAIL_PAGE.FLAG_TYPE_LARGE_DEPOSIT",
-    "createdTimestamp": 1690657412
+{
+  "redFlagData": [
+    {
+      "id": "15",
+      "chainId": "8017",
+      "chainName": "iSunChain",
+      "redFlagType": "Multiple Receives",
+      "createdTimestamp": 1709198364
+    }
+    // ... other red flags
+  ],
+  "totalPages": 3,
+  "allRedFlagTypes": [
+    "With Black List",
+    "With Mixing Service",
+    "Large Withdraw",
+    "With Gambling Site",
+    "Large Deposit",
+    "Multiple Receives",
+    "Multiple Withdraw"
+  ],
+  "redFlagTypeCodeMeaningObj": {
+    "0": "Multiple Transfer",
+    "1": "Multiple Receives",
+    "2": "Large Deposit",
+    "3": "With Mixing Service",
+    "4": "Multiple Withdraw",
+    "5": "With Gambling Site",
+    "6": "Large Withdraw",
+    "7": "With Black List",
+    "8": "With Darknet",
+    "9": "Large Transfer"
   }
-  // ... other red flags
-]
+}
 ```
 
 ## 022 - Get data from a red flag
