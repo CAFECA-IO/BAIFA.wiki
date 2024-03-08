@@ -1336,30 +1336,37 @@ Response Example:
 
 ## 017 - Get data from currencies
 
-HTTP Request: `GET /app/currencies`
+HTTP Request:
+
+1. `GET /app/currencies`
+2. `GET /app/currencies?page=1&sort=asc&search=&type=`
 
 Parameters: none
 
-Request Example: `GET /app/currencies`
+Request Example: `GET /app/currencies?page=1&sort=asc&search=&type=`
 
 Response Example:
 
 ```json
-[
-  {
-    "currencyId": "0xc2309548b0de027e22c25e714205321750ce909d",
-    "currencyName": "iSunCoin TWD",
-    "rank": 0,
-    "riskLevel": "Normal"
-  },
-  {
-    "currencyId": "0x0000000000000000000000000000000000000000",
-    "currencyName": "iSunCoin",
-    "rank": 0,
-    "riskLevel": "Normal"
-  }
-  // ... other currencies
-]
+{
+  "currencies": [
+    {
+      "currencyId": "0x0000000000000000000000000000000000000000",
+      "currencyName": "iSunCoin",
+      "rank": 0,
+      "riskLevel": "Normal"
+    },
+    {
+      "currencyId": "0xc035f74413c02433cabef9fe072d35f8f2f1cac6",
+      "currencyName": "iSunCoin HKD",
+      "rank": 0,
+      "riskLevel": "Normal"
+    }
+    // ... other currencies
+  ],
+  "totalPages": 1,
+  "currencyTypes": ["iSunCoin", "iSunCoin HKD", "iSunCoin JPY", "iSunCoin TWD", "iSunCoin USD"]
+}
 ```
 
 ## 018 - Get data from a currency
