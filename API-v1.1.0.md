@@ -750,7 +750,21 @@ Response Example:
 
 HTTP Request: `GET /app/search?search_input=${searchInput}`
 
-Parameters: `search_input` - required\*, `order`, `page`, `offset`, `start_date` (timestamp in sec), `end_date` (timestamp in sec), `type` are optional
+Parameters: 
+
+
+name | type | required | default
+-- | -- | -- | --
+searchInput | string | TRUE |  
+page | number | FALSE | 1
+offset | number | FALSE | 10
+sort | string | FALSE | null
+type | ISearchType | FALSE | SearchType.ALL
+start_date | number | FALSE | null
+end_date | number | FALSE | null
+
+
+<!-- notionvc: 04d39d66-a923-4fa2-8625-f0a9f896d4a0 -->
 
 Request Example: `GET /app/search?search_input=0x044&start_date=&end_date=&order=desc&page=1&offset=10&type=ALL`
 
@@ -1121,7 +1135,15 @@ Response Example:
 
 HTTP Request: `GET /app/chains/:chain_id/addresses/:address_id/reviews`
 
-Parameters: `order`
+Parameters: 
+
+
+name | type | required | default
+-- | -- | -- | --
+sort | string | FALSE | null
+
+
+<!-- notionvc: 4e32c05d-a35f-496f-9754-285e92dc1ea6 -->
 
 Request Example: `GET /app/chains/btc/addresses/115588/reviews?order=asc`
 
@@ -1175,7 +1197,20 @@ Response Example:
 
 HTTP Request: `GET /app/chains/:chain_id/addresses/:address_id/red_flags`
 
-Parameters: `order`, `page`, `offset`, `start_date` (timestamp in sec), `end_date` (timestamp in sec), `search` are optional
+Parameters: 
+
+name | type | required | default
+-- | -- | -- | --
+page | number | FALSE | 1
+offset | number | FALSE | 10
+sort | string | FALSE | null
+search | string | FALSE | null
+start_date | number | FALSE | null
+end_date | number | FALSE | null
+type | string | FALSE | null
+
+
+<!-- notionvc: 2d707eb7-0122-4973-b140-8621be062ddf -->
 
 Request Example: `GET /app/chains/btc/addresses/115588/red_flags?search=0x2390b5b1da7a78266111143d503d50c4636f5680&start_date=&end_date=&order=desc&page=1&offset=10&type=With%20Black%20List`
 
@@ -1632,7 +1667,20 @@ Response Example:
 
 HTTP Request: `GET /app/chains/:chain_id/addresses/:address_id/transactions`
 
-Parameters: `order`, `page`, `offset`, `start_date` (timestamp in sec), `end_date` (timestamp in sec), `search` are optional
+Parameters: 
+
+
+name | type | required | default
+-- | -- | -- | --
+page | number | FALSE | 1
+offset | number | FALSE | 10
+sort | string | FALSE | null
+search | string | FALSE | null
+start_date | number | FALSE | null
+end_date | number | FALSE | null
+
+
+<!-- notionvc: a59cce12-6fb5-4980-a671-be59594c7f9c -->
 
 Request Example: `GET /app/chains/btc/addresses/110132/transactions?order=desc&page=1&offset=10&search=7aa&start_date=1707840000&end_date=1708099199.999`
 
@@ -1676,7 +1724,20 @@ Response Example:
 
 HTTP Request: `GET /app/chains/:chain_id/addresses/:address_id/produced_blocks`
 
-Parameters: `order`, `page`, `offset`, `start_date` (timestamp in sec), `end_date` (timestamp in sec), `search` are optional
+Parameters: 
+
+
+name | type | required | default
+-- | -- | -- | --
+page | number | FALSE | 1
+offset | number | FALSE | 10
+sort | string | FALSE | null
+search | string | FALSE | null
+start_date | number | FALSE | null
+end_date | number | FALSE | null
+
+
+<!-- notionvc: d0e31a81-607b-482a-ad20-3742deb7a25d -->
 
 Request Example: `GET /app/chains/btc/addresses/110132/produced_blocks?order=desc&page=1&offset=10&search=436662&start_date=1707926400&end_date=1708099199.999`
 
@@ -1804,7 +1865,17 @@ Response Example:
 
 HTTP Request: `GET /app/chains/:chain_id/addresses/:address_id/review_list`
 
-Parameters: `order`, `page`, `offset` are optional
+Parameters: 
+
+
+name | type | required | default
+-- | -- | -- | --
+page | number | FALSE | 1
+offset | number | FALSE | 10
+sort | string | FALSE | null
+
+
+<!-- notionvc: 75ae5273-e4b1-4d82-8586-eec07415f2d7 -->
 
 Request Example: `GET /app/chains/8017/addresses/0x1234/review_list?order=asc&page=1&offset=10`
 
