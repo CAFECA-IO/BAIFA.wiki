@@ -732,9 +732,16 @@ Response Example:
 
 ## 002 - Search suggestions (關鍵字提示)
 
-HTTP Request: `GET /app/suggestions?search_input=${searchInput}`
+HTTP Request: `GET /app/suggestions`
 
-Parameters: `search_input` - required\*
+Parameters: 
+
+name | type | required | default
+-- | -- | -- | --
+search_input | string | TRUE | null
+
+
+<!-- notionvc: abfc7f96-8360-40c4-879e-543b7efcd65e -->
 
 Request Example: `GET /app/suggestions?search_input=11`
 
@@ -748,14 +755,14 @@ Response Example:
 
 ## 003 - Search Result
 
-HTTP Request: `GET /app/search?search_input=${searchInput}`
+HTTP Request: `GET /app/search`
 
 Parameters: 
 
 
 name | type | required | default
 -- | -- | -- | --
-searchInput | string | TRUE |  
+search_input | string | TRUE | null 
 page | number | FALSE | 1
 offset | number | FALSE | 10
 sort | string | FALSE | null
