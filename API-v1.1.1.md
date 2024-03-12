@@ -1176,7 +1176,8 @@ Response Example:
       "stars": 1
     }
     //...
-  ]
+  ],
+  "totalPages": 12
 }
 ```
 
