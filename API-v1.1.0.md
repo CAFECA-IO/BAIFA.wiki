@@ -1195,9 +1195,8 @@ Response Example:
       "content": "This is a review",
       "stars": 1
     }
-    //...
   ],
-  totalPages: 12
+  "totalPages": 12
 }
 ```
 
