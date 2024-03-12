@@ -1237,41 +1237,42 @@ Request Example:
 Response Example:
 
 ```json
-[
-  {
-    "id": "122134",
-    "type": "address",
-    "chainId": "eth",
-    "publicTag": ["PUBLIC_TAG.UNKNOWN_USER"],
-    "createdTimestamp": 167823123,
-    "transactionCount": 2
-  },
-  {
-    "id": "129381",
-    "type": "address",
-    "chainId": "eth",
-    "publicTag": ["PUBLIC_TAG.UNKNOWN_USER"],
-    "createdTimestamp": 167538231,
-    "transactionCount": 3
-  },
-  {
-    "id": "322738",
-    "type": "contract",
-    "chainId": "eth",
-    "publicTag": ["PUBLIC_TAG.UNKNOWN_USER"],
-    "createdTimestamp": 1678273194,
-    "transactionCount": 2
-  },
-  {
-    "id": "324472",
-    "type": "contract",
-    "chainId": "eth",
-    "publicTag": ["PUBLIC_TAG.UNKNOWN_USER"],
-    "createdTimestamp": 1681310427,
-    "transactionCount": 1
-  }
-  //...
-]
+{
+  "interactedData": [
+    {
+      "id": "0x086b6ed9da66e14427977c247e25093307c41dc8",
+      "type": "contract",
+      "chainId": "8017",
+      "publicTag": [
+        "Unknown User"
+      ],
+      "createdTimestamp": 1703059054,
+      "transactionCount": 1
+    },
+    {
+      "id": "0x5434c765ac49d885416fa722cb5c6088ec282416",
+      "type": "contract",
+      "chainId": "8017",
+      "publicTag": [
+        "Unknown User"
+      ],
+      "createdTimestamp": 1703059054,
+      "transactionCount": 4
+    },
+    {
+      "id": "0x048adee1b0e93b30f9f7b71f18b963ca9ba5de3b",
+      "type": "address",
+      "chainId": "8017",
+      "publicTag": [
+        "hacker",
+        "thief"
+      ],
+      "createdTimestamp": 1702615885,
+      "transactionCount": 2
+    }
+  ],
+  "totalPages": 5
+}
 ```
 
 ## 015 - Get a contract data from a chain
