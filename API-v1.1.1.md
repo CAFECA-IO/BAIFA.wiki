@@ -1256,7 +1256,8 @@ Response Example:
         "Unknown User"
       ],
       "createdTimestamp": 1703059054,
-      "transactionCount": 1
+      "transactionCount": 1,
+      "redFlagCount":0
     },
     {
       "id": "0x5434c765ac49d885416fa722cb5c6088ec282416",
@@ -1266,7 +1267,8 @@ Response Example:
         "Unknown User"
       ],
       "createdTimestamp": 1703059054,
-      "transactionCount": 4
+      "transactionCount": 4,
+      "redFlagCount":0
     },
     {
       "id": "0x048adee1b0e93b30f9f7b71f18b963ca9ba5de3b",
@@ -1277,7 +1279,8 @@ Response Example:
         "thief"
       ],
       "createdTimestamp": 1702615885,
-      "transactionCount": 2
+      "transactionCount": 2,
+      "redFlagCount":1
     }
   ],
   "totalPages": 5
