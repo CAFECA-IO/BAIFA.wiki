@@ -908,7 +908,7 @@ HTTP Request:`GET /app/chains/:chain_id/blocks`
 Parameters:
 | name | type | required | default |
 | --- | --- | --- | --- |
-| page | number | false | 0 |
+| page | number | true | 1 |
 | sort | string | false | null |
 | search | string | false | null |
 | start_date | number | false | null |
@@ -979,7 +979,7 @@ HTTP Request: `GET /app/chains/:chain_id/blocks/:block_id/transactions`
 Parameters:
 | name | type | required | default |
 | --- | --- | --- | --- |
-| page | number | false | 0 |
+| page | number | true | 1 |
 | sort | string | false | null |
 | search | string | false | null |
 | start_date | number | false | null |
@@ -1026,7 +1026,7 @@ HTTP Request:
 Parameters:
 | name | type | required | default |
 | --- | --- | --- | --- |
-| page | number | false | 0 |
+| page | number | true | 1 |
 | sort | string | false | null |
 | search | string | false | null |
 | start_date | number | false | null |
@@ -1034,7 +1034,7 @@ Parameters:
 | address | string | false | null |
 
 Request Example:
-`GET /app/chains/8017/transactions?page=1&sort=SORTING.NEWEST&search=0345&start_date=1703174400&end_date=1704124799.999`
+`GET /app/chains/8017/transactions?page=1&sort=SORTING.NEWEST&search=0345&start_date=1703174400&end_date=1704124799`
 
 Response Example:
 
@@ -1228,7 +1228,16 @@ Response Example:
 
 HTTP Request: `GET /app/chains/:chain_id/addresses/:address_id/interactions?type=address`
 
-Parameters: `type` - required\* (value: all(default) | address | contract)
+Parameters:
+| name | type | required | default |
+| --- | --- | --- | --- |
+| type | string | true | 'all' |
+| sort | string | false | null |
+| search | string | false | null |
+| start_date | number | false | null |
+| end_date | number | false | null |
+| page | number | true | 1 |
+| offset | number | true | 10 |
 
 Request Example:
 
@@ -1716,7 +1725,7 @@ HTTP Request: `GET /app/chains/:chain_id/contracts/:contract_id/transactions`
 Parameters:
 | name | type | required | default |
 | --- | --- | --- | --- |
-| page | number | false | 0 |
+| page | number | true | 1 |
 | sort | string | false | null |
 | search | string | false | null |
 | start_date | number | false | null |
@@ -1761,7 +1770,7 @@ HTTP Request: `GET /app/chains/:chain_id/evidence/:evidence_id/transactions`
 Parameters:
 | name | type | required | default |
 | --- | --- | --- | --- |
-| page | number | false | 0 |
+| page | number | true | 1 |
 | sort | string | false | null |
 | search | string | false | null |
 | start_date | number | false | null |
