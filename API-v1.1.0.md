@@ -1932,7 +1932,7 @@ Response Example:
 }
 ```
 
-## 030 - Get transaction history of a currency
+## 030 - Get transactions of a currency
 
 HTTP Request: `GET /app/currencies/:currency_id/transactions`
 
