@@ -711,6 +711,8 @@ List:
 - 025 - `GET /app/chains/:chain_id/contracts/:contract_id/transactions`
 - 026 - `GET /app/chains/:chain_id/evidence/:evidence_id/transactions`
 - 027 - `GET /app/chains/:chain_id/addresses/:address_id/review_list`
+- 028 - `GET /app/currencies/:currency_id/top100Holders`
+- 029 - `GET /app/chains/:chain_id/addresses/:address_id/transactions/suggestions`
 
 ## 001 - Homepage Data
 
@@ -1904,4 +1906,28 @@ Response Example:
   ],
   "totalPages": 10
 }
+```
+
+## 029 - Get suggestions for transactions hash of certain address
+
+HTTP Request: `GET /app/chains/:chain_id/addresses/:address_id/transactions/suggestions`
+
+Parameters:
+
+| name | type | required | default | 
+|---|---|---|---|
+| search_input | string | TRUE | null | 
+
+Request Example: `GET /app/chains/8017/addresses/0x048adee1b0e93b30f9f7b71f18b963ca9ba5de3b/transactions/suggestions?search_input=0x61`
+
+Response Example:
+
+```json
+{
+    "suggestions": [
+        "0x6132511f440e613b03c8db1a23be70de7105cd4382d96d2be2c16bec6bfa0459",
+        "0x61e390d872b02a0991501367980c6df07d501cd328354c950ebc1992150f7198"
+    ]
+}
+
 ```
