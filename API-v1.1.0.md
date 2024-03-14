@@ -1425,32 +1425,14 @@ Response Example:
   "price": 0,
   "volumeIn24h": 0,
   "unit": "ISC",
-  "totalAmount": "435,987.000000009313624320",
-  "holders": [
-    {
-      "addressId": "0xd26b3236c4f4e6df16b41eecf18a1c573abdb75e",
-      "holdingAmount": "19.999903801999551076",
-      "holdingPercentage": "0.00",
-      "holdingBarWidth": 0,
-      "publicTag": ["Unknown User"]
-    }
-    // ... other holders
-  ],
+  "totalAmount": "605,414.000000000000000000",
   "totalTransfers": 16,
-  "flagging": [
-    {
-      "id": "2",
-      "chainId": "8017",
-      "redFlagType": "3",
-      "createdTimestamp": 1708368924
-    }
-    // ... other flaggings
-  ],
-  "flaggingCount": 3,
+  "flagging": [],
+  "flaggingCount": 0,
   "riskLevel": "Normal",
   "transactionHistoryData": [
     {
-      "id": "0x02af92b816ce7bfa1e338f0b1394c0e094d23eb3d262f5c20207a47c57c7aa1a",
+      "id": "0x4507de0220ac5aaba6502acaadfaf8eade04a7900188de50e75bd7e894d69596",
       "chainId": "8017",
       "createdTimestamp": 1702615885,
       "from": [
@@ -1468,7 +1450,7 @@ Response Example:
       "type": "Crypto Currency",
       "status": "Success"
     }
-    // ... other transactions history data
+    // ... other transactions
   ]
 }
 ```
