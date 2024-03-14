@@ -734,12 +734,11 @@ Response Example:
 
 HTTP Request: `GET /app/suggestions`
 
-Parameters: 
+Parameters:
 
-name | type | required | default
--- | -- | -- | --
-search_input | string | TRUE | null
-
+| name         | type   | required | default |
+| ------------ | ------ | -------- | ------- |
+| search_input | string | TRUE     | null    |
 
 <!-- notionvc: abfc7f96-8360-40c4-879e-543b7efcd65e -->
 
@@ -757,19 +756,17 @@ Response Example:
 
 HTTP Request: `GET /app/search`
 
-Parameters: 
+Parameters:
 
-
-name | type | required | default
--- | -- | -- | --
-search_input | string | TRUE | null 
-page | number | FALSE | 1
-offset | number | FALSE | 10
-sort | string | FALSE | null
-type | ISearchType | FALSE | SearchType.ALL
-start_date | number | FALSE | null
-end_date | number | FALSE | null
-
+| name         | type        | required | default        |
+| ------------ | ----------- | -------- | -------------- |
+| search_input | string      | TRUE     | null           |
+| page         | number      | FALSE    | 1              |
+| offset       | number      | FALSE    | 10             |
+| sort         | string      | FALSE    | null           |
+| type         | ISearchType | FALSE    | SearchType.ALL |
+| start_date   | number      | FALSE    | null           |
+| end_date     | number      | FALSE    | null           |
 
 <!-- notionvc: 04d39d66-a923-4fa2-8625-f0a9f896d4a0 -->
 
@@ -1142,13 +1139,11 @@ Response Example:
 
 HTTP Request: `GET /app/chains/:chain_id/addresses/:address_id/reviews`
 
-Parameters: 
+Parameters:
 
-
-name | type | required | default
--- | -- | -- | --
-sort | string | FALSE | null
-
+| name | type   | required | default |
+| ---- | ------ | -------- | ------- |
+| sort | string | FALSE    | null    |
 
 <!-- notionvc: 4e32c05d-a35f-496f-9754-285e92dc1ea6 -->
 
@@ -1204,18 +1199,17 @@ Response Example:
 
 HTTP Request: `GET /app/chains/:chain_id/addresses/:address_id/red_flags`
 
-Parameters: 
+Parameters:
 
-name | type | required | default
--- | -- | -- | --
-page | number | FALSE | 1
-offset | number | FALSE | 10
-sort | string | FALSE | null
-search | string | FALSE | null
-start_date | number | FALSE | null
-end_date | number | FALSE | null
-type | string | FALSE | null
-
+| name       | type   | required | default |
+| ---------- | ------ | -------- | ------- |
+| page       | number | FALSE    | 1       |
+| offset     | number | FALSE    | 10      |
+| sort       | string | FALSE    | null    |
+| search     | string | FALSE    | null    |
+| start_date | number | FALSE    | null    |
+| end_date   | number | FALSE    | null    |
+| type       | string | FALSE    | null    |
 
 <!-- notionvc: 2d707eb7-0122-4973-b140-8621be062ddf -->
 
@@ -1674,18 +1668,16 @@ Response Example:
 
 HTTP Request: `GET /app/chains/:chain_id/addresses/:address_id/transactions`
 
-Parameters: 
+Parameters:
 
-
-name | type | required | default
--- | -- | -- | --
-page | number | FALSE | 1
-offset | number | FALSE | 10
-sort | string | FALSE | null
-search | string | FALSE | null
-start_date | number | FALSE | null
-end_date | number | FALSE | null
-
+| name       | type   | required | default |
+| ---------- | ------ | -------- | ------- |
+| page       | number | FALSE    | 1       |
+| offset     | number | FALSE    | 10      |
+| sort       | string | FALSE    | null    |
+| search     | string | FALSE    | null    |
+| start_date | number | FALSE    | null    |
+| end_date   | number | FALSE    | null    |
 
 <!-- notionvc: a59cce12-6fb5-4980-a671-be59594c7f9c -->
 
@@ -1731,18 +1723,16 @@ Response Example:
 
 HTTP Request: `GET /app/chains/:chain_id/addresses/:address_id/produced_blocks`
 
-Parameters: 
+Parameters:
 
-
-name | type | required | default
--- | -- | -- | --
-page | number | FALSE | 1
-offset | number | FALSE | 10
-sort | string | FALSE | null
-search | string | FALSE | null
-start_date | number | FALSE | null
-end_date | number | FALSE | null
-
+| name       | type   | required | default |
+| ---------- | ------ | -------- | ------- |
+| page       | number | FALSE    | 1       |
+| offset     | number | FALSE    | 10      |
+| sort       | string | FALSE    | null    |
+| search     | string | FALSE    | null    |
+| start_date | number | FALSE    | null    |
+| end_date   | number | FALSE    | null    |
 
 <!-- notionvc: d0e31a81-607b-482a-ad20-3742deb7a25d -->
 
@@ -1872,15 +1862,13 @@ Response Example:
 
 HTTP Request: `GET /app/chains/:chain_id/addresses/:address_id/review_list`
 
-Parameters: 
+Parameters:
 
-
-name | type | required | default
--- | -- | -- | --
-page | number | FALSE | 1
-offset | number | FALSE | 10
-sort | string | FALSE | null
-
+| name   | type   | required | default |
+| ------ | ------ | -------- | ------- |
+| page   | number | FALSE    | 1       |
+| offset | number | FALSE    | 10      |
+| sort   | string | FALSE    | null    |
 
 <!-- notionvc: 75ae5273-e4b1-4d82-8586-eec07415f2d7 -->
 
@@ -1907,4 +1895,31 @@ Response Example:
     "stars": 5
   }
 ]
+```
+
+## 028 - Get 100 top holders of a currency
+
+HTTP Request: `GET /app/currencies/:currency_id/top100Holders?page=1&search=`
+
+Parameters: currency_id, page, search
+
+Request Example:
+`GET /app/currencies/0x0000000000000000000000000000000000000000/top100Holders?page=1&search=`
+
+Response Example:
+
+```json
+{
+  "holdersData": [
+    {
+      "addressId": "0xd26b3236c4f4e6df16b41eecf18a1c573abdb75e",
+      "holdingAmount": "19.999903801999551076",
+      "holdingPercentage": "0.00",
+      "holdingBarWidth": 0,
+      "publicTag": ["Unknown User"]
+    }
+    // ... other top 100 holders
+  ],
+  "totalPages": 10
+}
 ```
