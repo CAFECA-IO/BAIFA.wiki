@@ -1936,7 +1936,7 @@ Response Example:
 
 HTTP Request: `GET /app/currencies/:currency_id/transactions`
 
-Parameters: currency_id
+Parameters: currency_id, page, sort, search, start_date, end_date
 
 Request Example: `GET /app/currencies/:currency_id/transactions?page=1&sort=&search=&start_date=&end_date=`
 
