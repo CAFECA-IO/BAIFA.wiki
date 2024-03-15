@@ -1944,28 +1944,24 @@ Response Example:
 
 ```json
 {
-  "transactionHistoryData": [
+  "transactions": [
     {
-      "id": "0x4507de0220ac5aaba6502acaadfaf8eade04a7900188de50e75bd7e894d69596",
+      "id": "0x61e390d872b02a0991501367980c6df07d501cd328354c950ebc1992150f7198",
       "chainId": "8017",
-      "createdTimestamp": 1702615885,
+      "createdTimestamp": 1708056329,
       "from": [
         {
           "type": "address",
           "address": "0x048adee1b0e93b30f9f7b71f18b963ca9ba5de3b"
         }
       ],
-      "to": [
-        {
-          "type": "address",
-          "address": "0x87b966e36cc1f3a2b855ffff904f6f6acaaec1db"
-        }
-      ],
+      "to": [],
       "type": "Crypto Currency",
       "status": "Success"
     }
     // ... other transactions
   ],
-  "totalPages": 10
+  "totalPages": 4,
+  "transactionCount": 36
 }
 ```
