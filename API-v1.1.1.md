@@ -713,6 +713,8 @@ List:
 - 027 - `GET /app/chains/:chain_id/addresses/:address_id/review_list`
 
 - 031 - `GET /app/chains/:chain_id/evidence/:evidence_id/balance_sheet`
+- 032 - `GET /app/chains/:chain_id/evidence/:evidence_id/comprehensive_income`
+- 033 - `GET /app/chains/:chain_id/evidence/:evidence_id/cash_flow`
 
 ## 001 - Homepage Data
 
@@ -2201,5 +2203,1543 @@ Response Example:
       }
     }
   }
+}
+```
+
+## 032 - Get comprehensive income data from the evidence content
+
+HTTP Request:`GET /app/chains/:chain_id/evidence/:evidence_id/comprehensive_income`
+
+Parameters: none
+
+Request Example:
+`GET /app/chains/8017/evidence/ea9c0c0fec25d070e0c932c359dc93862958a90d0000000000000000000000000000000000000001/comprehensive_income`
+
+Response Example:
+
+```json
+{
+    "currentReport": {
+        "reportType": "comprehensive income",
+        "reportID": "1",
+        "reportName": "first_report",
+        "reportStartTime": 1708581426,
+        "reportEndTime": 1708581428,
+        "netProfit": "11.11",
+        "income": {
+            "weightedAverageCost": "0.0",
+            "details": {
+                "depositFee": {
+                    "weightedAverageCost": "11.11",
+                    "breakdown": {
+                        "USDT": {
+                            "amount": "11.0",
+                            "weightedAverageCost": "11.11"
+                        },
+                        "ETH": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        },
+                        "BTC": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        },
+                        "USD": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        }
+                    }
+                },
+                "withdrawalFee": {
+                    "weightedAverageCost": "0.0",
+                    "breakdown": {
+                        "USDT": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        },
+                        "ETH": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        },
+                        "BTC": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        },
+                        "USD": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        }
+                    }
+                },
+                "tradingFee": {
+                    "weightedAverageCost": "0.0",
+                    "breakdown": {
+                        "ETH": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        },
+                        "BTC": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        },
+                        "USDT": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        },
+                        "USD": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        }
+                    }
+                },
+                "spreadFee": {
+                    "weightedAverageCost": "0.0",
+                    "breakdown": {
+                        "ETH": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        },
+                        "BTC": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        },
+                        "USDT": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        },
+                        "USD": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        }
+                    }
+                },
+                "liquidationFee": {
+                    "weightedAverageCost": "0.0",
+                    "breakdown": {
+                        "ETH": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        },
+                        "BTC": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        },
+                        "USDT": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        },
+                        "USD": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        }
+                    }
+                },
+                "guaranteedStopLossFee": {
+                    "weightedAverageCost": "0.0",
+                    "breakdown": {
+                        "ETH": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        },
+                        "BTC": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        },
+                        "USDT": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        },
+                        "USD": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        }
+                    }
+                }
+            }
+        },
+        "costs": {
+            "weightedAverageCost": "0.0",
+            "details": {
+                "technicalProviderFee": {
+                    "weightedAverageCost": "0.0",
+                    "breakdown": {
+                        "ETH": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        },
+                        "BTC": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        },
+                        "USDT": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        },
+                        "USD": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        }
+                    }
+                },
+                "marketDataProviderFee": {
+                    "weightedAverageCost": "0.0"
+                },
+                "newCoinListingCost": {
+                    "weightedAverageCost": "0.0"
+                }
+            }
+        },
+        "operatingExpenses": {
+            "weightedAverageCost": "0.0",
+            "details": {
+                "salaries": "0.0",
+                "rent": "0.0",
+                "marketing": "0.0",
+                "rebateExpenses": {
+                    "weightedAverageCost": "0.0",
+                    "breakdown": {
+                        "ETH": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        },
+                        "BTC": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        },
+                        "USDT": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        },
+                        "USD": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        }
+                    }
+                }
+            }
+        },
+        "financialCosts": {
+            "weightedAverageCost": "0.0",
+            "details": {
+                "interestExpense": "0.0",
+                "cryptocurrencyForexLosses": {
+                    "weightedAverageCost": "0.0",
+                    "breakdown": {
+                        "ETH": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        },
+                        "BTC": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        },
+                        "USDT": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        },
+                        "USD": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        }
+                    }
+                },
+                "fiatToCryptocurrencyConversionLosses": "0.0",
+                "cryptocurrencyToFiatConversionLosses": "0.0",
+                "fiatToFiatConversionLosses": "0.0"
+            }
+        },
+        "otherGainLosses": {
+            "weightedAverageCost": "0.0",
+            "details": {
+                "investmentGains": "0.0",
+                "forexGains": "0.0",
+                "cryptocurrencyGains": {
+                    "weightedAverageCost": "0.0",
+                    "breakdown": {
+                        "USDT": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        },
+                        "ETH": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        },
+                        "BTC": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        },
+                        "USD": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "previousReport": {
+        "reportType": "comprehensive income",
+        "reportID": "1",
+        "reportName": "first_report",
+        "reportStartTime": 1708581426,
+        "reportEndTime": 1708581428,
+        "netProfit": "11.11",
+        "income": {
+            "weightedAverageCost": "0.0",
+            "details": {
+                "depositFee": {
+                    "weightedAverageCost": "11.11",
+                    "breakdown": {
+                        "USDT": {
+                            "amount": "11.0",
+                            "weightedAverageCost": "11.11"
+                        },
+                        "ETH": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        },
+                        "BTC": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        },
+                        "USD": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        }
+                    }
+                },
+                "withdrawalFee": {
+                    "weightedAverageCost": "0.0",
+                    "breakdown": {
+                        "USDT": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        },
+                        "ETH": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        },
+                        "BTC": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        },
+                        "USD": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        }
+                    }
+                },
+                "tradingFee": {
+                    "weightedAverageCost": "0.0",
+                    "breakdown": {
+                        "ETH": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        },
+                        "BTC": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        },
+                        "USDT": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        },
+                        "USD": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        }
+                    }
+                },
+                "spreadFee": {
+                    "weightedAverageCost": "0.0",
+                    "breakdown": {
+                        "ETH": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        },
+                        "BTC": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        },
+                        "USDT": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        },
+                        "USD": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        }
+                    }
+                },
+                "liquidationFee": {
+                    "weightedAverageCost": "0.0",
+                    "breakdown": {
+                        "ETH": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        },
+                        "BTC": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        },
+                        "USDT": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        },
+                        "USD": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        }
+                    }
+                },
+                "guaranteedStopLossFee": {
+                    "weightedAverageCost": "0.0",
+                    "breakdown": {
+                        "ETH": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        },
+                        "BTC": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        },
+                        "USDT": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        },
+                        "USD": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        }
+                    }
+                }
+            }
+        },
+        "costs": {
+            "weightedAverageCost": "0.0",
+            "details": {
+                "technicalProviderFee": {
+                    "weightedAverageCost": "0.0",
+                    "breakdown": {
+                        "ETH": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        },
+                        "BTC": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        },
+                        "USDT": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        },
+                        "USD": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        }
+                    }
+                },
+                "marketDataProviderFee": {
+                    "weightedAverageCost": "0.0"
+                },
+                "newCoinListingCost": {
+                    "weightedAverageCost": "0.0"
+                }
+            }
+        },
+        "operatingExpenses": {
+            "weightedAverageCost": "0.0",
+            "details": {
+                "salaries": "0.0",
+                "rent": "0.0",
+                "marketing": "0.0",
+                "rebateExpenses": {
+                    "weightedAverageCost": "0.0",
+                    "breakdown": {
+                        "ETH": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        },
+                        "BTC": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        },
+                        "USDT": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        },
+                        "USD": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        }
+                    }
+                }
+            }
+        },
+        "financialCosts": {
+            "weightedAverageCost": "0.0",
+            "details": {
+                "interestExpense": "0.0",
+                "cryptocurrencyForexLosses": {
+                    "weightedAverageCost": "0.0",
+                    "breakdown": {
+                        "ETH": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        },
+                        "BTC": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        },
+                        "USDT": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        },
+                        "USD": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        }
+                    }
+                },
+                "fiatToCryptocurrencyConversionLosses": "0.0",
+                "cryptocurrencyToFiatConversionLosses": "0.0",
+                "fiatToFiatConversionLosses": "0.0"
+            }
+        },
+        "otherGainLosses": {
+            "weightedAverageCost": "0.0",
+            "details": {
+                "investmentGains": "0.0",
+                "forexGains": "0.0",
+                "cryptocurrencyGains": {
+                    "weightedAverageCost": "0.0",
+                    "breakdown": {
+                        "USDT": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        },
+                        "ETH": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        },
+                        "BTC": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        },
+                        "USD": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "lastYearReport": {
+        "reportType": "comprehensive income",
+        "reportID": "1",
+        "reportName": "first_report",
+        "reportStartTime": 1708581426,
+        "reportEndTime": 1708581428,
+        "netProfit": "11.11",
+        "income": {
+            "weightedAverageCost": "0.0",
+            "details": {
+                "depositFee": {
+                    "weightedAverageCost": "11.11",
+                    "breakdown": {
+                        "USDT": {
+                            "amount": "11.0",
+                            "weightedAverageCost": "11.11"
+                        },
+                        "ETH": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        },
+                        "BTC": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        },
+                        "USD": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        }
+                    }
+                },
+                "withdrawalFee": {
+                    "weightedAverageCost": "0.0",
+                    "breakdown": {
+                        "USDT": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        },
+                        "ETH": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        },
+                        "BTC": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        },
+                        "USD": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        }
+                    }
+                },
+                "tradingFee": {
+                    "weightedAverageCost": "0.0",
+                    "breakdown": {
+                        "ETH": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        },
+                        "BTC": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        },
+                        "USDT": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        },
+                        "USD": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        }
+                    }
+                },
+                "spreadFee": {
+                    "weightedAverageCost": "0.0",
+                    "breakdown": {
+                        "ETH": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        },
+                        "BTC": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        },
+                        "USDT": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        },
+                        "USD": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        }
+                    }
+                },
+                "liquidationFee": {
+                    "weightedAverageCost": "0.0",
+                    "breakdown": {
+                        "ETH": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        },
+                        "BTC": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        },
+                        "USDT": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        },
+                        "USD": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        }
+                    }
+                },
+                "guaranteedStopLossFee": {
+                    "weightedAverageCost": "0.0",
+                    "breakdown": {
+                        "ETH": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        },
+                        "BTC": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        },
+                        "USDT": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        },
+                        "USD": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        }
+                    }
+                }
+            }
+        },
+        "costs": {
+            "weightedAverageCost": "0.0",
+            "details": {
+                "technicalProviderFee": {
+                    "weightedAverageCost": "0.0",
+                    "breakdown": {
+                        "ETH": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        },
+                        "BTC": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        },
+                        "USDT": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        },
+                        "USD": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        }
+                    }
+                },
+                "marketDataProviderFee": {
+                    "weightedAverageCost": "0.0"
+                },
+                "newCoinListingCost": {
+                    "weightedAverageCost": "0.0"
+                }
+            }
+        },
+        "operatingExpenses": {
+            "weightedAverageCost": "0.0",
+            "details": {
+                "salaries": "0.0",
+                "rent": "0.0",
+                "marketing": "0.0",
+                "rebateExpenses": {
+                    "weightedAverageCost": "0.0",
+                    "breakdown": {
+                        "ETH": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        },
+                        "BTC": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        },
+                        "USDT": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        },
+                        "USD": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        }
+                    }
+                }
+            }
+        },
+        "financialCosts": {
+            "weightedAverageCost": "0.0",
+            "details": {
+                "interestExpense": "0.0",
+                "cryptocurrencyForexLosses": {
+                    "weightedAverageCost": "0.0",
+                    "breakdown": {
+                        "ETH": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        },
+                        "BTC": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        },
+                        "USDT": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        },
+                        "USD": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        }
+                    }
+                },
+                "fiatToCryptocurrencyConversionLosses": "0.0",
+                "cryptocurrencyToFiatConversionLosses": "0.0",
+                "fiatToFiatConversionLosses": "0.0"
+            }
+        },
+        "otherGainLosses": {
+            "weightedAverageCost": "0.0",
+            "details": {
+                "investmentGains": "0.0",
+                "forexGains": "0.0",
+                "cryptocurrencyGains": {
+                    "weightedAverageCost": "0.0",
+                    "breakdown": {
+                        "USDT": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        },
+                        "ETH": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        },
+                        "BTC": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        },
+                        "USD": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+```
+
+## 033 - Get statements of cash flow data from evidence content
+
+HTTP Request:`GET /app/chains/:chain_id/evidence/:evidence_id/cash_flow`
+
+Parameters: none
+
+Request Example:
+`GET /app/chains/8017/evidence/ea9c0c0fec25d070e0c932c359dc93862958a90d0000000000000000000000000000000000000001/cash_flow`
+
+Response Example:
+
+```json
+{
+    "currentReport": {
+        "reportType": "cash flow sheet",
+        "reportID": "1",
+        "reportName": "first_report",
+        "reportStartTime": 1708581426,
+        "reportEndTime": 1708581428,
+        "supplementalScheduleOfNonCashOperatingActivities": {
+            "weightedAverageCost": "10101.01",
+            "details": {
+                "cryptocurrenciesPaidToCustomersForPerpetualContractProfits": {
+                    "weightedAverageCost": "0.0"
+                },
+                "cryptocurrenciesDepositedByCustomers": {
+                    "weightedAverageCost": "10089.9",
+                    "breakdown": {
+                        "USDT": {
+                            "amount": "9990.0",
+                            "weightedAverageCost": "10089.9"
+                        },
+                        "ETH": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        },
+                        "BTC": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        }
+                    }
+                },
+                "cryptocurrenciesWithdrawnByCustomers": {
+                    "weightedAverageCost": "0.0",
+                    "breakdown": {
+                        "USDT": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        },
+                        "ETH": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        },
+                        "BTC": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        }
+                    }
+                },
+                "cryptocurrenciesPaidToSuppliersForExpenses": {
+                    "weightedAverageCost": "0.0",
+                    "breakdown": {
+                        "ETH": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        },
+                        "USDT": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        },
+                        "BTC": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        }
+                    }
+                },
+                "cryptocurrencyInflows": {
+                    "weightedAverageCost": "0.0",
+                    "breakdown": {
+                        "ETH": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        },
+                        "BTC": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        },
+                        "USDT": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        }
+                    }
+                },
+                "cryptocurrencyOutflows": {
+                    "weightedAverageCost": "0.0",
+                    "breakdown": {
+                        "ETH": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        },
+                        "BTC": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        },
+                        "USDT": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        }
+                    }
+                },
+                "purchaseOfCryptocurrenciesWithNonCashConsideration": {
+                    "weightedAverageCost": "0.0",
+                    "breakdown": {
+                        "ETH": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        },
+                        "BTC": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        },
+                        "USDT": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        }
+                    }
+                },
+                "disposalOfCryptocurrenciesForNonCashConsideration": {
+                    "weightedAverageCost": "0.0",
+                    "breakdown": {
+                        "ETH": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        },
+                        "BTC": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        },
+                        "USDT": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        }
+                    }
+                },
+                "cryptocurrenciesReceivedFromCustomersAsTransactionFees": {
+                    "weightedAverageCost": "11.11",
+                    "breakdown": {
+                        "USDT": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        },
+                        "ETH": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        },
+                        "BTC": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        }
+                    }
+                }
+            }
+        },
+        "otherSupplementaryItems": {
+            "details": {
+                "relatedToNonCash": {
+                    "cryptocurrenciesEndOfPeriod": {
+                        "weightedAverageCost": "10101.01"
+                    },
+                    "cryptocurrenciesBeginningOfPeriod": {
+                        "weightedAverageCost": "0.0"
+                    }
+                },
+                "relatedToCash": {
+                    "netIncreaseDecreaseInCashCashEquivalentsAndRestrictedCash": {
+                        "weightedAverageCost": "0.0"
+                    },
+                    "cryptocurrenciesBeginningOfPeriod": {
+                        "weightedAverageCost": "0.0"
+                    },
+                    "cryptocurrenciesEndOfPeriod": {
+                        "weightedAverageCost": "0.0"
+                    }
+                }
+            }
+        },
+        "operatingActivities": {
+            "weightedAverageCost": "0.0",
+            "details": {
+                "cashDepositedByCustomers": {
+                    "weightedAverageCost": "0.0",
+                    "breakdown": {
+                        "USD": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        }
+                    }
+                },
+                "cashWithdrawnByCustomers": {
+                    "weightedAverageCost": "0.0",
+                    "breakdown": {
+                        "USD": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        }
+                    }
+                },
+                "purchaseOfCryptocurrencies": {
+                    "weightedAverageCost": "0.0"
+                },
+                "disposalOfCryptocurrencies": {
+                    "weightedAverageCost": "0.0"
+                },
+                "cashReceivedFromCustomersAsTransactionFee": {
+                    "weightedAverageCost": "0.0",
+                    "breakdown": {
+                        "USD": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        }
+                    }
+                },
+                "cashPaidToSuppliersForExpenses": {
+                    "weightedAverageCost": "0.0",
+                    "breakdown": {
+                        "USD": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        }
+                    }
+                }
+            }
+        },
+        "investingActivities": {
+            "weightedAverageCost": "0.0"
+        },
+        "financingActivities": {
+            "weightedAverageCost": "0.0",
+            "details": {
+                "proceedsFromIssuanceOfCommonStock": {
+                    "weightedAverageCost": "0.0"
+                },
+                "longTermDebt": {
+                    "weightedAverageCost": "0.0"
+                },
+                "shortTermBorrowings": {
+                    "weightedAverageCost": "0.0"
+                },
+                "paymentsOfDividends": {
+                    "weightedAverageCost": "0.0"
+                },
+                "treasuryStock": {
+                    "weightedAverageCost": "0.0"
+                }
+            }
+        }
+    },
+    "previousReport": {
+        "reportType": "cash flow sheet",
+        "reportID": "1",
+        "reportName": "first_report",
+        "reportStartTime": 1708581426,
+        "reportEndTime": 1708581428,
+        "supplementalScheduleOfNonCashOperatingActivities": {
+            "weightedAverageCost": "10101.01",
+            "details": {
+                "cryptocurrenciesPaidToCustomersForPerpetualContractProfits": {
+                    "weightedAverageCost": "0.0"
+                },
+                "cryptocurrenciesDepositedByCustomers": {
+                    "weightedAverageCost": "10089.9",
+                    "breakdown": {
+                        "USDT": {
+                            "amount": "9990.0",
+                            "weightedAverageCost": "10089.9"
+                        },
+                        "ETH": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        },
+                        "BTC": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        }
+                    }
+                },
+                "cryptocurrenciesWithdrawnByCustomers": {
+                    "weightedAverageCost": "0.0",
+                    "breakdown": {
+                        "USDT": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        },
+                        "ETH": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        },
+                        "BTC": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        }
+                    }
+                },
+                "cryptocurrenciesPaidToSuppliersForExpenses": {
+                    "weightedAverageCost": "0.0",
+                    "breakdown": {
+                        "ETH": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        },
+                        "USDT": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        },
+                        "BTC": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        }
+                    }
+                },
+                "cryptocurrencyInflows": {
+                    "weightedAverageCost": "0.0",
+                    "breakdown": {
+                        "ETH": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        },
+                        "BTC": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        },
+                        "USDT": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        }
+                    }
+                },
+                "cryptocurrencyOutflows": {
+                    "weightedAverageCost": "0.0",
+                    "breakdown": {
+                        "ETH": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        },
+                        "BTC": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        },
+                        "USDT": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        }
+                    }
+                },
+                "purchaseOfCryptocurrenciesWithNonCashConsideration": {
+                    "weightedAverageCost": "0.0",
+                    "breakdown": {
+                        "ETH": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        },
+                        "BTC": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        },
+                        "USDT": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        }
+                    }
+                },
+                "disposalOfCryptocurrenciesForNonCashConsideration": {
+                    "weightedAverageCost": "0.0",
+                    "breakdown": {
+                        "ETH": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        },
+                        "BTC": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        },
+                        "USDT": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        }
+                    }
+                },
+                "cryptocurrenciesReceivedFromCustomersAsTransactionFees": {
+                    "weightedAverageCost": "11.11",
+                    "breakdown": {
+                        "USDT": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        },
+                        "ETH": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        },
+                        "BTC": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        }
+                    }
+                }
+            }
+        },
+        "otherSupplementaryItems": {
+            "details": {
+                "relatedToNonCash": {
+                    "cryptocurrenciesEndOfPeriod": {
+                        "weightedAverageCost": "10101.01"
+                    },
+                    "cryptocurrenciesBeginningOfPeriod": {
+                        "weightedAverageCost": "0.0"
+                    }
+                },
+                "relatedToCash": {
+                    "netIncreaseDecreaseInCashCashEquivalentsAndRestrictedCash": {
+                        "weightedAverageCost": "0.0"
+                    },
+                    "cryptocurrenciesBeginningOfPeriod": {
+                        "weightedAverageCost": "0.0"
+                    },
+                    "cryptocurrenciesEndOfPeriod": {
+                        "weightedAverageCost": "0.0"
+                    }
+                }
+            }
+        },
+        "operatingActivities": {
+            "weightedAverageCost": "0.0",
+            "details": {
+                "cashDepositedByCustomers": {
+                    "weightedAverageCost": "0.0",
+                    "breakdown": {
+                        "USD": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        }
+                    }
+                },
+                "cashWithdrawnByCustomers": {
+                    "weightedAverageCost": "0.0",
+                    "breakdown": {
+                        "USD": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        }
+                    }
+                },
+                "purchaseOfCryptocurrencies": {
+                    "weightedAverageCost": "0.0"
+                },
+                "disposalOfCryptocurrencies": {
+                    "weightedAverageCost": "0.0"
+                },
+                "cashReceivedFromCustomersAsTransactionFee": {
+                    "weightedAverageCost": "0.0",
+                    "breakdown": {
+                        "USD": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        }
+                    }
+                },
+                "cashPaidToSuppliersForExpenses": {
+                    "weightedAverageCost": "0.0",
+                    "breakdown": {
+                        "USD": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        }
+                    }
+                }
+            }
+        },
+        "investingActivities": {
+            "weightedAverageCost": "0.0"
+        },
+        "financingActivities": {
+            "weightedAverageCost": "0.0",
+            "details": {
+                "proceedsFromIssuanceOfCommonStock": {
+                    "weightedAverageCost": "0.0"
+                },
+                "longTermDebt": {
+                    "weightedAverageCost": "0.0"
+                },
+                "shortTermBorrowings": {
+                    "weightedAverageCost": "0.0"
+                },
+                "paymentsOfDividends": {
+                    "weightedAverageCost": "0.0"
+                },
+                "treasuryStock": {
+                    "weightedAverageCost": "0.0"
+                }
+            }
+        }
+    },
+    "lastYearReport": {
+        "reportType": "cash flow sheet",
+        "reportID": "1",
+        "reportName": "first_report",
+        "reportStartTime": 1708581426,
+        "reportEndTime": 1708581428,
+        "supplementalScheduleOfNonCashOperatingActivities": {
+            "weightedAverageCost": "10101.01",
+            "details": {
+                "cryptocurrenciesPaidToCustomersForPerpetualContractProfits": {
+                    "weightedAverageCost": "0.0"
+                },
+                "cryptocurrenciesDepositedByCustomers": {
+                    "weightedAverageCost": "10089.9",
+                    "breakdown": {
+                        "USDT": {
+                            "amount": "9990.0",
+                            "weightedAverageCost": "10089.9"
+                        },
+                        "ETH": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        },
+                        "BTC": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        }
+                    }
+                },
+                "cryptocurrenciesWithdrawnByCustomers": {
+                    "weightedAverageCost": "0.0",
+                    "breakdown": {
+                        "USDT": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        },
+                        "ETH": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        },
+                        "BTC": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        }
+                    }
+                },
+                "cryptocurrenciesPaidToSuppliersForExpenses": {
+                    "weightedAverageCost": "0.0",
+                    "breakdown": {
+                        "ETH": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        },
+                        "USDT": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        },
+                        "BTC": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        }
+                    }
+                },
+                "cryptocurrencyInflows": {
+                    "weightedAverageCost": "0.0",
+                    "breakdown": {
+                        "ETH": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        },
+                        "BTC": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        },
+                        "USDT": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        }
+                    }
+                },
+                "cryptocurrencyOutflows": {
+                    "weightedAverageCost": "0.0",
+                    "breakdown": {
+                        "ETH": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        },
+                        "BTC": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        },
+                        "USDT": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        }
+                    }
+                },
+                "purchaseOfCryptocurrenciesWithNonCashConsideration": {
+                    "weightedAverageCost": "0.0",
+                    "breakdown": {
+                        "ETH": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        },
+                        "BTC": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        },
+                        "USDT": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        }
+                    }
+                },
+                "disposalOfCryptocurrenciesForNonCashConsideration": {
+                    "weightedAverageCost": "0.0",
+                    "breakdown": {
+                        "ETH": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        },
+                        "BTC": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        },
+                        "USDT": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        }
+                    }
+                },
+                "cryptocurrenciesReceivedFromCustomersAsTransactionFees": {
+                    "weightedAverageCost": "11.11",
+                    "breakdown": {
+                        "USDT": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        },
+                        "ETH": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        },
+                        "BTC": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        }
+                    }
+                }
+            }
+        },
+        "otherSupplementaryItems": {
+            "details": {
+                "relatedToNonCash": {
+                    "cryptocurrenciesEndOfPeriod": {
+                        "weightedAverageCost": "10101.01"
+                    },
+                    "cryptocurrenciesBeginningOfPeriod": {
+                        "weightedAverageCost": "0.0"
+                    }
+                },
+                "relatedToCash": {
+                    "netIncreaseDecreaseInCashCashEquivalentsAndRestrictedCash": {
+                        "weightedAverageCost": "0.0"
+                    },
+                    "cryptocurrenciesBeginningOfPeriod": {
+                        "weightedAverageCost": "0.0"
+                    },
+                    "cryptocurrenciesEndOfPeriod": {
+                        "weightedAverageCost": "0.0"
+                    }
+                }
+            }
+        },
+        "operatingActivities": {
+            "weightedAverageCost": "0.0",
+            "details": {
+                "cashDepositedByCustomers": {
+                    "weightedAverageCost": "0.0",
+                    "breakdown": {
+                        "USD": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        }
+                    }
+                },
+                "cashWithdrawnByCustomers": {
+                    "weightedAverageCost": "0.0",
+                    "breakdown": {
+                        "USD": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        }
+                    }
+                },
+                "purchaseOfCryptocurrencies": {
+                    "weightedAverageCost": "0.0"
+                },
+                "disposalOfCryptocurrencies": {
+                    "weightedAverageCost": "0.0"
+                },
+                "cashReceivedFromCustomersAsTransactionFee": {
+                    "weightedAverageCost": "0.0",
+                    "breakdown": {
+                        "USD": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        }
+                    }
+                },
+                "cashPaidToSuppliersForExpenses": {
+                    "weightedAverageCost": "0.0",
+                    "breakdown": {
+                        "USD": {
+                            "amount": "0.0",
+                            "weightedAverageCost": "0.0"
+                        }
+                    }
+                }
+            }
+        },
+        "investingActivities": {
+            "weightedAverageCost": "0.0"
+        },
+        "financingActivities": {
+            "weightedAverageCost": "0.0",
+            "details": {
+                "proceedsFromIssuanceOfCommonStock": {
+                    "weightedAverageCost": "0.0"
+                },
+                "longTermDebt": {
+                    "weightedAverageCost": "0.0"
+                },
+                "shortTermBorrowings": {
+                    "weightedAverageCost": "0.0"
+                },
+                "paymentsOfDividends": {
+                    "weightedAverageCost": "0.0"
+                },
+                "treasuryStock": {
+                    "weightedAverageCost": "0.0"
+                }
+            }
+        }
+    }
 }
 ```
