@@ -923,7 +923,7 @@ HTTP Request:`GET /app/chains/:chain_id/blocks`
 Parameters:
 | name | type | required | default |
 | --- | --- | --- | --- |
-| page | number | false | 0 |
+| page | number | true | 1 |
 | sort | string | false | null |
 | search | string | false | null |
 | start_date | number | false | null |
@@ -938,25 +938,97 @@ Response Example:
 {
   "blocks": [
     {
-      "id": "230020",
-      "chainId": "isun",
-      "createdTimestamp": 1673940795,
-      "stability": "MEDIUM"
+      "id": "383250",
+      "chainId": "8017",
+      "createdTimestamp": 1707408010,
+      "stability": "HIGH",
+      "miner": "0x1f6f37e92ac9ed2292144d0a12e6d8f9b0d2d25b",
+      "reward": 1,
+      "unit": "ISC"
     },
     {
-      "id": "230021",
-      "chainId": "isun",
-      "createdTimestamp": 1679978900,
-      "stability": "HIGH"
+      "id": "383251",
+      "chainId": "8017",
+      "createdTimestamp": 1707408038,
+      "stability": "HIGH",
+      "miner": "0x1f6f37e92ac9ed2292144d0a12e6d8f9b0d2d25b",
+      "reward": 1,
+      "unit": "ISC"
     },
     {
-      "id": "230022",
-      "chainId": "isun",
-      "createdTimestamp": 1680176231,
-      "stability": "LOW"
+      "id": "383252",
+      "chainId": "8017",
+      "createdTimestamp": 1707408046,
+      "stability": "HIGH",
+      "miner": "0x048adee1b0e93b30f9f7b71f18b963ca9ba5de3b",
+      "reward": 1,
+      "unit": "ISC"
+    },
+    {
+      "id": "383253",
+      "chainId": "8017",
+      "createdTimestamp": 1707408052,
+      "stability": "HIGH",
+      "miner": "0x048adee1b0e93b30f9f7b71f18b963ca9ba5de3b",
+      "reward": 1,
+      "unit": "ISC"
+    },
+    {
+      "id": "383254",
+      "chainId": "8017",
+      "createdTimestamp": 1707408077,
+      "stability": "HIGH",
+      "miner": "0x1f6f37e92ac9ed2292144d0a12e6d8f9b0d2d25b",
+      "reward": 1,
+      "unit": "ISC"
+    },
+    {
+      "id": "383255",
+      "chainId": "8017",
+      "createdTimestamp": 1707408086,
+      "stability": "HIGH",
+      "miner": "0x1f6f37e92ac9ed2292144d0a12e6d8f9b0d2d25b",
+      "reward": 1,
+      "unit": "ISC"
+    },
+    {
+      "id": "383256",
+      "chainId": "8017",
+      "createdTimestamp": 1707408097,
+      "stability": "HIGH",
+      "miner": "0x048adee1b0e93b30f9f7b71f18b963ca9ba5de3b",
+      "reward": 1,
+      "unit": "ISC"
+    },
+    {
+      "id": "383257",
+      "chainId": "8017",
+      "createdTimestamp": 1707408098,
+      "stability": "HIGH",
+      "miner": "0x1f6f37e92ac9ed2292144d0a12e6d8f9b0d2d25b",
+      "reward": 1,
+      "unit": "ISC"
+    },
+    {
+      "id": "383258",
+      "chainId": "8017",
+      "createdTimestamp": 1707408101,
+      "stability": "HIGH",
+      "miner": "0x1f6f37e92ac9ed2292144d0a12e6d8f9b0d2d25b",
+      "reward": 1,
+      "unit": "ISC"
+    },
+    {
+      "id": "383259",
+      "chainId": "8017",
+      "createdTimestamp": 1707408105,
+      "stability": "HIGH",
+      "miner": "0x1f6f37e92ac9ed2292144d0a12e6d8f9b0d2d25b",
+      "reward": 1,
+      "unit": "ISC"
     }
   ],
-  "totalPages": 30
+  "totalPages": 5454
 }
 ```
 
@@ -994,7 +1066,7 @@ HTTP Request: `GET /app/chains/:chain_id/blocks/:block_id/transactions`
 Parameters:
 | name | type | required | default |
 | --- | --- | --- | --- |
-| page | number | false | 0 |
+| page | number | true | 1 |
 | sort | string | false | null |
 | search | string | false | null |
 | start_date | number | false | null |
@@ -1041,7 +1113,7 @@ HTTP Request:
 Parameters:
 | name | type | required | default |
 | --- | --- | --- | --- |
-| page | number | false | 0 |
+| page | number | true | 1 |
 | sort | string | false | null |
 | search | string | false | null |
 | start_date | number | false | null |
@@ -1763,7 +1835,7 @@ HTTP Request: `GET /app/chains/:chain_id/contracts/:contract_id/transactions`
 Parameters:
 | name | type | required | default |
 | --- | --- | --- | --- |
-| page | number | false | 0 |
+| page | number | true | 1 |
 | sort | string | false | null |
 | search | string | false | null |
 | start_date | number | false | null |
@@ -1808,7 +1880,7 @@ HTTP Request: `GET /app/chains/:chain_id/evidence/:evidence_id/transactions`
 Parameters:
 | name | type | required | default |
 | --- | --- | --- | --- |
-| page | number | false | 0 |
+| page | number | true | 1 |
 | sort | string | false | null |
 | search | string | false | null |
 | start_date | number | false | null |
