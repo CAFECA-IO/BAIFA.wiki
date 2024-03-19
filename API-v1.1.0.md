@@ -1535,40 +1535,64 @@ Response Example:
 
 ## 019 - Get red flags data from a currency
 
-HTTP Request: `GET /app/currencies/:currency_id/red_flags`
+HTTP Request:
+
+1. `GET /app/currencies/:currency_id/red_flags`
+2. `GET /app/currencies/:currency_id/red_flags?page=1&sort=SORTING.NEWEST&search=&flag=&start_date=0&end_date=0`
 
 Parameters: none
 
 Request Example:
-`GET /app/currencies/btc/red_flags`
+`GET /app/currencies/:currency_id/red_flags?page=1&sort=SORTING.NEWEST&search=&flag=&start_date=0&end_date=0`
 
 Response Example:
 
 ```json
-[
-  {
-    "id": "4",
-    "chainId": "8017",
-    "chainName": "iSunCoin",
-    "redFlagType": "With Gambling Site",
-    "createdTimestamp": 1708568924
-  },
-  {
-    "id": "2",
-    "chainId": "8017",
-    "chainName": "iSunCoin",
-    "redFlagType": "With Mixing Service",
-    "createdTimestamp": 1708368924
-  },
-  {
-    "id": "1",
-    "chainId": "8017",
-    "chainName": "iSunCoin",
-    "redFlagType": "Multiple Receives",
-    "createdTimestamp": 1707954536
+{
+  "redFlagData": [
+    {
+      "id": "13",
+      "chainId": "8017",
+      "chainName": "iSunChain",
+      "redFlagType": "Large Deposit",
+      "createdTimestamp": 1710770700
+    },
+    {
+      "id": "12",
+      "chainId": "8017",
+      "chainName": "iSunChain",
+      "redFlagType": "Multiple Receives",
+      "createdTimestamp": 1710770600
+    }
+    // ... other red flags
+  ],
+  "chainName": "iSunCoin",
+  "totalPages": 2,
+  "redFlagTypes": [
+    "With Black List",
+    "Multiple Transfer",
+    "Large Deposit",
+    "With Gambling Site",
+    "With Mixing Service",
+    "With Darknet",
+    "Large Withdraw",
+    "Multiple Withdraw",
+    "Multiple Receives",
+    "Large Transfer"
+  ],
+  "redFlagTypeCodeMeaningObj": {
+    "0": "Multiple Transfer",
+    "1": "Multiple Receives",
+    "2": "Large Deposit",
+    "3": "With Mixing Service",
+    "4": "Multiple Withdraw",
+    "5": "With Gambling Site",
+    "6": "Large Withdraw",
+    "7": "With Black List",
+    "8": "With Darknet",
+    "9": "Large Transfer"
   }
-  // ... other red flags
-]
+}
 ```
 
 ## 020 - Get data from blacklist
@@ -3906,29 +3930,29 @@ Response Example:
 
 ```json
 {
-    "options": [
-        "With Black List",
-        "Multiple Transfer",
-        "Large Deposit",
-        "With Gambling Site",
-        "With Mixing Service",
-        "With Darknet",
-        "Large Withdraw",
-        "Multiple Withdraw",
-        "Multiple Receives",
-        "Large Transfer"
-    ],
-    "redFlagTypeMeaning": {
-        "0": "Multiple Transfer",
-        "1": "Multiple Receives",
-        "2": "Large Deposit",
-        "3": "With Mixing Service",
-        "4": "Multiple Withdraw",
-        "5": "With Gambling Site",
-        "6": "Large Withdraw",
-        "7": "With Black List",
-        "8": "With Darknet",
-        "9": "Large Transfer"
-    }
+  "options": [
+    "With Black List",
+    "Multiple Transfer",
+    "Large Deposit",
+    "With Gambling Site",
+    "With Mixing Service",
+    "With Darknet",
+    "Large Withdraw",
+    "Multiple Withdraw",
+    "Multiple Receives",
+    "Large Transfer"
+  ],
+  "redFlagTypeMeaning": {
+    "0": "Multiple Transfer",
+    "1": "Multiple Receives",
+    "2": "Large Deposit",
+    "3": "With Mixing Service",
+    "4": "Multiple Withdraw",
+    "5": "With Gambling Site",
+    "6": "Large Withdraw",
+    "7": "With Black List",
+    "8": "With Darknet",
+    "9": "Large Transfer"
+  }
 }
 ```
