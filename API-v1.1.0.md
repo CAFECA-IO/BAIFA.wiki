@@ -1479,7 +1479,10 @@ Response Example:
     // ... other currencies
   ],
   "totalPages": 1,
-  "chainIdTypes": ["8017"]
+  "chainNameTypes": ["iSunChain"],
+  "chainIdNameObj": {
+    "8017": "iSunChain"
+  }
 }
 ```
 
