@@ -3892,3 +3892,43 @@ Response Example:
   }
 }
 ```
+
+## 034 - Get /app/red_flags menu options
+
+HTTP Request:`GET /app/red_flags/menu_options`
+
+Parameters: none
+
+Request Example:
+`GET /app/red_flags/menu_options`
+
+Response Example:
+
+```json
+{
+    "options": [
+        "With Black List",
+        "Multiple Transfer",
+        "Large Deposit",
+        "With Gambling Site",
+        "With Mixing Service",
+        "With Darknet",
+        "Large Withdraw",
+        "Multiple Withdraw",
+        "Multiple Receives",
+        "Large Transfer"
+    ],
+    "redFlagTypeMeaning": {
+        "0": "Multiple Transfer",
+        "1": "Multiple Receives",
+        "2": "Large Deposit",
+        "3": "With Mixing Service",
+        "4": "Multiple Withdraw",
+        "5": "With Gambling Site",
+        "6": "Large Withdraw",
+        "7": "With Black List",
+        "8": "With Darknet",
+        "9": "Large Transfer"
+    }
+}
+```
