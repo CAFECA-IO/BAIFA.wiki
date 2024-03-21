@@ -717,6 +717,7 @@ List:
 - 031 - `GET /app/chains/:chain_id/evidence/:evidence_id/balance_sheet`
 - 032 - `GET /app/chains/:chain_id/evidence/:evidence_id/comprehensive_income`
 - 033 - `GET /app/chains/:chain_id/evidence/:evidence_id/cash_flow`
+- 034 - `GET /app/red_flags/menu_options`
 
 ## 001 - Homepage Data
 
@@ -3957,5 +3958,44 @@ Response Example:
     "8": "With Darknet",
     "9": "Large Transfer"
   }
+}
+```
+
+## 035 - Get transactions of a red flag
+
+HTTP Request: `GET /app/red_flags/:red_flag_id/transactions`
+
+Parameters: red_flag_id, page, sort, search, start_date, end_date
+
+Request Example: `GET /app/red_flags/:red_flag_id/transactions?page=1&sort=&search=&start_date=&end_date=`
+
+Response Example:
+
+```json
+{
+  "transactions": [
+    {
+      "id": "0x2f8697d23e75b0c14c9792c452ebb27b7c39125eb84e2cc0a18693c62d78e58c",
+      "chainId": "8017",
+      "createdTimestamp": 1702616791,
+      "from": [
+        {
+          "address": "0x048adee1b0e93b30f9f7b71f18b963ca9ba5de3b",
+          "type": "address"
+        }
+      ],
+      "to": [
+        {
+          "address": "0x048adee1b0e93b30f9f7b71f18b963ca9ba5de3b",
+          "type": "address"
+        }
+      ],
+      "status": "Success",
+      "type": "Normal"
+    }
+    // ... more transactions
+  ],
+  "totalPages": 1,
+  "transactionCount": 6
 }
 ```
