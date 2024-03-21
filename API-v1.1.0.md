@@ -718,6 +718,7 @@ List:
 - 032 - `GET /app/chains/:chain_id/evidence/:evidence_id/comprehensive_income`
 - 033 - `GET /app/chains/:chain_id/evidence/:evidence_id/cash_flow`
 - 034 - `GET /app/red_flags/menu_options`
+- 035 - `GET /app/red_flags/:red_flag_id/transactions`
 
 ## 001 - Homepage Data
 
@@ -1707,48 +1708,24 @@ HTTP Request: `GET /app/red_flags/:red_flag_id`
 
 Parameters: none
 
-Request Example: `GET /app/red_flags/140050038`
+Request Example: `GET /app/red_flags/1`
 
 Response Example:
 
 ```json
 {
-  "id": "140050038",
-  "chainId": "usdt",
-  "chain_name": "iSunChain",
-  "redFlagType": "RED_FLAG_DETAIL_PAGE.FLAG_TYPE_MULTIPLE_WITHDRAW",
-  "createdTimestamp": 1686579200,
+  "id": "1",
+  "chainId": "8017",
+  "redFlagType": "Multiple Transfer",
+  "createdTimestamp": 1702615885,
   "interactedAddresses": [
     {
-      "id": "122134",
-      "chainId": "eth"
-    },
-    {
-      "id": "134325",
-      "chainId": "usdt"
+      "id": "0x048adee1b0e93b30f9f7b71f18b963ca9ba5de3b",
+      "chainId": "8017"
     }
   ],
-  "totalAmount": 100,
-  "unit": "USDT",
-  "transactionHistoryData": [
-    {
-      "id": "918402",
-      "chainId": "btc",
-      "createdTimestamp": 1686579229,
-      "from": [{ "type": "address", "address": "912299" }],
-      "to": [{ "type": "contract", "address": "110132" }],
-      "status": "SUCCESS"
-    },
-    {
-      "id": "912299",
-      "chainId": "btc",
-      "createdTimestamp": 1687860718,
-      "from": [{ "type": "address", "address": "110132" }],
-      "to": [{ "type": "contract", "address": "310683" }],
-      "status": "PENDING"
-    }
-    //...
-  ]
+  "totalAmount": "1000",
+  "unit": "LIZ"
 }
 ```
 
