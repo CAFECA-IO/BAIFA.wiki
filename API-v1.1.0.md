@@ -1177,6 +1177,7 @@ Response Example:
   "createdTimestamp": 1688342795,
   "from": [{ "type": "address", "address": "130294" }],
   "to": [{ "type": "contract", "address": "310071" }],
+  "input": "0x",
   "evidenceId": "530029",
   "value": 0.01,
   "fee": 0.01,
