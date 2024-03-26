@@ -18,142 +18,153 @@ HTTP EXAMPLE : GET firstProject/TBDJH4gK8Lp0Z/balanceSheet/
 
 ```json
 {
-  "id": "first_report",
-  "reportStartTime": "1702359779",
-  "reportEndTime": "1702359781",
-  "totalAssetsFairValue": "9900.99",
-  "totalLiabilitiesAndEquityFairValue": "9900.99",
+  "reportID": "report_123",
+  "reportName": "Q1 Financial Report",
+  "reportStartTime": 1617235200,
+  "reportEndTime": 1625097600,
+  "reportType": "balance sheet",
+  "totalAssetsFairValue": "150000",
+  "totalLiabilitiesAndEquityFairValue": "150000",
   "assets": {
-    "totalAmountFairValue": "9900.99",
+    "fairValue": "100000",
     "details": {
       "cryptocurrency": {
-        "totalAmountFairValue": "9900.99",
+        "fairValue": "50000",
         "breakdown": {
-          "USDT": {
-            "amount": "10001.0",
-            "fairValue": "9900.99"
+          "BTC": {
+            "amount": "1",
+            "fairValue": "30000"
           },
           "ETH": {
-            "amount": "0.0",
-            "fairValue": "0.0"
+            "amount": "10",
+            "fairValue": "15000"
           },
-          "BTC": {
-            "amount": "0.0",
-            "fairValue": "0.0"
+          "USDT": {
+            "amount": "5000",
+            "fairValue": "5000"
           }
         }
       },
       "cashAndCashEquivalent": {
-        "totalAmountFairValue": "0.0",
+        "fairValue": "10000",
         "breakdown": {
           "USD": {
-            "amount": "0.0",
-            "fairValue": "0.0"
+            "amount": "8000",
+            "fairValue": "8000"
           }
         }
       },
       "accountsReceivable": {
-        "totalAmountFairValue": "0.0",
+        "fairValue": "50000",
         "breakdown": {
-          "USDT": {
-            "amount": "0.0",
-            "fairValue": "0.0"
+          "BTC": {
+            "amount": "1",
+            "fairValue": "30000"
           },
-          "BTC": {},
-          "ETH": {}
+          "ETH": {
+            "amount": "10",
+            "fairValue": "15000"
+          },
+          "USDT": {
+            "amount": "5000",
+            "fairValue": "5000"
+          }
         }
       }
     }
   },
+  "nonAssets": {
+    "fairValue": "0"
+  },
   "liabilities": {
-    "totalAmountFairValue": "9890.1",
+    "fairValue": "30000",
     "details": {
       "userDeposit": {
-        "totalAmountFairValue": "9890.1",
+        "fairValue": "60000",
         "breakdown": {
-          "USDT": {
-            "amount": "9990.0",
-            "fairValue": "9890.1"
-          },
-          "USD": {
-            "amount": "0.0",
-            "fairValue": "0.0"
+          "BTC": {
+            "amount": "1.5",
+            "fairValue": "45000"
           },
           "ETH": {
-            "amount": "0.0",
-            "fairValue": "0.0"
+            "amount": "20",
+            "fairValue": "10000"
           },
-          "BTC": {
-            "amount": "0.0",
-            "fairValue": "0.0"
+          "USDT": {
+            "amount": "10000",
+            "fairValue": "10000"
+          },
+          "USD": {
+            "amount": "5000",
+            "fairValue": "5000"
           }
         }
       },
       "accountsPayable": {
-        "totalAmountFairValue": {},
+        "fairValue": "60000",
         "breakdown": {
-          "USDT": {
-            "amount": {},
-            "fairValue": {}
-          },
-          "USD": {
-            "amount": {},
-            "fairValue": {}
-          },
           "BTC": {
-            "amount": {},
-            "fairValue": {}
+            "amount": "1.5",
+            "fairValue": "45000"
           },
           "ETH": {
-            "amount": {},
-            "fairValue": {}
+            "amount": "20",
+            "fairValue": "10000"
+          },
+          "USDT": {
+            "amount": "10000",
+            "fairValue": "10000"
+          },
+          "USD": {
+            "amount": "5000",
+            "fairValue": "5000"
           }
         }
       }
     }
   },
   "equity": {
-    "totalAmountFairValue": "10.89",
+    "fairValue": "20000",
     "details": {
       "retainedEarning": {
-        "totalAmountFairValue": "10.89",
+        "fairValue": "60000",
         "breakdown": {
-          "USDT": {
-            "amount": "11.0",
-            "fairValue": "10.89"
+          "BTC": {
+            "amount": "1.5",
+            "fairValue": "45000"
           },
           "ETH": {
-            "amount": "0.0",
-            "fairValue": "0.0"
+            "amount": "20",
+            "fairValue": "10000"
           },
-          "BTC": {
-            "amount": "0.0",
-            "fairValue": "0.0"
+          "USDT": {
+            "amount": "10000",
+            "fairValue": "10000"
           },
           "USD": {
-            "amount": "0.0",
-            "fairValue": "0.0"
+            "amount": "5000",
+            "fairValue": "5000"
           }
         }
       },
       "otherCapitalReserve": {
-        "fairValue": "0.0",
+        "fairValue": "60000",
         "breakdown": {
-          "USD": {
-            "amount": "0.0",
-            "fairValue": "0.0"
-          },
-          "USDT": {
-            "amount": "0.0",
-            "fairValue": "0.0"
+          "BTC": {
+            "amount": "1.5",
+            "fairValue": "45000"
           },
           "ETH": {
-            "amount": "0.0",
-            "fairValue": "0.0"
+            "amount": "20",
+            "fairValue": "10000"
           },
-          "BTC": {
-            "amount": "0.0",
-            "fairValue": "0.0"
+          "USDT": {
+            "amount": "10000",
+            "fairValue": "10000"
+          },
+          "USD": {
+            "amount": "5000",
+            "fairValue": "5000"
           }
         }
       }
@@ -423,255 +434,257 @@ HTTP EXAMPLE : GET firstProject/TBDJH4gK8Lp0Z/balanceSheet/
 
 ```json
 {
-  "id": "first_report",
-  "reportStartTime": "1702359779",
-  "reportEndTime": "1702359781",
-  "netProfit": "11.11",
+  "reportType": "comprehensive income",
+  "reportID": "RPT123456",
+  "reportName": "Comprehensive Income Report - March 2023",
+  "reportStartTime": 1677628800000,
+  "reportEndTime": 1679887999999,
+  "netProfit": "15000",
   "income": {
-    "weightedAverageCost": "0.0",
+    "weightedAverageCost": "0.95",
     "details": {
       "depositFee": {
-        "weightedAverageCost": "11.11",
+        "weightedAverageCost": "1.00",
         "breakdown": {
           "USDT": {
-            "amount": "11.0",
-            "weightedAverageCost": "11.11"
+            "amount": "1000",
+            "weightedAverageCost": "0.99"
           },
           "ETH": {
-            "amount": "0.0",
-            "weightedAverageCost": "0.0"
+            "amount": "5",
+            "weightedAverageCost": "2000"
           },
           "BTC": {
-            "amount": "0.0",
-            "weightedAverageCost": "0.0"
+            "amount": "1",
+            "weightedAverageCost": "30000"
           },
           "USD": {
-            "amount": "0.0",
-            "weightedAverageCost": "0.0"
+            "amount": "500",
+            "weightedAverageCost": "1"
           }
         }
       },
       "withdrawalFee": {
-        "weightedAverageCost": "0.0",
+        "weightedAverageCost": "1.00",
         "breakdown": {
           "USDT": {
-            "amount": "0.0",
-            "weightedAverageCost": "0.0"
+            "amount": "1000",
+            "weightedAverageCost": "0.99"
           },
           "ETH": {
-            "amount": "0.0",
-            "weightedAverageCost": "0.0"
+            "amount": "5",
+            "weightedAverageCost": "2000"
           },
           "BTC": {
-            "amount": "0.0",
-            "weightedAverageCost": "0.0"
+            "amount": "1",
+            "weightedAverageCost": "30000"
           },
           "USD": {
-            "amount": "0.0",
-            "weightedAverageCost": "0.0"
+            "amount": "500",
+            "weightedAverageCost": "1"
           }
         }
       },
       "tradingFee": {
-        "weightedAverageCost": "0.0",
+        "weightedAverageCost": "1.00",
         "breakdown": {
+          "USDT": {
+            "amount": "1000",
+            "weightedAverageCost": "0.99"
+          },
           "ETH": {
-            "amount": "0.0",
-            "weightedAverageCost": "0.0"
+            "amount": "5",
+            "weightedAverageCost": "2000"
           },
           "BTC": {
-            "amount": "0.0",
-            "weightedAverageCost": "0.0"
-          },
-          "USDT": {
-            "amount": "0.0",
-            "weightedAverageCost": "0.0"
+            "amount": "1",
+            "weightedAverageCost": "30000"
           },
           "USD": {
-            "amount": "0.0",
-            "weightedAverageCost": "0.0"
+            "amount": "500",
+            "weightedAverageCost": "1"
           }
         }
-      }
-    },
-    "spreadFee": {
-      "weightedAverageCost": "0.0",
-      "breakdown": {
-        "ETH": {
-          "amount": "0.0",
-          "weightedAverageCost": "0.0"
-        },
-        "BTC": {
-          "amount": "0.0",
-          "weightedAverageCost": "0.0"
-        },
-        "USDT": {
-          "amount": "0.0",
-          "weightedAverageCost": "0.0"
-        },
-        "USD": {
-          "amount": "0.0",
-          "weightedAverageCost": "0.0"
+      },
+      "spreadFee": {
+        "weightedAverageCost": "1.00",
+        "breakdown": {
+          "USDT": {
+            "amount": "1000",
+            "weightedAverageCost": "0.99"
+          },
+          "ETH": {
+            "amount": "5",
+            "weightedAverageCost": "2000"
+          },
+          "BTC": {
+            "amount": "1",
+            "weightedAverageCost": "30000"
+          },
+          "USD": {
+            "amount": "500",
+            "weightedAverageCost": "1"
+          }
         }
-      }
-    },
-    "liquidationFee": {
-      "weightedAverageCost": "0.0",
-      "breakdown": {
-        "ETH": {
-          "amount": "0.0",
-          "weightedAverageCost": "0.0"
-        },
-        "BTC": {
-          "amount": "0.0",
-          "weightedAverageCost": "0.0"
-        },
-        "USDT": {
-          "amount": "0.0",
-          "weightedAverageCost": "0.0"
-        },
-        "USD": {
-          "amount": "0.0",
-          "weightedAverageCost": "0.0"
+      },
+      "liquidationFee": {
+        "weightedAverageCost": "1.00",
+        "breakdown": {
+          "USDT": {
+            "amount": "1000",
+            "weightedAverageCost": "0.99"
+          },
+          "ETH": {
+            "amount": "5",
+            "weightedAverageCost": "2000"
+          },
+          "BTC": {
+            "amount": "1",
+            "weightedAverageCost": "30000"
+          },
+          "USD": {
+            "amount": "500",
+            "weightedAverageCost": "1"
+          }
         }
-      }
-    },
-    "guaranteedStopLossFee": {
-      "weightedAverageCost": "0.0",
-      "breakdown": {
-        "ETH": {
-          "amount": "0.0",
-          "weightedAverageCost": "0.0"
-        },
-        "BTC": {
-          "amount": "0.0",
-          "weightedAverageCost": "0.0"
-        },
-        "USDT": {
-          "amount": "0.0",
-          "weightedAverageCost": "0.0"
-        },
-        "USD": {
-          "amount": "0.0",
-          "weightedAverageCost": "0.0"
+      },
+      "guaranteedStopLossFee": {
+        "weightedAverageCost": "1.00",
+        "breakdown": {
+          "USDT": {
+            "amount": "1000",
+            "weightedAverageCost": "0.99"
+          },
+          "ETH": {
+            "amount": "5",
+            "weightedAverageCost": "2000"
+          },
+          "BTC": {
+            "amount": "1",
+            "weightedAverageCost": "30000"
+          },
+          "USD": {
+            "amount": "500",
+            "weightedAverageCost": "1"
+          }
         }
       }
     }
   },
   "costs": {
-    "weightedAverageCost": "0.0",
+    "weightedAverageCost": "0.90",
     "details": {
       "technicalProviderFee": {
-        "weightedAverageCost": "0.0",
+        "weightedAverageCost": "1.00",
         "breakdown": {
+          "USDT": {
+            "amount": "1000",
+            "weightedAverageCost": "0.99"
+          },
           "ETH": {
-            "amount": "0.0",
-            "weightedAverageCost": "0.0"
+            "amount": "5",
+            "weightedAverageCost": "2000"
           },
           "BTC": {
-            "amount": "0.0",
-            "weightedAverageCost": "0.0"
-          },
-          "USDT": {
-            "amount": "0.0",
-            "weightedAverageCost": "0.0"
+            "amount": "1",
+            "weightedAverageCost": "30000"
           },
           "USD": {
-            "amount": "0.0",
-            "weightedAverageCost": "0.0"
+            "amount": "500",
+            "weightedAverageCost": "1"
           }
         }
       },
       "marketDataProviderFee": {
-        "weightedAverageCost": "0.0"
+        "weightedAverageCost": "0.85"
       },
       "newCoinListingCost": {
-        "weightedAverageCost": "0.0"
+        "weightedAverageCost": "0.80"
       }
     }
   },
   "operatingExpenses": {
-    "weightedAverageCost": "0.0",
+    "weightedAverageCost": "0.75",
     "details": {
-      "salaries": "0.0",
-      "rent": "0.0",
-      "marketing": "0.0",
+      "salaries": "20000",
+      "rent": "5000",
+      "marketing": "3000",
       "rebateExpenses": {
-        "weightedAverageCost": "0.0",
+        "weightedAverageCost": "1.00",
         "breakdown": {
+          "USDT": {
+            "amount": "1000",
+            "weightedAverageCost": "0.99"
+          },
           "ETH": {
-            "amount": "0.0",
-            "weightedAverageCost": "0.0"
+            "amount": "5",
+            "weightedAverageCost": "2000"
           },
           "BTC": {
-            "amount": "0.0",
-            "weightedAverageCost": "0.0"
-          },
-          "USDT": {
-            "amount": "0.0",
-            "weightedAverageCost": "0.0"
+            "amount": "1",
+            "weightedAverageCost": "30000"
           },
           "USD": {
-            "amount": "0.0",
-            "weightedAverageCost": "0.0"
+            "amount": "500",
+            "weightedAverageCost": "1"
           }
         }
       }
     }
   },
   "financialCosts": {
-    "weightedAverageCost": "0.0",
+    "weightedAverageCost": "0.70",
     "details": {
-      "interestExpense": "0.0",
+      "interestExpense": "1000",
+      "fiatToCryptocurrencyConversionLosses": "500",
+      "cryptocurrencyToFiatConversionLosses": "300",
+      "fiatToFiatConversionLosses": "200",
       "cryptocurrencyForexLosses": {
-        "weightedAverageCost": "0.0",
+        "weightedAverageCost": "1.00",
         "breakdown": {
+          "USDT": {
+            "amount": "1000",
+            "weightedAverageCost": "0.99"
+          },
           "ETH": {
-            "amount": "0.0",
-            "weightedAverageCost": "0.0"
+            "amount": "5",
+            "weightedAverageCost": "2000"
           },
           "BTC": {
-            "amount": "0.0",
-            "weightedAverageCost": "0.0"
-          },
-          "USDT": {
-            "amount": "0.0",
-            "weightedAverageCost": "0.0"
+            "amount": "1",
+            "weightedAverageCost": "30000"
           },
           "USD": {
-            "amount": "0.0",
-            "weightedAverageCost": "0.0"
+            "amount": "500",
+            "weightedAverageCost": "1"
           }
         }
-      },
-      "fiatToCryptocurrencyConversionLosses": "0.0",
-      "cryptocurrencyToFiatConversionLosses": "0.0",
-      "fiatToFiatConversionLosses": "0.0"
+      }
     }
   },
   "otherGainLosses": {
-    "weightedAverageCost": "0.0",
+    "weightedAverageCost": "0.65",
     "details": {
-      "investmentGains": "0.0",
-      "forexGains": "0.0",
+      "investmentGains": "800",
+      "forexGains": "600",
       "cryptocurrencyGains": {
-        "weightedAverageCost": "0.0",
+        "weightedAverageCost": "1.00",
         "breakdown": {
           "USDT": {
-            "amount": "0.0",
-            "weightedAverageCost": "0.0"
+            "amount": "1000",
+            "weightedAverageCost": "0.99"
           },
           "ETH": {
-            "amount": "0.0",
-            "weightedAverageCost": "0.0"
+            "amount": "5",
+            "weightedAverageCost": "2000"
           },
           "BTC": {
-            "amount": "0.0",
-            "weightedAverageCost": "0.0"
+            "amount": "1",
+            "weightedAverageCost": "30000"
           },
           "USD": {
-            "amount": "0.0",
-            "weightedAverageCost": "0.0"
+            "amount": "500",
+            "weightedAverageCost": "1"
           }
         }
       }
