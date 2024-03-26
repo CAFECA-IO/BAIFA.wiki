@@ -1557,12 +1557,12 @@ Response Example:
 HTTP Request:
 
 1. `GET /app/currencies/:currency_id/red_flags`
-2. `GET /app/currencies/:currency_id/red_flags?page=1&sort=SORTING.NEWEST&search=&flag=&start_date=0&end_date=0`
+2. `GET /app/currencies/:currency_id/red_flags?page=1&offset=10&sort=desc&search=&flag=&start_date=&end_date=`
 
-Parameters: none
+Parameters: page / offset / sort / search / flag / start_date / end_date
 
 Request Example:
-`GET /app/currencies/:currency_id/red_flags?page=1&sort=SORTING.NEWEST&search=&flag=&start_date=0&end_date=0`
+`GET /app/currencies/:currency_id/red_flags?page=1&offset=10&sort=desc&search=&flag=&start_date=&end_date=`
 
 Response Example:
 
@@ -1570,47 +1570,23 @@ Response Example:
 {
   "redFlagData": [
     {
-      "id": "13",
+      "id": "19",
       "chainId": "8017",
       "chainName": "iSunChain",
       "redFlagType": "Large Deposit",
       "createdTimestamp": 1710770700
     },
     {
-      "id": "12",
+      "id": "10",
       "chainId": "8017",
       "chainName": "iSunChain",
-      "redFlagType": "Multiple Receives",
-      "createdTimestamp": 1710770600
+      "redFlagType": "Large Transfer",
+      "createdTimestamp": 1710432444
     }
     // ... other red flags
   ],
-  "chainName": "iSunCoin",
-  "totalPages": 2,
-  "redFlagTypes": [
-    "With Black List",
-    "Multiple Transfer",
-    "Large Deposit",
-    "With Gambling Site",
-    "With Mixing Service",
-    "With Darknet",
-    "Large Withdraw",
-    "Multiple Withdraw",
-    "Multiple Receives",
-    "Large Transfer"
-  ],
-  "redFlagTypeCodeMeaningObj": {
-    "0": "Multiple Transfer",
-    "1": "Multiple Receives",
-    "2": "Large Deposit",
-    "3": "With Mixing Service",
-    "4": "Multiple Withdraw",
-    "5": "With Gambling Site",
-    "6": "Large Withdraw",
-    "7": "With Black List",
-    "8": "With Darknet",
-    "9": "Large Transfer"
-  }
+  "chainName": "iSunChain",
+  "totalPages": 2
 }
 ```
 
@@ -1619,7 +1595,7 @@ Response Example:
 HTTP Request:
 
 1. `GET /app/blacklist`
-2. `GET /app/blacklist?page=1&sort=SORTING.NEWEST&search=&tag=`
+2. `GET /app/blacklist?page=1&sort=desc&search=&tag=`
 
 Parameters: page / sort / search / tag
 
@@ -1631,36 +1607,27 @@ Response Example:
 {
   "blacklist": [
     {
-      "id": "2",
+      "id": "10",
       "chainId": "8017",
-      "createdTimestamp": 1702579473,
-      "address": "0x2390b5b1da7a78266111143d503d50c4636f5680",
-      "tagName": "Thief",
-      "targetType": "address",
-      "latestActiveTime": 1709278572
-    },
-    {
-      "id": "5",
-      "chainId": "8017",
-      "createdTimestamp": 1704379473,
+      "createdTimestamp": 1708035766,
       "address": "0x048adee1b0e93b30f9f7b71f18b963ca9ba5de3b",
-      "tagName": "Hacker",
+      "tagName": "thief",
       "targetType": "address",
-      "latestActiveTime": 1708056329
+      "latestActiveTime": 1711267904
     },
     {
       "id": "3",
       "chainId": "8017",
-      "createdTimestamp": 1702589400,
-      "address": "0x044f9b94eb9b4149300b91702c346f26137b7c20",
-      "tagName": "Mixer",
-      "targetType": "contract",
-      "latestActiveTime": 1702616831
+      "createdTimestamp": 1707621071,
+      "address": "0x2390b5b1da7a78266111143d503d50c4636f5680",
+      "tagName": "thief",
+      "targetType": "address",
+      "latestActiveTime": 1711004998
     }
-    // ...other blacklisted addresses
+    // ... other blacklists
   ],
-  "totalPages": 3,
-  "tagNameOptions": ["Thief", "Mixer", "Hacker"]
+  "totalPages": 2,
+  "tagNameOptions": ["hacker", "thief", "mixer"]
 }
 ```
 
@@ -1669,13 +1636,13 @@ Response Example:
 HTTP Request:
 
 - `GET /app/red_flags`
-- `GET /app/red_flags?page=1&sort=SORTING.NEWEST&search=&flag=&start_date=0&end_date=0`
+- `GET /app/red_flags?page=1&sort=desc&search=&flag=0&start_date=&end_date=`
 
-Parameters: `page`, `sort`, `search`, `flag`, `start_date` (timestamp in sec), `end_date` (timestamp in sec)
+Parameters: page / sort / search / flag / start_date / end_date
 
 Request Example:
 
-- `GET /app/red_flags`
+- `GET /app/red_flags?page=1&sort=desc&search=&flag=0&start_date=&end_date=`
 
 Response Example:
 
@@ -1683,36 +1650,22 @@ Response Example:
 {
   "redFlagData": [
     {
-      "id": "15",
+      "id": "45",
       "chainId": "8017",
       "chainName": "iSunChain",
-      "redFlagType": "Multiple Receives",
-      "createdTimestamp": 1709198364
+      "redFlagType": "Multiple Transfer",
+      "createdTimestamp": 1711400000
+    },
+    {
+      "id": "40",
+      "chainId": "8017",
+      "chainName": "iSunChain",
+      "redFlagType": "Multiple Transfer",
+      "createdTimestamp": 1711400000
     }
     // ... other red flags
   ],
-  "totalPages": 3,
-  "allRedFlagTypes": [
-    "With Black List",
-    "With Mixing Service",
-    "Large Withdraw",
-    "With Gambling Site",
-    "Large Deposit",
-    "Multiple Receives",
-    "Multiple Withdraw"
-  ],
-  "redFlagTypeCodeMeaningObj": {
-    "0": "Multiple Transfer",
-    "1": "Multiple Receives",
-    "2": "Large Deposit",
-    "3": "With Mixing Service",
-    "4": "Multiple Withdraw",
-    "5": "With Gambling Site",
-    "6": "Large Withdraw",
-    "7": "With Black List",
-    "8": "With Darknet",
-    "9": "Large Transfer"
-  }
+  "totalPages": 1
 }
 ```
 
@@ -2028,11 +1981,14 @@ Response Example:
 
 ## 030 - Get transactions of a currency
 
-HTTP Request: `GET /app/currencies/:currency_id/transactions`
+HTTP Request:
 
-Parameters: currency_id, page, sort, search, start_date, end_date
+- `GET /app/currencies/:currency_id/transactions`
+- `GET /app/currencies/:currency_id/transactions?page=1&sort=desc&search=&start_date=&end_date=`
 
-Request Example: `GET /app/currencies/:currency_id/transactions?page=1&sort=&search=&start_date=&end_date=`
+Parameters: page / sort / search / start_date / end_date
+
+Request Example: `GET /app/currencies/:currency_id/transactions?page=1&sort=desc&search=&start_date=&end_date=`
 
 Response Example:
 
@@ -2040,23 +1996,28 @@ Response Example:
 {
   "transactions": [
     {
-      "id": "0x61e390d872b02a0991501367980c6df07d501cd328354c950ebc1992150f7198",
+      "id": "0xc2767d490b4ad61ffcf72cbe7da697b469363ea52a8560e9aa30595d6769c8f7",
       "chainId": "8017",
-      "createdTimestamp": 1708056329,
+      "createdTimestamp": 1707308929,
       "from": [
         {
           "type": "address",
           "address": "0x048adee1b0e93b30f9f7b71f18b963ca9ba5de3b"
         }
       ],
-      "to": [],
+      "to": [
+        {
+          "type": "address",
+          "address": "0x5df5a902b83ce78f493dfb3e62afbd08c34ce9b6"
+        }
+      ],
       "type": "Crypto Currency",
       "status": "Success"
     }
     // ... other transactions
   ],
-  "totalPages": 4,
-  "transactionCount": 36
+  "totalPages": 2,
+  "transactionCount": 16
 }
 ```
 
@@ -3926,18 +3887,18 @@ Response Example:
 ```json
 {
   "options": [
+    "Multiple Receives",
+    "Large Deposit",
+    "With Mixing Service",
+    "Multiple Withdraw",
+    "With Gambling Site",
+    "Large Withdraw",
     "With Black List",
     "Multiple Transfer",
-    "Large Deposit",
-    "With Gambling Site",
-    "With Mixing Service",
-    "With Darknet",
-    "Large Withdraw",
-    "Multiple Withdraw",
-    "Multiple Receives",
-    "Large Transfer"
+    "Large Transfer",
+    "With Darknet"
   ],
-  "redFlagTypeMeaning": {
+  "redFlagTypeCodeMeaningObj": {
     "0": "Multiple Transfer",
     "1": "Multiple Receives",
     "2": "Large Deposit",
@@ -3954,11 +3915,14 @@ Response Example:
 
 ## 035 - Get transactions of a red flag
 
-HTTP Request: `GET /app/red_flags/:red_flag_id/transactions`
+HTTP Request:
 
-Parameters: red_flag_id, page, sort, search, start_date, end_date
+- `GET /app/red_flags/:red_flag_id/transactions`
+- `GET /app/red_flags/:red_flag_id/transactions?page=1&sort=desc&search=&start_date=&end_date=`
 
-Request Example: `GET /app/red_flags/:red_flag_id/transactions?page=1&sort=&search=&start_date=&end_date=`
+Parameters: page, sort, search, start_date, end_date
+
+Request Example: `GET /app/red_flags/:red_flag_id/transactions?page=1&sort=desc&search=&start_date=&end_date=`
 
 Response Example:
 
