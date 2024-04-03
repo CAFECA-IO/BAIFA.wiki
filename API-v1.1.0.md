@@ -1469,11 +1469,11 @@ Response Example:
 HTTP Request:
 
 1. `GET /app/currencies`
-2. `GET /app/currencies?page=1&sort=asc&search=&type=`
+2. `GET /app/currencies?page=1&offset=10&sort=asc&search=&type=`
 
-Parameters: page / sort / search / type
+Parameters: page / offset / sort / search / type
 
-Request Example: `GET /app/currencies?page=1&sort=asc&search=&type=`
+Request Example: `GET /app/currencies?page=1&offset=10&sort=asc&search=&type=`
 
 Response Example:
 
@@ -1636,13 +1636,13 @@ Response Example:
 HTTP Request:
 
 - `GET /app/red_flags`
-- `GET /app/red_flags?page=1&sort=desc&search=&flag=0&start_date=&end_date=`
+- `GET /app/red_flags?page=1&offset=10&sort=desc&search=&flag=0&start_date=&end_date=`
 
-Parameters: page / sort / search / flag / start_date / end_date
+Parameters: page / offset / sort / search / flag / start_date / end_date
 
 Request Example:
 
-- `GET /app/red_flags?page=1&sort=desc&search=&flag=0&start_date=&end_date=`
+- `GET /app/red_flags?page=1&offset=10&sort=desc&search=&flag=0&start_date=&end_date=`
 
 Response Example:
 
@@ -1931,12 +1931,12 @@ Response Example:
 
 ## 028 - Get 100 top holders of a currency
 
-HTTP Request: `GET /app/currencies/:currency_id/top100Holders?page=1&search=`
+HTTP Request: `GET /app/currencies/:currency_id/top100Holders?page=1&offset=10&search=`
 
-Parameters: currency_id, page, search
+Parameters: currency_id / page / offset / search
 
 Request Example:
-`GET /app/currencies/0x0000000000000000000000000000000000000000/top100Holders?page=1&search=`
+`GET /app/currencies/0x0000000000000000000000000000000000000000/top100Holders?page=1&offset=10&search=`
 
 Response Example:
 
@@ -1984,11 +1984,11 @@ Response Example:
 HTTP Request:
 
 - `GET /app/currencies/:currency_id/transactions`
-- `GET /app/currencies/:currency_id/transactions?page=1&sort=desc&search=&start_date=&end_date=`
+- `GET /app/currencies/:currency_id/transactions?page=1&offset=10&sort=desc&search=&start_date=&end_date=`
 
-Parameters: page / sort / search / start_date / end_date
+Parameters: page / offset / sort / search / start_date / end_date
 
-Request Example: `GET /app/currencies/:currency_id/transactions?page=1&sort=desc&search=&start_date=&end_date=`
+Request Example: `GET /app/currencies/:currency_id/transactions?page=1&offset=10&sort=desc&search=&start_date=&end_date=`
 
 Response Example:
 
@@ -3918,11 +3918,11 @@ Response Example:
 HTTP Request:
 
 - `GET /app/red_flags/:red_flag_id/transactions`
-- `GET /app/red_flags/:red_flag_id/transactions?page=1&sort=desc&search=&start_date=&end_date=`
+- `GET /app/red_flags/:red_flag_id/transactions?page=1&offset=10&sort=desc&search=&start_date=&end_date=`
 
-Parameters: page, sort, search, start_date, end_date
+Parameters: page / offset / sort / search / start_date / end_date
 
-Request Example: `GET /app/red_flags/:red_flag_id/transactions?page=1&sort=desc&search=&start_date=&end_date=`
+Request Example: `GET /app/red_flags/:red_flag_id/transactions?page=1&offset=10&sort=desc&search=&start_date=&end_date=`
 
 Response Example:
 
