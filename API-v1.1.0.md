@@ -732,6 +732,12 @@ List:
 - 033 - `GET /app/chains/:chain_id/evidence/:evidence_id/cash_flow`
 - 034 - `GET /app/red_flags/menu_options`
 - 035 - `GET /app/red_flags/:red_flag_id/transactions`
+- 101 - `GET /app/tracking_tool/add_address/following_list`
+- 102 - `GET /app/tracking_tool/add_address/address_suggestion`
+- 103 - `GET /app/tracking_tool/filter/chain_suggestion`
+- 104 - `GET /app/tracking_tool/filter/currency_suggestion`
+- 105 - `GET /app/tracking_tool/interaction_list`
+- 106 - `GET /app/tracking_tool/relation_analysis`
 
 ## 001 - Homepage Data
 
@@ -3952,5 +3958,151 @@ Response Example:
   ],
   "totalPages": 1,
   "transactionCount": 6
+}
+```
+
+## 101 - Get tracking tool address list 
+
+HTTP Request: `GET /app/tracking_tool/add_address/following_list`
+
+Parameters: none
+
+Request Example: `GET /app/tracking_tool/add_address/following_list`
+
+Response Example:
+
+```json
+[
+    "0x0000000000000000000000000000000000000000",
+    "0xe9a4d3f2439d0fbfe3898afcdb7dbefc92bd5c6f",
+    "0xd8a149a2e906613cb1e5c0fff675af2636cf77bf",
+    "0xd26b3236c4f4e6df16b41eecf18a1c573abdb75e",
+]
+```
+
+## 102 - Get tracking tool address suggestion
+
+HTTP Request: `GET /app/tracking_tool/add_address/address_suggestion`
+
+Parameters: 
+
+| name | type | required | default |
+| --- | --- | --- | --- |
+| search_input | string | TRUE | null |
+
+Request Example: `GET /app/tracking_tool/add_address/address_suggestion?search_input=0x`
+
+Response Example:
+
+```json
+[
+    "0x87b966e36cc1f3a2b855ffff904f6f6acaaec1db",
+    "0xe9a4d3f2439d0fbfe3898afcdb7dbefc92bd5c6f",
+    "0xd26b3236c4f4e6df16b41eecf18a1c573abdb75e",
+    "0xcafeca05eb2686e2d7e78449f35d8f6d2faee174"
+]
+```
+
+## 103 - Get tracking tool filter chain suggestion
+
+HTTP Request: `GET /app/tracking_tool/filter/chain_suggestion`
+
+Parameters: 
+
+| name | type | required | default |
+| --- | --- | --- | --- |
+| search_input | string | TRUE | null |
+
+Request Example: `GET /app/tracking_tool/filter/chain_suggestion?search_input=i`
+
+Response Example:
+
+```json
+[
+    "iSunChain",
+    "LizChain",
+]
+```
+
+## 104 - Get tracking tool filter currency suggestion
+
+HTTP Request: `GET /app/tracking_tool/filter/currency_suggestion`
+
+Parameters: 
+
+| name | type | required | default |
+| --- | --- | --- | --- |
+| search_input | string | TRUE | null |
+
+Request Example: `GET /app/tracking_tool/filter/currency_suggestion?search_input=i`
+
+Response Example:
+
+```json
+[
+    "iSunCoin",
+    "iSunCoin USD",
+    "iSunCoin JPY",
+    "iSunCoin HKD",
+    "iSunCoin TWD",
+]
+```
+
+## 105 - Get tracking tool interaction list
+
+HTTP Request: `GET /app/tracking_tool/interaction_list`
+
+Parameters: 
+
+| name | type | required | default |
+| --- | --- | --- | --- |
+| address_id | string | TRUE | null |
+| blockchains | string | FALSE | null |
+| currencies | string | FALSE | null |
+| start_date | number | FALSE | null |
+| end_date | number | FALSE | null |
+
+Request Example: `GET /app/tracking_tool/interaction_list?address_id=0x048adee1b0e93b30f9f7b71f18b963ca9ba5de3b&blockchains=iSunChain&currencies=iSunCoin&start_date=1706716800&end_date=1712678399`
+
+Response Example:
+
+```json
+[
+    "iSunCoin",
+    "iSunCoin USD",
+    "iSunCoin JPY",
+    "iSunCoin HKD",
+    "iSunCoin TWD",
+]
+```
+
+## 106 - Get tracking tool relation analysis
+
+HTTP Request: `GET /app/tracking_tool/relation_analysis`
+
+Parameters: 
+
+| name | type | required | default |
+| --- | --- | --- | --- |
+| addressIdA | string | TRUE | null |
+| addressIdB | string | TRUE | null |
+
+Request Example: `GET /app/tracking_tool/relation_analysis?addressIdA=0x048adee1b0e93b30f9f7b71f18b963ca9ba5de3b&addressIdB=0x5df5a902b83ce78f493dfb3e62afbd08c34ce9b6`
+
+Response Example:
+
+```json
+{
+  "connectingLevel": "Medium",
+  "directTransactionCount": 10,
+  "directUnit": "ETH",
+  "totalDirectTransactionsVolume": 100,
+  "minimumConnectingLayer": 2,
+  "transactionWithinThreeLayers": 20,
+  "transactionWithinTenLayers": 50,
+  "transactionOverTenLayers": 30,
+  "commonAddressCount": 5,
+  "commonContractCount": 3,
+  "patternSimilarityLevel": "Low"
 }
 ```
