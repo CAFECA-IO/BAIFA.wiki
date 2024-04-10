@@ -1056,26 +1056,24 @@ Response Example:
 
 HTTP Request:
 
-1. 回傳預設最新一段時間區間內的 transactions data:
-
-   `GET /app/chains/:chain_id/transactions`
-
-2. 根據地址回傳交易歷史清單:
-
-   `GET /app/chains/:chain_id/transactions?address=${address1},${address2},...`
+1. `GET /app/chains/:chain_id/transactions`
+2. `GET /app/chains/:chain_id/transactions?page=1&offset=10&sort=desc&search=&start_date=&end_date=`
+3. `GET /app/chains/:chain_id/transactions?page=1&offset=10&sort=desc&search=&start_date=&end_date=&addressIdA=&addressIdB=`
 
 Parameters:
 | name | type | required | default |
 | --- | --- | --- | --- |
 | page | number | true | 1 |
+| offset | number | true | 10 |
 | sort | string | false | null |
 | search | string | false | null |
 | start_date | number | false | null |
 | end_date | number | false | null |
-| address | string | false | null |
+| addressIdA | string | false | null |
+| addressIdB | string | false | null |
 
 Request Example:
-`GET /app/chains/8017/transactions?page=1&sort=SORTING.NEWEST&search=0345&start_date=1703174400&end_date=1704124799.999`
+`GET /app/chains/:chain_id/transactions?page=1&offset=10&sort=desc&search=&start_date=&end_date=`
 
 Response Example:
 
@@ -1083,28 +1081,22 @@ Response Example:
 {
   "transactions": [
     {
-      "id": "930071",
-      "chainId": "isun",
-      "createdTimestamp": 1607957394,
-      "type": "Crypto Currency",
-      "status": "SUCCESS"
-    },
-    {
-      "id": "930072",
-      "chainId": "isun",
-      "createdTimestamp": 1679978900,
+      "id": "0x587a85fd1e30061a3c78e1957117258b9fa9757da98091cf1470f36fd904c465",
+      "chainId": "8017",
+      "createdTimestamp": 1712736396,
       "type": "Evidence",
-      "status": "FAILED"
+      "status": "Success"
     },
     {
-      "id": "930073",
-      "chainId": "usdt",
-      "createdTimestamp": 1680176231,
-      "type": "NFT",
-      "status": "PENDING"
+      "id": "0x4e497bcc12d21b517baa7be100a895b3571b68a81edf29a096f9d89caa7055b6",
+      "chainId": "8017",
+      "createdTimestamp": 1712736377,
+      "type": "Others",
+      "status": "Success"
     }
+    // ... other transactions
   ],
-  "totalPages": 30
+  "totalPages": 301
 }
 ```
 
