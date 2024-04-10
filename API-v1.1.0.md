@@ -1015,23 +1015,28 @@ Response Example:
 
 ## 008 - Transaction List from a block
 
-HTTP Request: `GET /app/chains/:chain_id/blocks/:block_id/transactions`
+HTTP Request:
+
+1. `GET /app/chains/:chain_id/block/:block_id/transactions`
+2. `GET /app/chains/:chain_id/block/:block_id/transactions?page=1&offset=10&sort=desc&search=&start_date=&end_date=`
 
 Parameters:
 | name | type | required | default |
 | --- | --- | --- | --- |
 | page | number | true | 1 |
+| offset | number | true | 10 |
 | sort | string | false | null |
 | search | string | false | null |
 | start_date | number | false | null |
 | end_date | number | false | null |
 
-Request Example: `GET /app/chains/8017/block/80802/transactions?page=1&sort=SORTING.NEWEST&search=0x`
+Request Example:
+`GET /app/chains/8017/block/805154/transactions?page=1&offset=10&sort=desc&search=&start_date=&end_date=`
 
 Response Example:
 
 ```json
-[
+{
   "transactions": [
     {
       "id": "0x0abc622f41379eaf2bd8846b5a5f5688848863192d899c8021af1ebc92a39f3c",
@@ -1047,9 +1052,10 @@ Response Example:
       "type": "Evidence",
       "status": "Success"
     }
+    // ... other transactions
   ],
   "totalPages": 1
-]
+}
 ```
 
 ## 009 - Get all transactions data from a chain / Get period transactions data from a chain / Transaction History from Addresses
@@ -1733,46 +1739,69 @@ Response Example:
 
 ## 025 - Get transaction history related to the contract
 
-HTTP Request: `GET /app/chains/:chain_id/contracts/:contract_id/transactions`
+HTTP Request:
+
+1. `GET /app/chains/:chain_id/contracts/:contract_id/transactions`
+2. `GET /app/chains/:chain_id/contracts/:contract_id/transactions?page=1&offset=10&sort=desc&search=&start_date=&end_date=`
 
 Parameters:
 | name | type | required | default |
 | --- | --- | --- | --- |
 | page | number | true | 1 |
+| offset | number | true | 10 |
 | sort | string | false | null |
 | search | string | false | null |
 | start_date | number | false | null |
 | end_date | number | false | null |
 
-Request Example: `GET /app/chains/8017/contracts/0xff8662d2998c372611d1c541c6ebf638f872c1a0/transactions?page=1&sort=SORTING.OLDEST&search=00&start_date=1706112000&end_date=1706284799`
-
+Request Example: `GET /app/chains/8017/contracts/0xc56bb619477de19dc12db23acdc29953a8556f2d/transactions?page=1&offset=10&sort=desc&search=&start_date=&end_date=`
 Response Example:
 
 ```json
 {
   "transactions": [
     {
-      "id": "0x0c0cb8c17d0f682705d4aab4c50546b123a39d850ac44500172c480e4be468e4",
+      "id": "0x123db36f526a6ddac1ea48972cc5a04a56450057f4703d74a82f54df99c0714b",
       "chainId": "8017",
-      "createdTimestamp": 1706259947,
+      "createdTimestamp": 1712735136,
       "from": [
         {
           "type": "address",
-          "address": "0x2390b5b1da7a78266111143d503d50c4636f5680"
+          "address": "0x87b966e36cc1f3a2b855ffff904f6f6acaaec1db"
         }
       ],
       "to": [
         {
           "type": "contract",
-          "address": "0x2390b5b1da7a78266111143d503d50c4636f5680"
+          "address": "0x87b966e36cc1f3a2b855ffff904f6f6acaaec1db"
         }
       ],
-      "type": "Evidence",
+      "type": "Others",
+      "status": "Success"
+    },
+    {
+      "id": "0xa6de6b55f0c705deac3e3e10e0612233f5f16aa7cb5a102b12272b00844792b8",
+      "chainId": "8017",
+      "createdTimestamp": 1712734026,
+      "from": [
+        {
+          "type": "address",
+          "address": "0x87b966e36cc1f3a2b855ffff904f6f6acaaec1db"
+        }
+      ],
+      "to": [
+        {
+          "type": "contract",
+          "address": "0x87b966e36cc1f3a2b855ffff904f6f6acaaec1db"
+        }
+      ],
+      "type": "Others",
       "status": "Success"
     }
+    // ... other transactions
   ],
   "totalPages": 1,
-  "transactionCount": 9
+  "transactionCount": 8
 }
 ```
 
