@@ -939,19 +939,23 @@ Response Example:
 
 ## 006 - Get all blocks data from a chain / Get period blocks data from a chain
 
-HTTP Request:`GET /app/chains/:chain_id/blocks`
+HTTP Request:
+
+1. `GET /app/chains/:chain_id/block`
+2. `GET /app/chains/:chain_id/block?page=1&offset=10&sort=desc&search=&start_date=&end_date=`
 
 Parameters:
 | name | type | required | default |
 | --- | --- | --- | --- |
 | page | number | true | 1 |
+| offset | number | true | 10 |
 | sort | string | false | null |
 | search | string | false | null |
 | start_date | number | false | null |
 | end_date | number | false | null |
 
 Request Example:
-`GET /app/chains/8017/block?page=3&sort=SORTING.OLDEST&search=243&start_date=1706803200&end_date=1707494399.999`
+`GET /app/chains/8017/block?page=1&offset=10&sort=desc&search=&start_date=&end_date=`
 
 Response Example:
 
@@ -959,97 +963,26 @@ Response Example:
 {
   "blocks": [
     {
-      "id": "383250",
+      "id": "804950",
       "chainId": "8017",
-      "createdTimestamp": 1707408010,
-      "stability": "HIGH",
-      "miner": "0x1f6f37e92ac9ed2292144d0a12e6d8f9b0d2d25b",
+      "createdTimestamp": 1712734652,
+      "stability": "LOW",
+      "miner": "0xcafeca05eb2686e2d7e78449f35d8f6d2faee174",
       "reward": 1,
       "unit": "ISC"
     },
     {
-      "id": "383251",
+      "id": "804949",
       "chainId": "8017",
-      "createdTimestamp": 1707408038,
-      "stability": "HIGH",
-      "miner": "0x1f6f37e92ac9ed2292144d0a12e6d8f9b0d2d25b",
-      "reward": 1,
-      "unit": "ISC"
-    },
-    {
-      "id": "383252",
-      "chainId": "8017",
-      "createdTimestamp": 1707408046,
-      "stability": "HIGH",
+      "createdTimestamp": 1712734650,
+      "stability": "LOW",
       "miner": "0x048adee1b0e93b30f9f7b71f18b963ca9ba5de3b",
-      "reward": 1,
-      "unit": "ISC"
-    },
-    {
-      "id": "383253",
-      "chainId": "8017",
-      "createdTimestamp": 1707408052,
-      "stability": "HIGH",
-      "miner": "0x048adee1b0e93b30f9f7b71f18b963ca9ba5de3b",
-      "reward": 1,
-      "unit": "ISC"
-    },
-    {
-      "id": "383254",
-      "chainId": "8017",
-      "createdTimestamp": 1707408077,
-      "stability": "HIGH",
-      "miner": "0x1f6f37e92ac9ed2292144d0a12e6d8f9b0d2d25b",
-      "reward": 1,
-      "unit": "ISC"
-    },
-    {
-      "id": "383255",
-      "chainId": "8017",
-      "createdTimestamp": 1707408086,
-      "stability": "HIGH",
-      "miner": "0x1f6f37e92ac9ed2292144d0a12e6d8f9b0d2d25b",
-      "reward": 1,
-      "unit": "ISC"
-    },
-    {
-      "id": "383256",
-      "chainId": "8017",
-      "createdTimestamp": 1707408097,
-      "stability": "HIGH",
-      "miner": "0x048adee1b0e93b30f9f7b71f18b963ca9ba5de3b",
-      "reward": 1,
-      "unit": "ISC"
-    },
-    {
-      "id": "383257",
-      "chainId": "8017",
-      "createdTimestamp": 1707408098,
-      "stability": "HIGH",
-      "miner": "0x1f6f37e92ac9ed2292144d0a12e6d8f9b0d2d25b",
-      "reward": 1,
-      "unit": "ISC"
-    },
-    {
-      "id": "383258",
-      "chainId": "8017",
-      "createdTimestamp": 1707408101,
-      "stability": "HIGH",
-      "miner": "0x1f6f37e92ac9ed2292144d0a12e6d8f9b0d2d25b",
-      "reward": 1,
-      "unit": "ISC"
-    },
-    {
-      "id": "383259",
-      "chainId": "8017",
-      "createdTimestamp": 1707408105,
-      "stability": "HIGH",
-      "miner": "0x1f6f37e92ac9ed2292144d0a12e6d8f9b0d2d25b",
       "reward": 1,
       "unit": "ISC"
     }
+    // ... other blocks
   ],
-  "totalPages": 5454
+  "totalPages": 80495
 }
 ```
 
@@ -1601,11 +1534,11 @@ Response Example:
 HTTP Request:
 
 1. `GET /app/blacklist`
-2. `GET /app/blacklist?page=1&sort=desc&search=&tag=`
+2. `GET /app/blacklist?page=1&offset=10&sort=desc&search=&tag=`
 
-Parameters: page / sort / search / tag
+Parameters: page / offset / sort / search / tag
 
-Request Example: `GET /app/blacklist`
+Request Example: `GET /app/blacklist?page=1&offset=10&sort=desc&search=&tag=`
 
 Response Example:
 
@@ -1619,16 +1552,16 @@ Response Example:
       "address": "0x048adee1b0e93b30f9f7b71f18b963ca9ba5de3b",
       "tagName": "thief",
       "targetType": "address",
-      "latestActiveTime": 1711267904
+      "latestActiveTime": 1712733807
     },
     {
-      "id": "3",
+      "id": "8",
       "chainId": "8017",
-      "createdTimestamp": 1707621071,
-      "address": "0x2390b5b1da7a78266111143d503d50c4636f5680",
+      "createdTimestamp": 1708034766,
+      "address": "0xd26b3236c4f4e6df16b41eecf18a1c573abdb75e",
       "tagName": "thief",
       "targetType": "address",
-      "latestActiveTime": 1711004998
+      "latestActiveTime": 1703582591
     }
     // ... other blacklists
   ],
@@ -3961,7 +3894,7 @@ Response Example:
 }
 ```
 
-## 101 - Get tracking tool address list 
+## 101 - Get tracking tool address list
 
 HTTP Request: `GET /app/tracking_tool/add_address/following_list`
 
@@ -3973,10 +3906,10 @@ Response Example:
 
 ```json
 [
-    "0x0000000000000000000000000000000000000000",
-    "0xe9a4d3f2439d0fbfe3898afcdb7dbefc92bd5c6f",
-    "0xd8a149a2e906613cb1e5c0fff675af2636cf77bf",
-    "0xd26b3236c4f4e6df16b41eecf18a1c573abdb75e",
+  "0x0000000000000000000000000000000000000000",
+  "0xe9a4d3f2439d0fbfe3898afcdb7dbefc92bd5c6f",
+  "0xd8a149a2e906613cb1e5c0fff675af2636cf77bf",
+  "0xd26b3236c4f4e6df16b41eecf18a1c573abdb75e"
 ]
 ```
 
@@ -3984,11 +3917,11 @@ Response Example:
 
 HTTP Request: `GET /app/tracking_tool/add_address/address_suggestion`
 
-Parameters: 
+Parameters:
 
-| name | type | required | default |
-| --- | --- | --- | --- |
-| search_input | string | TRUE | null |
+| name         | type   | required | default |
+| ------------ | ------ | -------- | ------- |
+| search_input | string | TRUE     | null    |
 
 Request Example: `GET /app/tracking_tool/add_address/address_suggestion?search_input=0x`
 
@@ -3996,10 +3929,10 @@ Response Example:
 
 ```json
 [
-    "0x87b966e36cc1f3a2b855ffff904f6f6acaaec1db",
-    "0xe9a4d3f2439d0fbfe3898afcdb7dbefc92bd5c6f",
-    "0xd26b3236c4f4e6df16b41eecf18a1c573abdb75e",
-    "0xcafeca05eb2686e2d7e78449f35d8f6d2faee174"
+  "0x87b966e36cc1f3a2b855ffff904f6f6acaaec1db",
+  "0xe9a4d3f2439d0fbfe3898afcdb7dbefc92bd5c6f",
+  "0xd26b3236c4f4e6df16b41eecf18a1c573abdb75e",
+  "0xcafeca05eb2686e2d7e78449f35d8f6d2faee174"
 ]
 ```
 
@@ -4007,85 +3940,70 @@ Response Example:
 
 HTTP Request: `GET /app/tracking_tool/filter/chain_suggestion`
 
-Parameters: 
+Parameters:
 
-| name | type | required | default |
-| --- | --- | --- | --- |
-| search_input | string | TRUE | null |
+| name         | type   | required | default |
+| ------------ | ------ | -------- | ------- |
+| search_input | string | TRUE     | null    |
 
 Request Example: `GET /app/tracking_tool/filter/chain_suggestion?search_input=i`
 
 Response Example:
 
 ```json
-[
-    "iSunChain",
-    "LizChain",
-]
+["iSunChain", "LizChain"]
 ```
 
 ## 104 - Get tracking tool filter currency suggestion
 
 HTTP Request: `GET /app/tracking_tool/filter/currency_suggestion`
 
-Parameters: 
+Parameters:
 
-| name | type | required | default |
-| --- | --- | --- | --- |
-| search_input | string | TRUE | null |
+| name         | type   | required | default |
+| ------------ | ------ | -------- | ------- |
+| search_input | string | TRUE     | null    |
 
 Request Example: `GET /app/tracking_tool/filter/currency_suggestion?search_input=i`
 
 Response Example:
 
 ```json
-[
-    "iSunCoin",
-    "iSunCoin USD",
-    "iSunCoin JPY",
-    "iSunCoin HKD",
-    "iSunCoin TWD",
-]
+["iSunCoin", "iSunCoin USD", "iSunCoin JPY", "iSunCoin HKD", "iSunCoin TWD"]
 ```
 
 ## 105 - Get tracking tool interaction list
 
 HTTP Request: `GET /app/tracking_tool/interaction_list`
 
-Parameters: 
+Parameters:
 
-| name | type | required | default |
-| --- | --- | --- | --- |
-| address_id | string | TRUE | null |
-| blockchains | string | FALSE | null |
-| currencies | string | FALSE | null |
-| start_date | number | FALSE | null |
-| end_date | number | FALSE | null |
+| name        | type   | required | default |
+| ----------- | ------ | -------- | ------- |
+| address_id  | string | TRUE     | null    |
+| blockchains | string | FALSE    | null    |
+| currencies  | string | FALSE    | null    |
+| start_date  | number | FALSE    | null    |
+| end_date    | number | FALSE    | null    |
 
 Request Example: `GET /app/tracking_tool/interaction_list?address_id=0x048adee1b0e93b30f9f7b71f18b963ca9ba5de3b&blockchains=iSunChain&currencies=iSunCoin&start_date=1706716800&end_date=1712678399`
 
 Response Example:
 
 ```json
-[
-    "iSunCoin",
-    "iSunCoin USD",
-    "iSunCoin JPY",
-    "iSunCoin HKD",
-    "iSunCoin TWD",
-]
+["iSunCoin", "iSunCoin USD", "iSunCoin JPY", "iSunCoin HKD", "iSunCoin TWD"]
 ```
 
 ## 106 - Get tracking tool relation analysis
 
 HTTP Request: `GET /app/tracking_tool/relation_analysis`
 
-Parameters: 
+Parameters:
 
-| name | type | required | default |
-| --- | --- | --- | --- |
-| addressIdA | string | TRUE | null |
-| addressIdB | string | TRUE | null |
+| name       | type   | required | default |
+| ---------- | ------ | -------- | ------- |
+| addressIdA | string | TRUE     | null    |
+| addressIdB | string | TRUE     | null    |
 
 Request Example: `GET /app/tracking_tool/relation_analysis?addressIdA=0x048adee1b0e93b30f9f7b71f18b963ca9ba5de3b&addressIdB=0x5df5a902b83ce78f493dfb3e62afbd08c34ce9b6`
 
