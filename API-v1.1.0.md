@@ -1807,20 +1807,34 @@ Response Example:
 
 ## 026 - Get transaction history related to the evidence
 
-HTTP Request: `GET /app/chains/:chain_id/evidence/:evidence_id/transactions`
+HTTP Request:
+
+1. `GET /app/chains/:chain_id/evidence/:evidence_id/transactions`
+2. `GET /app/chains/:chain_id/evidence/:evidence_id/transactions?page=1&offset=10&sort=desc&search=&start_date=&end_date=`
 
 Parameters:
 | name | type | required | default |
 | --- | --- | --- | --- |
 | page | number | true | 1 |
+| offset | number | true | 10 |
 | sort | string | false | null |
 | search | string | false | null |
 | start_date | number | false | null |
 | end_date | number | false | null |
 
-Request Example: `GET /app/chains/8017/evidence/d18e924434d2adf969e0f1ffa16b3c9312976012/transactions?page=1&sort=SORTING.NEWEST&search=89&start_date=1706889600&end_date=1707580799`
+Request Example: `GET /app/chains/8017/evidence/d18e924434d2adf969e0f1ffa16b3c9312976012/transactions?page=1&offset=10&sort=desc&search=&start_date=&end_date=`
 
 Response Example:
+
+```json
+{
+  "transactions": [],
+  "totalPages": 0,
+  "transactionCount": 0
+}
+```
+
+目前資料庫沒有資料，所以填上假資料：
 
 ```json
 {
