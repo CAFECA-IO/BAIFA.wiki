@@ -8,6 +8,7 @@ List:
 - 001 - `GET /api/v1/balanceSheet`
 - 002 - `GET /api/v1/cashFlow`
 - 003 - `GET /app/v1/comprehensiveIncome`
+- 004 - `GET /app/report?url={BAIFA_FINANCIAL_URL}`
 
 ## `/balance_sheet`
 
@@ -692,6 +693,24 @@ HTTP EXAMPLE : GET firstProject/TBDJH4gK8Lp0Z/balanceSheet/
   }
 }
 ```
+
+## `/report?url={BAIFA_FINANCIAL_URL}`
+
+Request:
+
+```
+HTTP REQUEST : GET { BAIFA_FINANCIAL_URL }
+HTTP EXAMPLE : GET /report?url=${https://baifa.io/reports/tbd14265/balance}
+
+```
+
+Response:
+
+| Status | Status code | Response |
+| --- | --- | --- |
+| Success | 200 | Buffer (PDF file) |
+| Error | 500 | JSON (`{message: 'Error generating PDF', error}`) |
+
 
 # Blockchain Explorer
 
