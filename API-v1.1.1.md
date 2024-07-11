@@ -1193,34 +1193,28 @@ Response Example:
 
 ```json
 {
-    "redFlagCount": 1,
-    "totalPage": 1,
-    "redFlagData": [
+  "redFlagCount": 1,
+  "totalPage": 1,
+  "redFlagData": [
+    {
+      "id": "1",
+      "chainId": "8017",
+      "addressId": "0x048adee1b0e93b30f9f7b71f18b963ca9ba5de3b",
+      "redFlagType": "With Black List",
+      "createdTimestamp": 1706995149,
+      "interactedAddresses": [
         {
-            "id": "1",
-            "chainId": "8017",
-            "addressId": "0x048adee1b0e93b30f9f7b71f18b963ca9ba5de3b",
-            "redFlagType": "With Black List",
-            "createdTimestamp": 1706995149,
-            "interactedAddresses": [
-                {
-                    "id": "0x048adee1b0e93b30f9f7b71f18b963ca9ba5de3b",
-                    "chainId": "8017"
-                },
-                {
-                    "id": "0x2390b5b1da7a78266111143d503d50c4636f5680",
-                    "chainId": "8017"
-                }
-            ]
+          "id": "0x048adee1b0e93b30f9f7b71f18b963ca9ba5de3b",
+          "chainId": "8017"
+        },
+        {
+          "id": "0x2390b5b1da7a78266111143d503d50c4636f5680",
+          "chainId": "8017"
         }
-    ],
-    "allRedFlagTypes": [
-        "With Black List",
-        "Large Withdraw",
-        "With Gambling Site",
-        "Multiple Withdraw",
-        "Multiple Receives"
-    ]
+      ]
+    }
+  ],
+  "allRedFlagTypes": ["With Black List", "Large Withdraw", "With Gambling Site", "Multiple Withdraw", "Multiple Receives"]
 }
 ```
 
@@ -1252,35 +1246,28 @@ Response Example:
       "id": "0x086b6ed9da66e14427977c247e25093307c41dc8",
       "type": "contract",
       "chainId": "8017",
-      "publicTag": [
-        "Unknown User"
-      ],
+      "publicTag": ["Unknown User"],
       "createdTimestamp": 1703059054,
       "transactionCount": 1,
-      "redFlagCount":0
+      "redFlagCount": 0
     },
     {
       "id": "0x5434c765ac49d885416fa722cb5c6088ec282416",
       "type": "contract",
       "chainId": "8017",
-      "publicTag": [
-        "Unknown User"
-      ],
+      "publicTag": ["Unknown User"],
       "createdTimestamp": 1703059054,
       "transactionCount": 4,
-      "redFlagCount":0
+      "redFlagCount": 0
     },
     {
       "id": "0x048adee1b0e93b30f9f7b71f18b963ca9ba5de3b",
       "type": "address",
       "chainId": "8017",
-      "publicTag": [
-        "hacker",
-        "thief"
-      ],
+      "publicTag": ["hacker", "thief"],
       "createdTimestamp": 1702615885,
       "transactionCount": 2,
-      "redFlagCount":1
+      "redFlagCount": 1
     }
   ],
   "totalPages": 5
@@ -1374,21 +1361,30 @@ Request Example: `GET /app/currencies`
 Response Example:
 
 ```json
-[
-  {
-    "currencyId": "0xc2309548b0de027e22c25e714205321750ce909d",
-    "currencyName": "iSunCoin TWD",
-    "rank": 0,
-    "riskLevel": "Normal"
-  },
-  {
-    "currencyId": "0x0000000000000000000000000000000000000000",
-    "currencyName": "iSunCoin",
-    "rank": 0,
-    "riskLevel": "Normal"
+{
+  "currencies": [
+    {
+      "currencyId": 2,
+      "currencyName": "BOLT",
+      "rank": 0,
+      "riskLevel": "Normal",
+      "currencyIconId": "58017_0x0000000000000000000000000000000000000000"
+    },
+    {
+      "currencyId": 5,
+      "currencyName": "iSunCoin",
+      "rank": 0,
+      "riskLevel": "Normal",
+      "currencyIconId": "8017_0x0000000000000000000000000000000000000000"
+    }
+  ],
+  "totalPages": 1,
+  "chainNameTypes": ["BOLT", "iSunCoin"],
+  "chainIdNameObj": {
+    "8017": "iSunCoin",
+    "58017": "BOLT"
   }
-  // ... other currencies
-]
+}
 ```
 
 ## 018 - Get data from a currency
@@ -1403,59 +1399,20 @@ Response Example:
 
 ```json
 {
-  "currencyId": "0x0000000000000000000000000000000000000000",
+  "currencyId": 5,
   "currencyName": "iSunCoin",
   "chainId": "8017",
   "rank": 0,
-  "holderCount": 0,
+  "holderCount": 4,
   "price": 0,
-  "volumeIn24h": 0,
+  "volumeIn24h": 32.99997899997392,
   "unit": "ISC",
-  "totalAmount": "435,987.000000009313624320",
-  "holders": [
-    {
-      "addressId": "0xd26b3236c4f4e6df16b41eecf18a1c573abdb75e",
-      "holdingAmount": "19.999903801999551076",
-      "holdingPercentage": "0.00",
-      "holdingBarWidth": 0,
-      "publicTag": ["Unknown User"]
-    }
-    // ... other holders
-  ],
-  "totalTransfers": 16,
-  "flagging": [
-    {
-      "id": "2",
-      "chainId": "8017",
-      "redFlagType": "3",
-      "createdTimestamp": 1708368924
-    }
-    // ... other flaggings
-  ],
-  "flaggingCount": 3,
+  "totalAmount": "40,399.000000000000000000",
+  "totalTransfers": 3,
+  "flagging": [],
+  "flaggingCount": 0,
   "riskLevel": "Normal",
-  "transactionHistoryData": [
-    {
-      "id": "0x02af92b816ce7bfa1e338f0b1394c0e094d23eb3d262f5c20207a47c57c7aa1a",
-      "chainId": "8017",
-      "createdTimestamp": 1702615885,
-      "from": [
-        {
-          "type": "address",
-          "address": "0x048adee1b0e93b30f9f7b71f18b963ca9ba5de3b"
-        }
-      ],
-      "to": [
-        {
-          "type": "address",
-          "address": "0x87b966e36cc1f3a2b855ffff904f6f6acaaec1db"
-        }
-      ],
-      "type": "Crypto Currency",
-      "status": "Success"
-    }
-    // ... other transactions history data
-  ]
+  "currencyIconId": "8017_0x0000000000000000000000000000000000000000"
 }
 ```
 
@@ -1471,30 +1428,12 @@ Request Example:
 Response Example:
 
 ```json
-[
-  {
-    "id": "4",
-    "chainId": "8017",
-    "chainName": "iSunCoin",
-    "redFlagType": "With Gambling Site",
-    "createdTimestamp": 1708568924
-  },
-  {
-    "id": "2",
-    "chainId": "8017",
-    "chainName": "iSunCoin",
-    "redFlagType": "With Mixing Service",
-    "createdTimestamp": 1708368924
-  },
-  {
-    "id": "1",
-    "chainId": "8017",
-    "chainName": "iSunCoin",
-    "redFlagType": "Multiple Receives",
-    "createdTimestamp": 1707954536
-  }
-  // ... other red flags
-]
+{
+  "redFlagData": [],
+  "chainName": "iSunCoin",
+  "totalPages": 0,
+  "currencyIconId": "8017_0x0000000000000000000000000000000000000000"
+}
 ```
 
 ## 020 - Get data from blacklist
@@ -1846,7 +1785,7 @@ Response Example:
 
 HTTP Request: `Post /app/chains/:chain_id/addresses/:address_id/review_data`
 
-Body: 
+Body:
 
 ```json
 {
@@ -1862,14 +1801,15 @@ Body:
 Request Example: `Post /app/chains/8017/addresses/0x1234/review_data`
 
 Body Example:
+
 ```json
 {
   "target": "0x1234",
-  "target_type": "0",  // address
+  "target_type": "0", // address
   "content": "黃金達人",
   "stars": 3, // 0,1,2,3,4,5
   "author_address": "0x5678",
-  "transaction": "0x1688888" 
+  "transaction": "0x1688888"
 }
 ```
 
@@ -1879,11 +1819,11 @@ Response Example:
 {
   "message": "Review created successfully",
   "data": {
-     "content": "黃金達人",
-     "stars": 3,
-     "author_address": "0x5678",
-     "created_timestamp": 1709796384633,
-     "transaction": "0x1688888"
+    "content": "黃金達人",
+    "stars": 3,
+    "author_address": "0x5678",
+    "created_timestamp": 1709796384633,
+    "transaction": "0x1688888"
   }
 }
 ```
